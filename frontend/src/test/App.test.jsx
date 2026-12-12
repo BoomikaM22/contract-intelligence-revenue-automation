@@ -89,7 +89,7 @@ describe('ContractIQ Frontend Tests', () => {
       </MemoryRouter>
     );
 
-    expect(await screen.findByText('Executive Revenue Dashboard')).toBeInTheDocument();
+    expect(await screen.findByText(/Executive Revenue & Contract Intelligence/i)).toBeInTheDocument();
     expect(screen.getByText('100')).toBeInTheDocument();
     expect(screen.getByText('$1,250,000')).toBeInTheDocument();
     expect(screen.getByText('72%')).toBeInTheDocument();

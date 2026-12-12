@@ -126,7 +126,7 @@ export default function ContractDetails() {
 
       {/* Key Metadata */}
       <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
-        <div className="bg-white rounded-2xl border border-slate-200 p-4 space-y-2 text-sm shadow-xs">
+        <div className="bg-white rounded-2xl border border-slate-200 p-4 space-y-2 text-sm shadow-sm">
           <h2 className="font-semibold text-slate-900">Parties &amp; Value</h2>
           <div><span className="text-slate-500">Vendor:</span> {contract.vendor_name || 'Null (Review)'}</div>
           <div><span className="text-slate-500">Customer:</span> {contract.customer_name || 'Null (Review)'}</div>
@@ -137,7 +137,7 @@ export default function ContractDetails() {
           <div><span className="text-slate-500">Confidence:</span> {Math.round((contract.extraction_confidence || 0) * 100)}%</div>
         </div>
 
-        <div className="bg-white rounded-2xl border border-slate-200 p-4 space-y-2 text-sm shadow-xs">
+        <div className="bg-white rounded-2xl border border-slate-200 p-4 space-y-2 text-sm shadow-sm">
           <h2 className="font-semibold text-slate-900">Dates &amp; Payment Terms</h2>
           <div><span className="text-slate-500">Effective:</span> {contract.effective_date || 'Null'}</div>
           <div><span className="text-slate-500">Expiry:</span> {contract.expiry_date || 'Null'}</div>
@@ -145,7 +145,7 @@ export default function ContractDetails() {
           <div><span className="text-slate-500">Billing Frequency:</span> {contract.billing_frequency || 'Null'}</div>
         </div>
 
-        <div className="bg-white rounded-2xl border border-slate-200 p-4 space-y-2 text-sm shadow-xs">
+        <div className="bg-white rounded-2xl border border-slate-200 p-4 space-y-2 text-sm shadow-sm">
           <h2 className="font-semibold text-slate-900">Renewal &amp; Risk Matrix</h2>
           <div><span className="text-slate-500">Renewal:</span> {contract.renewal_terms || 'Not specified'}</div>
           <div><span className="text-slate-500">Late Penalty:</span> {contract.late_payment_penalties || 'Not specified'}</div>
@@ -161,7 +161,7 @@ export default function ContractDetails() {
       </div>
 
       {/* Obligations */}
-      <div className="bg-white rounded-2xl border border-slate-200 p-5 shadow-xs">
+      <div className="bg-white rounded-2xl border border-slate-200 p-5 shadow-sm">
         <h2 className="font-semibold text-slate-900 mb-3">Extracted Obligations</h2>
         {contract.obligations?.length ? (
           <ul className="list-disc pl-5 space-y-1.5 text-sm text-slate-700">
@@ -175,7 +175,7 @@ export default function ContractDetails() {
       </div>
 
       {/* CUAD Clause Detections */}
-      <div className="bg-white rounded-2xl border border-slate-200 p-5 shadow-xs">
+      <div className="bg-white rounded-2xl border border-slate-200 p-5 shadow-sm">
         <h2 className="font-semibold text-slate-900 mb-3 flex items-center gap-2">
           <ShieldAlert className="w-4 h-4 text-indigo-600" />
           CUAD Clause Extraction ({presentClauses.length} detected)

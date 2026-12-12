@@ -108,7 +108,7 @@ export default function Contracts() {
       </div>
 
       {/* Filters */}
-      <div className="bg-white rounded-2xl border border-slate-200 p-4 flex flex-col sm:flex-row gap-3 shadow-xs">
+      <div className="bg-white rounded-2xl border border-slate-200 p-4 flex flex-col sm:flex-row gap-3 shadow-sm">
         <div className="relative flex-1">
           <Search className="w-4 h-4 text-slate-400 absolute left-3 top-3" />
           <input
@@ -187,7 +187,7 @@ export default function Contracts() {
 
       {/* CUAD 41-Clause Taxonomy Slide-Over Drawer */}
       {showCuadDrawer && (
-        <div className="fixed inset-0 bg-slate-950/50 backdrop-blur-xs z-50 flex justify-end" onClick={() => setShowCuadDrawer(false)}>
+        <div className="fixed inset-0 bg-slate-950/50 backdrop-blur-sm z-50 flex justify-end" onClick={() => setShowCuadDrawer(false)}>
           <div className="bg-white w-full max-w-xl h-full overflow-y-auto p-6 shadow-2xl space-y-4" onClick={(e) => e.stopPropagation()}>
             <div className="flex items-center justify-between border-b pb-3">
               <div>

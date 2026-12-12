@@ -96,7 +96,7 @@ export default function InvoiceDetails() {
         </div>
 
         <div className="flex flex-wrap gap-2">
-          <button onClick={handleRunAgent} className="inline-flex items-center gap-1.5 px-3 py-2 rounded-xl bg-indigo-600 text-white text-xs font-medium shadow-xs">
+          <button onClick={handleRunAgent} className="inline-flex items-center gap-1.5 px-3 py-2 rounded-xl bg-indigo-600 text-white text-xs font-medium shadow-sm">
             <Bot className="w-4 h-4" /> Run Validation Agent
           </button>
           <button onClick={handleDownloadPdf} className="inline-flex items-center gap-1.5 px-3 py-2 rounded-xl border border-slate-300 bg-white text-slate-700 text-xs font-medium">
@@ -112,7 +112,7 @@ export default function InvoiceDetails() {
       </div>
 
       {/* Interactive 3-Way Match Visualizer */}
-      <div className="bg-white rounded-2xl border border-slate-200 p-5 shadow-xs space-y-4">
+      <div className="bg-white rounded-2xl border border-slate-200 p-5 shadow-sm space-y-4">
         <div className="flex items-center justify-between">
           <h2 className="font-semibold text-slate-900 flex items-center gap-2 text-sm">
             <GitCompare className="w-4 h-4 text-indigo-600" /> 3-Way Reconciliation: Contract ↔ Purchase Order ↔ Invoice
@@ -177,7 +177,7 @@ export default function InvoiceDetails() {
       )}
 
       {/* Line Items */}
-      <div className="bg-white rounded-2xl border border-slate-200 overflow-x-auto shadow-xs">
+      <div className="bg-white rounded-2xl border border-slate-200 overflow-x-auto shadow-sm">
         <table className="w-full text-sm text-left">
           <thead className="bg-slate-50 border-b text-xs text-slate-500 uppercase">
             <tr>
@@ -202,7 +202,7 @@ export default function InvoiceDetails() {
 
       {/* Payment History & Record Form */}
       <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
-        <div className="bg-white rounded-2xl border border-slate-200 p-5 space-y-3 shadow-xs">
+        <div className="bg-white rounded-2xl border border-slate-200 p-5 space-y-3 shadow-sm">
           <h2 className="font-semibold text-slate-900 text-sm">Recorded Payments ({payments.length})</h2>
           {payments.length === 0 ? (
             <p className="text-xs text-slate-500">No payments recorded for this invoice yet.</p>
@@ -222,7 +222,7 @@ export default function InvoiceDetails() {
         </div>
 
         {invoice.balance_due > 0 && invoice.status !== 'Disputed' && invoice.status !== 'Draft' && (
-          <form onSubmit={handleRecordPayment} className="bg-white rounded-2xl border border-slate-200 p-5 space-y-3 shadow-xs">
+          <form onSubmit={handleRecordPayment} className="bg-white rounded-2xl border border-slate-200 p-5 space-y-3 shadow-sm">
             <h2 className="font-semibold text-slate-900 text-sm">Record Payment (Human-Approved Ledger Entry)</h2>
             <div className="space-y-3">
               <input

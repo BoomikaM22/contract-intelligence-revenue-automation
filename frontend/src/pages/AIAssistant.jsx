@@ -105,7 +105,7 @@ export default function AIAssistant() {
 
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-5">
         {/* Left Context Panel */}
-        <div className="lg:col-span-4 bg-white rounded-2xl border border-slate-200 p-4 space-y-4 shadow-xs h-fit">
+        <div className="lg:col-span-4 bg-white rounded-2xl border border-slate-200 p-4 space-y-4 shadow-sm h-fit">
           <div>
             <h2 className="text-sm font-semibold text-slate-900 flex items-center gap-2">
               <FileText className="w-4 h-4 text-indigo-600" />
@@ -202,7 +202,7 @@ export default function AIAssistant() {
               value={question}
               onChange={(e) => setQuestion(e.target.value)}
               placeholder="Ask about payment terms, renewal clauses, overdue invoices..."
-              className="flex-1 px-4 py-2.5 rounded-xl border border-slate-300 text-sm bg-white shadow-xs"
+              className="flex-1 px-4 py-2.5 rounded-xl border border-slate-300 text-sm bg-white shadow-sm"
             />
             <button
               type="submit"

@@ -129,7 +129,7 @@ export default function InvoiceManagement() {
         </div>
       </div>
 
-      <div className="bg-white rounded-2xl border border-slate-200 p-4 flex flex-wrap items-center gap-3 shadow-xs">
+      <div className="bg-white rounded-2xl border border-slate-200 p-4 flex flex-wrap items-center gap-3 shadow-sm">
         <div className="relative flex-1 min-w-[200px]">
           <Search className="w-4 h-4 text-slate-400 absolute left-3 top-3" />
           <input
@@ -215,7 +215,7 @@ export default function InvoiceManagement() {
       </div>
 
       {showCreate && (
-        <div className="fixed inset-0 bg-slate-950/50 backdrop-blur-xs z-50 flex items-center justify-center p-4">
+        <div className="fixed inset-0 bg-slate-950/50 backdrop-blur-sm z-50 flex items-center justify-center p-4">
           <div className="bg-white rounded-2xl max-w-2xl w-full p-6 space-y-4 shadow-2xl max-h-[90vh] overflow-y-auto">
             <h2 className="text-lg font-bold text-slate-900">Create Multi-Line Invoice Draft</h2>
             <form onSubmit={handleCreate} className="space-y-4">
