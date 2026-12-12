@@ -331,3 +331,14 @@ def test_full_invoice_po_payment_and_agent_workflow(client):
     assert dash.status_code == 200
     assert dash.json()["total_invoices"] == 1
     assert dash.json()["collected_revenue"] == 2160.0
+    assert len(dash.json()["aging_buckets"]) == 4
+
+    # 8. 3-Way Match & Global Search endpoints
+    twm = client.get(f"/api/invoices/{inv_id}/three-way-match", headers=headers)
+    assert twm.status_code == 200
+    assert twm.json()["purchase_order"]["po_number"] == "PO-5001"
+    assert len(twm.json()["payments"]) == 2
+
+    srch = client.get("/api/search?q=CloudServe", headers=headers)
+    assert srch.status_code == 200
+    assert len(srch.json()["invoices"]) >= 1

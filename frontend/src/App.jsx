@@ -1,6 +1,7 @@
 import React from 'react';
 import { BrowserRouter, Navigate, Route, Routes } from 'react-router-dom';
 import { AuthProvider, useAuth } from './context/AuthContext';
+import { ToastProvider } from './context/ToastContext';
 import Layout from './components/Layout';
 import Login from './pages/Login';
 import Register from './pages/Register';
@@ -33,34 +34,36 @@ function ProtectedRoute({ children }) {
 export default function App() {
   return (
     <AuthProvider>
-      <BrowserRouter>
-        <Routes>
-          <Route path="/login" element={<Login />} />
-          <Route path="/register" element={<Register />} />
-          <Route
-            path="/"
-            element={
-              <ProtectedRoute>
-                <Layout />
-              </ProtectedRoute>
-            }
-          >
-            <Route index element={<Dashboard />} />
-            <Route path="contracts" element={<Contracts />} />
-            <Route path="contracts/:id" element={<ContractDetails />} />
-            <Route path="upload" element={<DocumentUpload />} />
-            <Route path="invoices" element={<InvoiceManagement />} />
-            <Route path="invoices/:id" element={<InvoiceDetails />} />
-            <Route path="purchase-orders" element={<PurchaseOrders />} />
-            <Route path="payments" element={<Payments />} />
-            <Route path="assistant" element={<AIAssistant />} />
-            <Route path="agents" element={<AgentActivity />} />
-            <Route path="analytics" element={<BusinessAnalytics />} />
-            <Route path="notifications" element={<Notifications />} />
-            <Route path="settings" element={<Settings />} />
-          </Route>
-        </Routes>
-      </BrowserRouter>
+      <ToastProvider>
+        <BrowserRouter>
+          <Routes>
+            <Route path="/login" element={<Login />} />
+            <Route path="/register" element={<Register />} />
+            <Route
+              path="/"
+              element={
+                <ProtectedRoute>
+                  <Layout />
+                </ProtectedRoute>
+              }
+            >
+              <Route index element={<Dashboard />} />
+              <Route path="contracts" element={<Contracts />} />
+              <Route path="contracts/:id" element={<ContractDetails />} />
+              <Route path="upload" element={<DocumentUpload />} />
+              <Route path="invoices" element={<InvoiceManagement />} />
+              <Route path="invoices/:id" element={<InvoiceDetails />} />
+              <Route path="purchase-orders" element={<PurchaseOrders />} />
+              <Route path="payments" element={<Payments />} />
+              <Route path="assistant" element={<AIAssistant />} />
+              <Route path="agents" element={<AgentActivity />} />
+              <Route path="analytics" element={<BusinessAnalytics />} />
+              <Route path="notifications" element={<Notifications />} />
+              <Route path="settings" element={<Settings />} />
+            </Route>
+          </Routes>
+        </BrowserRouter>
+      </ToastProvider>
     </AuthProvider>
   );
 }

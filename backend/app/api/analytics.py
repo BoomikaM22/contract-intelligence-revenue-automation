@@ -1,5 +1,6 @@
-"""Financial analytics, dashboard metrics, notifications, and audit-log endpoints."""
+"""Financial analytics, dashboard metrics, global search, notifications, and audit-log endpoints."""
 from collections import defaultdict
+from datetime import date
 from typing import Any, Dict
 
 from fastapi import APIRouter, Depends, Query
@@ -38,6 +39,13 @@ def get_dashboard_stats(current_user: Dict[str, Any] = Depends(get_current_user)
 
     status_counts: Dict[str, int] = defaultdict(int)
     monthly_map: Dict[str, Dict[str, float]] = {}
+    aging = {
+        "Current": {"bucket": "Current", "count": 0, "amount": 0.0},
+        "1-30d Overdue": {"bucket": "1-30d Overdue", "count": 0, "amount": 0.0},
+        "31-60d Overdue": {"bucket": "31-60d Overdue", "count": 0, "amount": 0.0},
+        "60+d Overdue": {"bucket": "60+d Overdue", "count": 0, "amount": 0.0},
+    }
+    today = date.today()
 
     for inv in invoices:
         status_counts[inv.get("status", "Draft")] += 1
@@ -47,8 +55,50 @@ def get_dashboard_stats(current_user: Dict[str, Any] = Depends(get_current_user)
         monthly_map[month]["billed"] = round(monthly_map[month]["billed"] + float(inv.get("total_amount", 0.0)), 2)
         monthly_map[month]["collected"] = round(monthly_map[month]["collected"] + float(inv.get("paid_amount", 0.0)), 2)
 
+        bal = float(inv.get("balance_due", 0.0))
+        if bal > 0 and inv.get("status") != "Paid":
+            due_str = (inv.get("due_date") or "")[:10]
+            days_past = 0
+            if due_str:
+                try:
+                    days_past = (today - date.fromisoformat(due_str)).days
+                except ValueError:
+                    days_past = 0
+            if days_past <= 0:
+                bkey = "Current"
+            elif days_past <= 30:
+                bkey = "1-30d Overdue"
+            elif days_past <= 60:
+                bkey = "31-60d Overdue"
+            else:
+                bkey = "60+d Overdue"
+            aging[bkey]["count"] += 1
+            aging[bkey]["amount"] = round(aging[bkey]["amount"] + bal, 2)
+
     monthly_revenue = [monthly_map[k] for k in sorted(monthly_map.keys())]
     status_distribution = [{"status": k, "count": v} for k, v in sorted(status_counts.items())]
+    expiring_list = sorted(
+        [
+            {
+                "id": c["id"],
+                "contract_number": c.get("contract_number"),
+                "vendor_name": c.get("vendor_name"),
+                "customer_name": c.get("customer_name"),
+                "expiry_date": c.get("expiry_date"),
+                "contract_value": c.get("contract_value"),
+                "currency": c.get("currency", "USD"),
+            }
+            for c in contracts
+            if c.get("status") == "Expiring Soon"
+        ],
+        key=lambda x: x.get("expiry_date") or "9999-12-31",
+    )[:5]
+
+    recent_audit = list(
+        db.audit_logs.find({"organization_id": org_id}, {"_id": 0})
+        .sort("timestamp", -1)
+        .limit(6)
+    )
 
     return {
         "total_contracts": total_contracts,
@@ -63,6 +113,61 @@ def get_dashboard_stats(current_user: Dict[str, Any] = Depends(get_current_user)
         "payment_collection_rate": collection_rate,
         "monthly_revenue": monthly_revenue,
         "invoice_status_distribution": status_distribution,
+        "aging_buckets": list(aging.values()),
+        "expiring_contracts_list": expiring_list,
+        "recent_activity": recent_audit,
+    }
+
+
+@router.get("/search")
+def global_search(
+    q: str = Query(..., min_length=1, max_length=100),
+    current_user: Dict[str, Any] = Depends(get_current_user),
+):
+    """Unified search across contracts, invoices, purchase orders, and documents."""
+    db = get_db()
+    org_id = current_user["organization_id"]
+    regex = {"$regex": q.strip(), "$options": "i"}
+
+    contracts = list(
+        db.contracts.find(
+            {
+                "organization_id": org_id,
+                "$or": [{"contract_number": regex}, {"title": regex}, {"vendor_name": regex}, {"customer_name": regex}],
+            },
+            {"_id": 0, "id": 1, "contract_number": 1, "title": 1, "vendor_name": 1, "status": 1},
+        ).limit(5)
+    )
+    invoices = list(
+        db.invoices.find(
+            {
+                "organization_id": org_id,
+                "$or": [{"invoice_number": regex}, {"vendor_name": regex}, {"customer_name": regex}, {"po_number": regex}],
+            },
+            {"_id": 0, "id": 1, "invoice_number": 1, "vendor_name": 1, "total_amount": 1, "status": 1},
+        ).limit(5)
+    )
+    purchase_orders = list(
+        db.purchase_orders.find(
+            {
+                "organization_id": org_id,
+                "$or": [{"po_number": regex}, {"vendor_name": regex}, {"customer_name": regex}],
+            },
+            {"_id": 0, "id": 1, "po_number": 1, "vendor_name": 1, "total_amount": 1},
+        ).limit(5)
+    )
+    documents = list(
+        db.documents.find(
+            {"organization_id": org_id, "filename": regex},
+            {"_id": 0, "id": 1, "filename": 1, "doc_category": 1},
+        ).limit(5)
+    )
+
+    return {
+        "contracts": contracts,
+        "invoices": invoices,
+        "purchase_orders": purchase_orders,
+        "documents": documents,
     }
 
 

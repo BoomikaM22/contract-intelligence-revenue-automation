@@ -189,6 +189,37 @@ def get_invoice(invoice_id: str, current_user: Dict[str, Any] = Depends(get_curr
     return doc
 
 
+@router.get("/{invoice_id}/three-way-match")
+def get_invoice_three_way_match(invoice_id: str, current_user: Dict[str, Any] = Depends(get_current_user)):
+    """Return linked Contract, Purchase Order, Invoice, and Payment history for 3-way visual reconciliation."""
+    db = get_db()
+    org_id = current_user["organization_id"]
+    inv = db.invoices.find_one({"id": invoice_id, "organization_id": org_id}, {"_id": 0})
+    if not inv:
+        raise HTTPException(status_code=404, detail="Invoice not found")
+
+    po = None
+    if inv.get("po_id"):
+        po = db.purchase_orders.find_one({"id": inv["po_id"], "organization_id": org_id}, {"_id": 0})
+    elif inv.get("po_number"):
+        po = db.purchase_orders.find_one({"po_number": inv["po_number"], "organization_id": org_id}, {"_id": 0})
+
+    contract = None
+    if inv.get("contract_id"):
+        contract = db.contracts.find_one({"id": inv["contract_id"], "organization_id": org_id}, {"_id": 0})
+
+    payments = list(
+        db.payments.find({"invoice_id": invoice_id, "organization_id": org_id}, {"_id": 0})
+        .sort("payment_date", -1)
+    )
+    return {
+        "invoice": inv,
+        "purchase_order": po,
+        "contract": contract,
+        "payments": payments,
+    }
+
+
 @router.put("/{invoice_id}")
 def update_invoice(
     invoice_id: str,
