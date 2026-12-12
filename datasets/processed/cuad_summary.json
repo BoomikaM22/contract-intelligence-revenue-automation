@@ -1,0 +1,6 @@
+{
+  "total_contracts": 510,
+  "total_categories": 41,
+  "total_positive_clause_spans": 13823,
+  "output_file": "datasets/processed/cuad_contracts_processed.jsonl"
+}

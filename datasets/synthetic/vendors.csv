@@ -1,0 +1,51 @@
+id,name,email,tax_id,country,default_currency,is_synthetic
+vnd_001,"Rodriguez, Figueroa and Sanchez Systems",jillrhodes@miller.com,US-EIN-13-5614226,United Kingdom,USD,True
+vnd_002,Wagner Inc Solutions,jennifermiles@robinson-lawrence.com,US-EIN-23-2458591,Canada,USD,True
+vnd_003,Wolfe LLC Systems,eric51@james.com,US-EIN-21-4668136,United Kingdom,GBP,True
+vnd_004,"Baker, Williams and Stevens Labs",dudleynicholas@carter.com,US-EIN-13-4335942,Canada,USD,True
+vnd_005,"Lee, Jones and Stanley Services",tracie31@ramirez-reid.com,US-EIN-85-5667265,United States,USD,True
+vnd_006,Wood and Sons Services,jacqueline19@jackson.biz,US-EIN-53-5661907,United Kingdom,USD,True
+vnd_007,Mayo-Bowman Tech,gabriellecameron@perez.com,US-EIN-23-2556017,Canada,USD,True
+vnd_008,Adams-Clark Tech,jason76@ellis.net,US-EIN-54-5437923,United States,EUR,True
+vnd_009,"Baker, Richards and Hurst Labs",icox@snyder.com,US-EIN-25-7350753,United States,GBP,True
+vnd_010,"Moore, Becker and Carlson Tech",djames@king.com,US-EIN-90-7067228,United Kingdom,USD,True
+vnd_011,"Dyer, Potter and Mack Systems",daniel62@smith-bowen.com,US-EIN-94-4823498,Germany,USD,True
+vnd_012,"Gill, Romero and Rodriguez Solutions",meagan89@hernandez.net,US-EIN-22-7377459,Germany,EUR,True
+vnd_013,"Sellers, George and Burns Tech",hickmannatasha@allen-allen.org,US-EIN-30-7210606,Germany,USD,True
+vnd_014,Miller Group Tech,spenceamanda@anderson.net,US-EIN-99-2197935,United Kingdom,GBP,True
+vnd_015,Baker PLC Solutions,ibrandt@vaughn.com,US-EIN-30-8755439,Canada,USD,True
+vnd_016,Lam-Hayes Labs,jeffreymorgan@spencer.com,US-EIN-38-6440561,United States,USD,True
+vnd_017,Jones Inc Systems,chad34@washington.org,US-EIN-50-7730428,Germany,USD,True
+vnd_018,"Kennedy, Mueller and Aguirre Solutions",clintonhopkins@henderson-owens.com,US-EIN-82-6279418,United Kingdom,EUR,True
+vnd_019,"Valdez, Lucas and Brown Services",lauren13@lee.com,US-EIN-92-8698256,United Kingdom,USD,True
+vnd_020,White-Ford Solutions,ramosmichelle@garcia.com,US-EIN-41-5408072,Canada,GBP,True
+vnd_021,House and Sons Services,richardolson@barrera-martin.com,US-EIN-56-4679591,United Kingdom,GBP,True
+vnd_022,Baker-Bowers Services,smitchell@cowan.com,US-EIN-21-1790481,United States,USD,True
+vnd_023,Phillips Inc Solutions,adkinsbrian@woods.com,US-EIN-97-8082668,United States,EUR,True
+vnd_024,"Miller, Lopez and Larson Services",richarddavid@sanchez.biz,US-EIN-86-8852574,Germany,GBP,True
+vnd_025,"Silva, Mills and Donovan Systems",elizabethedwards@foster-powers.com,US-EIN-97-2921859,Germany,USD,True
+vnd_026,Stewart-Walton Systems,smithchristine@ferrell.com,US-EIN-47-8294150,United Kingdom,EUR,True
+vnd_027,Mahoney Inc Systems,mikemoore@warner.net,US-EIN-43-9398441,United Kingdom,GBP,True
+vnd_028,Contreras PLC Systems,sarah12@wilson-rodriguez.net,US-EIN-90-6007072,United Kingdom,USD,True
+vnd_029,Nelson PLC Tech,jenniferharris@farrell.com,US-EIN-30-9897858,United States,GBP,True
+vnd_030,Walters LLC Tech,smithkellie@whitney.biz,US-EIN-72-1326765,United States,USD,True
+vnd_031,"Smith, Jones and Ware Tech",amydavenport@tran.com,US-EIN-40-1971823,United Kingdom,GBP,True
+vnd_032,Nolan and Sons Systems,elizabethgomez@henson.com,US-EIN-20-9153566,United States,GBP,True
+vnd_033,Hancock and Sons Solutions,vjohnson@patton-jenkins.com,US-EIN-26-8973915,United Kingdom,USD,True
+vnd_034,Moore-Haynes Labs,ebrennan@gonzalez.com,US-EIN-87-8099076,United Kingdom,GBP,True
+vnd_035,Hoover-Savage Solutions,andrewlee@ramirez-jones.com,US-EIN-49-7693979,Germany,EUR,True
+vnd_036,May-Ross Labs,sheila14@carpenter.com,US-EIN-67-3030113,United Kingdom,USD,True
+vnd_037,Carlson LLC Systems,samuel81@lam-lee.com,US-EIN-53-1352896,United Kingdom,GBP,True
+vnd_038,"Graham, Meyer and Drake Solutions",michaeljones@mccall.com,US-EIN-10-2191066,United States,USD,True
+vnd_039,"Mccullough, Hunter and Estrada Systems",richard48@lee.biz,US-EIN-14-6543670,United States,GBP,True
+vnd_040,"Adkins, Thompson and Carroll Solutions",akelley@mitchell-jordan.org,US-EIN-45-9143903,United Kingdom,GBP,True
+vnd_041,"Pena, Marshall and Ramos Solutions",williamleon@jackson.org,US-EIN-83-8930103,United Kingdom,EUR,True
+vnd_042,Davis-Crane Services,emilywalker@hernandez.com,US-EIN-34-2582524,United States,EUR,True
+vnd_043,Carr-Mack Tech,operry@lee.com,US-EIN-64-7897151,Canada,USD,True
+vnd_044,Douglas Inc Systems,osbornejeffery@holmes.com,US-EIN-17-7754864,Germany,USD,True
+vnd_045,Anderson-Marshall Solutions,stephanie79@mcclain.info,US-EIN-34-4191175,Canada,USD,True
+vnd_046,Manning Group Services,pgreen@ramirez.com,US-EIN-33-5673212,Canada,USD,True
+vnd_047,Gonzales-Reeves Systems,josephflores@miller.com,US-EIN-66-2642635,United States,GBP,True
+vnd_048,"Lewis, Perry and Rivera Systems",nperry@price-carrillo.com,US-EIN-21-4965789,United Kingdom,EUR,True
+vnd_049,"James, Smith and Bell Services",acastaneda@adkins.com,US-EIN-71-4586084,Canada,USD,True
+vnd_050,Robinson-Graham Solutions,priceelizabeth@ramsey-pittman.com,US-EIN-58-1036161,Canada,USD,True

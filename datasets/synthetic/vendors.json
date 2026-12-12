@@ -1,0 +1,452 @@
+[
+  {
+    "id": "vnd_001",
+    "name": "Rodriguez, Figueroa and Sanchez Systems",
+    "email": "jillrhodes@miller.com",
+    "tax_id": "US-EIN-13-5614226",
+    "country": "United Kingdom",
+    "default_currency": "USD",
+    "is_synthetic": true
+  },
+  {
+    "id": "vnd_002",
+    "name": "Wagner Inc Solutions",
+    "email": "jennifermiles@robinson-lawrence.com",
+    "tax_id": "US-EIN-23-2458591",
+    "country": "Canada",
+    "default_currency": "USD",
+    "is_synthetic": true
+  },
+  {
+    "id": "vnd_003",
+    "name": "Wolfe LLC Systems",
+    "email": "eric51@james.com",
+    "tax_id": "US-EIN-21-4668136",
+    "country": "United Kingdom",
+    "default_currency": "GBP",
+    "is_synthetic": true
+  },
+  {
+    "id": "vnd_004",
+    "name": "Baker, Williams and Stevens Labs",
+    "email": "dudleynicholas@carter.com",
+    "tax_id": "US-EIN-13-4335942",
+    "country": "Canada",
+    "default_currency": "USD",
+    "is_synthetic": true
+  },
+  {
+    "id": "vnd_005",
+    "name": "Lee, Jones and Stanley Services",
+    "email": "tracie31@ramirez-reid.com",
+    "tax_id": "US-EIN-85-5667265",
+    "country": "United States",
+    "default_currency": "USD",
+    "is_synthetic": true
+  },
+  {
+    "id": "vnd_006",
+    "name": "Wood and Sons Services",
+    "email": "jacqueline19@jackson.biz",
+    "tax_id": "US-EIN-53-5661907",
+    "country": "United Kingdom",
+    "default_currency": "USD",
+    "is_synthetic": true
+  },
+  {
+    "id": "vnd_007",
+    "name": "Mayo-Bowman Tech",
+    "email": "gabriellecameron@perez.com",
+    "tax_id": "US-EIN-23-2556017",
+    "country": "Canada",
+    "default_currency": "USD",
+    "is_synthetic": true
+  },
+  {
+    "id": "vnd_008",
+    "name": "Adams-Clark Tech",
+    "email": "jason76@ellis.net",
+    "tax_id": "US-EIN-54-5437923",
+    "country": "United States",
+    "default_currency": "EUR",
+    "is_synthetic": true
+  },
+  {
+    "id": "vnd_009",
+    "name": "Baker, Richards and Hurst Labs",
+    "email": "icox@snyder.com",
+    "tax_id": "US-EIN-25-7350753",
+    "country": "United States",
+    "default_currency": "GBP",
+    "is_synthetic": true
+  },
+  {
+    "id": "vnd_010",
+    "name": "Moore, Becker and Carlson Tech",
+    "email": "djames@king.com",
+    "tax_id": "US-EIN-90-7067228",
+    "country": "United Kingdom",
+    "default_currency": "USD",
+    "is_synthetic": true
+  },
+  {
+    "id": "vnd_011",
+    "name": "Dyer, Potter and Mack Systems",
+    "email": "daniel62@smith-bowen.com",
+    "tax_id": "US-EIN-94-4823498",
+    "country": "Germany",
+    "default_currency": "USD",
+    "is_synthetic": true
+  },
+  {
+    "id": "vnd_012",
+    "name": "Gill, Romero and Rodriguez Solutions",
+    "email": "meagan89@hernandez.net",
+    "tax_id": "US-EIN-22-7377459",
+    "country": "Germany",
+    "default_currency": "EUR",
+    "is_synthetic": true
+  },
+  {
+    "id": "vnd_013",
+    "name": "Sellers, George and Burns Tech",
+    "email": "hickmannatasha@allen-allen.org",
+    "tax_id": "US-EIN-30-7210606",
+    "country": "Germany",
+    "default_currency": "USD",
+    "is_synthetic": true
+  },
+  {
+    "id": "vnd_014",
+    "name": "Miller Group Tech",
+    "email": "spenceamanda@anderson.net",
+    "tax_id": "US-EIN-99-2197935",
+    "country": "United Kingdom",
+    "default_currency": "GBP",
+    "is_synthetic": true
+  },
+  {
+    "id": "vnd_015",
+    "name": "Baker PLC Solutions",
+    "email": "ibrandt@vaughn.com",
+    "tax_id": "US-EIN-30-8755439",
+    "country": "Canada",
+    "default_currency": "USD",
+    "is_synthetic": true
+  },
+  {
+    "id": "vnd_016",
+    "name": "Lam-Hayes Labs",
+    "email": "jeffreymorgan@spencer.com",
+    "tax_id": "US-EIN-38-6440561",
+    "country": "United States",
+    "default_currency": "USD",
+    "is_synthetic": true
+  },
+  {
+    "id": "vnd_017",
+    "name": "Jones Inc Systems",
+    "email": "chad34@washington.org",
+    "tax_id": "US-EIN-50-7730428",
+    "country": "Germany",
+    "default_currency": "USD",
+    "is_synthetic": true
+  },
+  {
+    "id": "vnd_018",
+    "name": "Kennedy, Mueller and Aguirre Solutions",
+    "email": "clintonhopkins@henderson-owens.com",
+    "tax_id": "US-EIN-82-6279418",
+    "country": "United Kingdom",
+    "default_currency": "EUR",
+    "is_synthetic": true
+  },
+  {
+    "id": "vnd_019",
+    "name": "Valdez, Lucas and Brown Services",
+    "email": "lauren13@lee.com",
+    "tax_id": "US-EIN-92-8698256",
+    "country": "United Kingdom",
+    "default_currency": "USD",
+    "is_synthetic": true
+  },
+  {
+    "id": "vnd_020",
+    "name": "White-Ford Solutions",
+    "email": "ramosmichelle@garcia.com",
+    "tax_id": "US-EIN-41-5408072",
+    "country": "Canada",
+    "default_currency": "GBP",
+    "is_synthetic": true
+  },
+  {
+    "id": "vnd_021",
+    "name": "House and Sons Services",
+    "email": "richardolson@barrera-martin.com",
+    "tax_id": "US-EIN-56-4679591",
+    "country": "United Kingdom",
+    "default_currency": "GBP",
+    "is_synthetic": true
+  },
+  {
+    "id": "vnd_022",
+    "name": "Baker-Bowers Services",
+    "email": "smitchell@cowan.com",
+    "tax_id": "US-EIN-21-1790481",
+    "country": "United States",
+    "default_currency": "USD",
+    "is_synthetic": true
+  },
+  {
+    "id": "vnd_023",
+    "name": "Phillips Inc Solutions",
+    "email": "adkinsbrian@woods.com",
+    "tax_id": "US-EIN-97-8082668",
+    "country": "United States",
+    "default_currency": "EUR",
+    "is_synthetic": true
+  },
+  {
+    "id": "vnd_024",
+    "name": "Miller, Lopez and Larson Services",
+    "email": "richarddavid@sanchez.biz",
+    "tax_id": "US-EIN-86-8852574",
+    "country": "Germany",
+    "default_currency": "GBP",
+    "is_synthetic": true
+  },
+  {
+    "id": "vnd_025",
+    "name": "Silva, Mills and Donovan Systems",
+    "email": "elizabethedwards@foster-powers.com",
+    "tax_id": "US-EIN-97-2921859",
+    "country": "Germany",
+    "default_currency": "USD",
+    "is_synthetic": true
+  },
+  {
+    "id": "vnd_026",
+    "name": "Stewart-Walton Systems",
+    "email": "smithchristine@ferrell.com",
+    "tax_id": "US-EIN-47-8294150",
+    "country": "United Kingdom",
+    "default_currency": "EUR",
+    "is_synthetic": true
+  },
+  {
+    "id": "vnd_027",
+    "name": "Mahoney Inc Systems",
+    "email": "mikemoore@warner.net",
+    "tax_id": "US-EIN-43-9398441",
+    "country": "United Kingdom",
+    "default_currency": "GBP",
+    "is_synthetic": true
+  },
+  {
+    "id": "vnd_028",
+    "name": "Contreras PLC Systems",
+    "email": "sarah12@wilson-rodriguez.net",
+    "tax_id": "US-EIN-90-6007072",
+    "country": "United Kingdom",
+    "default_currency": "USD",
+    "is_synthetic": true
+  },
+  {
+    "id": "vnd_029",
+    "name": "Nelson PLC Tech",
+    "email": "jenniferharris@farrell.com",
+    "tax_id": "US-EIN-30-9897858",
+    "country": "United States",
+    "default_currency": "GBP",
+    "is_synthetic": true
+  },
+  {
+    "id": "vnd_030",
+    "name": "Walters LLC Tech",
+    "email": "smithkellie@whitney.biz",
+    "tax_id": "US-EIN-72-1326765",
+    "country": "United States",
+    "default_currency": "USD",
+    "is_synthetic": true
+  },
+  {
+    "id": "vnd_031",
+    "name": "Smith, Jones and Ware Tech",
+    "email": "amydavenport@tran.com",
+    "tax_id": "US-EIN-40-1971823",
+    "country": "United Kingdom",
+    "default_currency": "GBP",
+    "is_synthetic": true
+  },
+  {
+    "id": "vnd_032",
+    "name": "Nolan and Sons Systems",
+    "email": "elizabethgomez@henson.com",
+    "tax_id": "US-EIN-20-9153566",
+    "country": "United States",
+    "default_currency": "GBP",
+    "is_synthetic": true
+  },
+  {
+    "id": "vnd_033",
+    "name": "Hancock and Sons Solutions",
+    "email": "vjohnson@patton-jenkins.com",
+    "tax_id": "US-EIN-26-8973915",
+    "country": "United Kingdom",
+    "default_currency": "USD",
+    "is_synthetic": true
+  },
+  {
+    "id": "vnd_034",
+    "name": "Moore-Haynes Labs",
+    "email": "ebrennan@gonzalez.com",
+    "tax_id": "US-EIN-87-8099076",
+    "country": "United Kingdom",
+    "default_currency": "GBP",
+    "is_synthetic": true
+  },
+  {
+    "id": "vnd_035",
+    "name": "Hoover-Savage Solutions",
+    "email": "andrewlee@ramirez-jones.com",
+    "tax_id": "US-EIN-49-7693979",
+    "country": "Germany",
+    "default_currency": "EUR",
+    "is_synthetic": true
+  },
+  {
+    "id": "vnd_036",
+    "name": "May-Ross Labs",
+    "email": "sheila14@carpenter.com",
+    "tax_id": "US-EIN-67-3030113",
+    "country": "United Kingdom",
+    "default_currency": "USD",
+    "is_synthetic": true
+  },
+  {
+    "id": "vnd_037",
+    "name": "Carlson LLC Systems",
+    "email": "samuel81@lam-lee.com",
+    "tax_id": "US-EIN-53-1352896",
+    "country": "United Kingdom",
+    "default_currency": "GBP",
+    "is_synthetic": true
+  },
+  {
+    "id": "vnd_038",
+    "name": "Graham, Meyer and Drake Solutions",
+    "email": "michaeljones@mccall.com",
+    "tax_id": "US-EIN-10-2191066",
+    "country": "United States",
+    "default_currency": "USD",
+    "is_synthetic": true
+  },
+  {
+    "id": "vnd_039",
+    "name": "Mccullough, Hunter and Estrada Systems",
+    "email": "richard48@lee.biz",
+    "tax_id": "US-EIN-14-6543670",
+    "country": "United States",
+    "default_currency": "GBP",
+    "is_synthetic": true
+  },
+  {
+    "id": "vnd_040",
+    "name": "Adkins, Thompson and Carroll Solutions",
+    "email": "akelley@mitchell-jordan.org",
+    "tax_id": "US-EIN-45-9143903",
+    "country": "United Kingdom",
+    "default_currency": "GBP",
+    "is_synthetic": true
+  },
+  {
+    "id": "vnd_041",
+    "name": "Pena, Marshall and Ramos Solutions",
+    "email": "williamleon@jackson.org",
+    "tax_id": "US-EIN-83-8930103",
+    "country": "United Kingdom",
+    "default_currency": "EUR",
+    "is_synthetic": true
+  },
+  {
+    "id": "vnd_042",
+    "name": "Davis-Crane Services",
+    "email": "emilywalker@hernandez.com",
+    "tax_id": "US-EIN-34-2582524",
+    "country": "United States",
+    "default_currency": "EUR",
+    "is_synthetic": true
+  },
+  {
+    "id": "vnd_043",
+    "name": "Carr-Mack Tech",
+    "email": "operry@lee.com",
+    "tax_id": "US-EIN-64-7897151",
+    "country": "Canada",
+    "default_currency": "USD",
+    "is_synthetic": true
+  },
+  {
+    "id": "vnd_044",
+    "name": "Douglas Inc Systems",
+    "email": "osbornejeffery@holmes.com",
+    "tax_id": "US-EIN-17-7754864",
+    "country": "Germany",
+    "default_currency": "USD",
+    "is_synthetic": true
+  },
+  {
+    "id": "vnd_045",
+    "name": "Anderson-Marshall Solutions",
+    "email": "stephanie79@mcclain.info",
+    "tax_id": "US-EIN-34-4191175",
+    "country": "Canada",
+    "default_currency": "USD",
+    "is_synthetic": true
+  },
+  {
+    "id": "vnd_046",
+    "name": "Manning Group Services",
+    "email": "pgreen@ramirez.com",
+    "tax_id": "US-EIN-33-5673212",
+    "country": "Canada",
+    "default_currency": "USD",
+    "is_synthetic": true
+  },
+  {
+    "id": "vnd_047",
+    "name": "Gonzales-Reeves Systems",
+    "email": "josephflores@miller.com",
+    "tax_id": "US-EIN-66-2642635",
+    "country": "United States",
+    "default_currency": "GBP",
+    "is_synthetic": true
+  },
+  {
+    "id": "vnd_048",
+    "name": "Lewis, Perry and Rivera Systems",
+    "email": "nperry@price-carrillo.com",
+    "tax_id": "US-EIN-21-4965789",
+    "country": "United Kingdom",
+    "default_currency": "EUR",
+    "is_synthetic": true
+  },
+  {
+    "id": "vnd_049",
+    "name": "James, Smith and Bell Services",
+    "email": "acastaneda@adkins.com",
+    "tax_id": "US-EIN-71-4586084",
+    "country": "Canada",
+    "default_currency": "USD",
+    "is_synthetic": true
+  },
+  {
+    "id": "vnd_050",
+    "name": "Robinson-Graham Solutions",
+    "email": "priceelizabeth@ramsey-pittman.com",
+    "tax_id": "US-EIN-58-1036161",
+    "country": "Canada",
+    "default_currency": "USD",
+    "is_synthetic": true
+  }
+]

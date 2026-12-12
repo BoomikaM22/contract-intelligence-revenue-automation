@@ -1,0 +1,157 @@
+"""Financial analytics, dashboard metrics, notifications, and audit-log endpoints."""
+from collections import defaultdict
+from typing import Any, Dict
+
+from fastapi import APIRouter, Depends, Query
+
+from app.core.security import get_current_user
+from app.database.mongo import get_db
+
+router = APIRouter(tags=["Analytics & Governance"])
+
+
+@router.get("/analytics/dashboard")
+def get_dashboard_stats(current_user: Dict[str, Any] = Depends(get_current_user)):
+    db = get_db()
+    org_id = current_user["organization_id"]
+
+    contracts = list(db.contracts.find({"organization_id": org_id}, {"_id": 0}))
+    invoices = list(db.invoices.find({"organization_id": org_id}, {"_id": 0}))
+
+    total_contracts = len(contracts)
+    active_contracts = sum(1 for c in contracts if c.get("status") in ("Active", "Expiring Soon"))
+    expiring_contracts = sum(1 for c in contracts if c.get("status") == "Expiring Soon")
+
+    total_invoices = len(invoices)
+    total_revenue = round(sum(float(i.get("total_amount", 0.0)) for i in invoices), 2)
+    collected_revenue = round(sum(float(i.get("paid_amount", 0.0)) for i in invoices), 2)
+    outstanding_revenue = round(sum(float(i.get("balance_due", 0.0)) for i in invoices), 2)
+    overdue_invoices = sum(1 for i in invoices if i.get("status") == "Overdue")
+    pending_approvals = sum(
+        1
+        for i in invoices
+        if i.get("status") in ("Pending Approval", "Disputed")
+        or i.get("po_match_status") in ("MISMATCH", "MISSING_PO")
+        or i.get("duplicate_status") in ("CONFIRMED_DUPLICATE", "POTENTIAL_DUPLICATE")
+    )
+    collection_rate = round((collected_revenue / total_revenue) * 100, 2) if total_revenue > 0 else 0.0
+
+    status_counts: Dict[str, int] = defaultdict(int)
+    monthly_map: Dict[str, Dict[str, float]] = {}
+
+    for inv in invoices:
+        status_counts[inv.get("status", "Draft")] += 1
+        month = (inv.get("issue_date") or "2026-01")[:7]
+        if month not in monthly_map:
+            monthly_map[month] = {"month": month, "billed": 0.0, "collected": 0.0}
+        monthly_map[month]["billed"] = round(monthly_map[month]["billed"] + float(inv.get("total_amount", 0.0)), 2)
+        monthly_map[month]["collected"] = round(monthly_map[month]["collected"] + float(inv.get("paid_amount", 0.0)), 2)
+
+    monthly_revenue = [monthly_map[k] for k in sorted(monthly_map.keys())]
+    status_distribution = [{"status": k, "count": v} for k, v in sorted(status_counts.items())]
+
+    return {
+        "total_contracts": total_contracts,
+        "active_contracts": active_contracts,
+        "expiring_contracts": expiring_contracts,
+        "total_invoices": total_invoices,
+        "total_revenue": total_revenue,
+        "collected_revenue": collected_revenue,
+        "outstanding_revenue": outstanding_revenue,
+        "overdue_invoices": overdue_invoices,
+        "pending_approvals": pending_approvals,
+        "payment_collection_rate": collection_rate,
+        "monthly_revenue": monthly_revenue,
+        "invoice_status_distribution": status_distribution,
+    }
+
+
+@router.get("/analytics/revenue")
+def get_revenue_analytics(current_user: Dict[str, Any] = Depends(get_current_user)):
+    db = get_db()
+    org_id = current_user["organization_id"]
+    invoices = list(db.invoices.find({"organization_id": org_id}, {"_id": 0}))
+
+    by_vendor: Dict[str, float] = defaultdict(float)
+    by_month: Dict[str, Dict[str, float]] = {}
+
+    for inv in invoices:
+        vendor = inv.get("vendor_name") or "Unknown"
+        by_vendor[vendor] += float(inv.get("total_amount", 0.0))
+        month = (inv.get("issue_date") or "2026-01")[:7]
+        if month not in by_month:
+            by_month[month] = {"month": month, "billed": 0.0, "collected": 0.0, "outstanding": 0.0}
+        by_month[month]["billed"] = round(by_month[month]["billed"] + float(inv.get("total_amount", 0.0)), 2)
+        by_month[month]["collected"] = round(by_month[month]["collected"] + float(inv.get("paid_amount", 0.0)), 2)
+        by_month[month]["outstanding"] = round(by_month[month]["outstanding"] + float(inv.get("balance_due", 0.0)), 2)
+
+    top_vendors = [
+        {"vendor": k, "total_billed": round(v, 2)}
+        for k, v in sorted(by_vendor.items(), key=lambda x: x[1], reverse=True)[:10]
+    ]
+    return {
+        "monthly_series": [by_month[k] for k in sorted(by_month.keys())],
+        "top_vendors": top_vendors,
+    }
+
+
+@router.get("/analytics/invoices")
+def get_invoice_analytics(current_user: Dict[str, Any] = Depends(get_current_user)):
+    db = get_db()
+    org_id = current_user["organization_id"]
+    invoices = list(db.invoices.find({"organization_id": org_id}, {"_id": 0}))
+
+    status_counts: Dict[str, int] = defaultdict(int)
+    po_match_counts: Dict[str, int] = defaultdict(int)
+    dup_counts: Dict[str, int] = defaultdict(int)
+
+    for inv in invoices:
+        status_counts[inv.get("status", "Draft")] += 1
+        po_match_counts[inv.get("po_match_status", "UNKNOWN")] += 1
+        dup_counts[inv.get("duplicate_status", "NONE")] += 1
+
+    return {
+        "total": len(invoices),
+        "by_status": [{"status": k, "count": v} for k, v in status_counts.items()],
+        "by_po_match": [{"match_status": k, "count": v} for k, v in po_match_counts.items()],
+        "by_duplicate_status": [{"duplicate_status": k, "count": v} for k, v in dup_counts.items()],
+    }
+
+
+@router.get("/notifications")
+def list_notifications(
+    limit: int = Query(default=50, ge=1, le=200),
+    current_user: Dict[str, Any] = Depends(get_current_user),
+):
+    db = get_db()
+    items = list(
+        db.notifications.find({"organization_id": current_user["organization_id"]}, {"_id": 0})
+        .sort("created_at", -1)
+        .limit(limit)
+    )
+    unread = sum(1 for n in items if not n.get("is_read"))
+    return {"total": len(items), "unread": unread, "items": items}
+
+
+@router.post("/notifications/{notif_id}/read")
+def mark_notification_read(notif_id: str, current_user: Dict[str, Any] = Depends(get_current_user)):
+    db = get_db()
+    db.notifications.update_one(
+        {"id": notif_id, "organization_id": current_user["organization_id"]},
+        {"$set": {"is_read": True}},
+    )
+    return {"ok": True}
+
+
+@router.get("/audit-logs")
+def list_audit_logs(
+    limit: int = Query(default=50, ge=1, le=200),
+    current_user: Dict[str, Any] = Depends(get_current_user),
+):
+    db = get_db()
+    items = list(
+        db.audit_logs.find({"organization_id": current_user["organization_id"]}, {"_id": 0})
+        .sort("timestamp", -1)
+        .limit(limit)
+    )
+    return {"total": len(items), "items": items}

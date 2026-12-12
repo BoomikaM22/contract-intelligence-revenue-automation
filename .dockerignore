@@ -1,0 +1,13 @@
+.git
+.env
+.env.*
+node_modules
+__pycache__
+*.pyc
+.pytest_cache
+chroma_db
+uploads
+datasets/raw
+*.sqlite
+*.db
+.DS_Store

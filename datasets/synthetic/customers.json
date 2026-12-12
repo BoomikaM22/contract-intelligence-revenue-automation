@@ -1,0 +1,242 @@
+[
+  {
+    "id": "cst_001",
+    "name": "Ferguson, Meadows and Vargas",
+    "email": "millerroy@white-green.com",
+    "industry": "Logistics",
+    "country": "Germany",
+    "is_synthetic": true
+  },
+  {
+    "id": "cst_002",
+    "name": "Gibson LLC",
+    "email": "aramirez@conley-ruiz.net",
+    "industry": "Logistics",
+    "country": "Canada",
+    "is_synthetic": true
+  },
+  {
+    "id": "cst_003",
+    "name": "Cooke LLC",
+    "email": "debraharrington@williams.com",
+    "industry": "Healthcare",
+    "country": "United Kingdom",
+    "is_synthetic": true
+  },
+  {
+    "id": "cst_004",
+    "name": "Hernandez, Martinez and Caldwell",
+    "email": "stevenscott@jackson-lawson.com",
+    "industry": "SaaS",
+    "country": "United Kingdom",
+    "is_synthetic": true
+  },
+  {
+    "id": "cst_005",
+    "name": "Oconnell Inc",
+    "email": "hickmanbarbara@sanders-espinoza.com",
+    "industry": "FinTech",
+    "country": "United States",
+    "is_synthetic": true
+  },
+  {
+    "id": "cst_006",
+    "name": "Vaughn, Burton and Garcia",
+    "email": "melissa91@patton.com",
+    "industry": "Manufacturing",
+    "country": "Germany",
+    "is_synthetic": true
+  },
+  {
+    "id": "cst_007",
+    "name": "Hunter LLC",
+    "email": "atkinsonlynn@hamilton.info",
+    "industry": "FinTech",
+    "country": "United States",
+    "is_synthetic": true
+  },
+  {
+    "id": "cst_008",
+    "name": "Hernandez, Thompson and Boyd",
+    "email": "christina87@graham-simon.com",
+    "industry": "Retail",
+    "country": "Canada",
+    "is_synthetic": true
+  },
+  {
+    "id": "cst_009",
+    "name": "Christian-Rivas",
+    "email": "ramirezshannon@hudson-barnett.com",
+    "industry": "Retail",
+    "country": "United Kingdom",
+    "is_synthetic": true
+  },
+  {
+    "id": "cst_010",
+    "name": "Snyder LLC",
+    "email": "tonykelly@peterson-beard.com",
+    "industry": "FinTech",
+    "country": "United States",
+    "is_synthetic": true
+  },
+  {
+    "id": "cst_011",
+    "name": "Smith, Vaughan and Miller",
+    "email": "wfreeman@vaughn.info",
+    "industry": "Healthcare",
+    "country": "United States",
+    "is_synthetic": true
+  },
+  {
+    "id": "cst_012",
+    "name": "Mcguire-Davis",
+    "email": "richardsanchez@perkins.biz",
+    "industry": "Retail",
+    "country": "United States",
+    "is_synthetic": true
+  },
+  {
+    "id": "cst_013",
+    "name": "Pierce, Bell and Chavez",
+    "email": "john13@wilson-herrera.com",
+    "industry": "Manufacturing",
+    "country": "United Kingdom",
+    "is_synthetic": true
+  },
+  {
+    "id": "cst_014",
+    "name": "Robinson Group",
+    "email": "jenny89@hooper-wall.com",
+    "industry": "Logistics",
+    "country": "United States",
+    "is_synthetic": true
+  },
+  {
+    "id": "cst_015",
+    "name": "Ward LLC",
+    "email": "ericksondavid@mccann.com",
+    "industry": "Retail",
+    "country": "United Kingdom",
+    "is_synthetic": true
+  },
+  {
+    "id": "cst_016",
+    "name": "Raymond, Little and Mullins",
+    "email": "salasaudrey@mendoza-peterson.com",
+    "industry": "Retail",
+    "country": "United States",
+    "is_synthetic": true
+  },
+  {
+    "id": "cst_017",
+    "name": "Everett-Woods",
+    "email": "moralescharles@parks.com",
+    "industry": "Retail",
+    "country": "United States",
+    "is_synthetic": true
+  },
+  {
+    "id": "cst_018",
+    "name": "Mcknight Inc",
+    "email": "yobrien@perez.info",
+    "industry": "Logistics",
+    "country": "Germany",
+    "is_synthetic": true
+  },
+  {
+    "id": "cst_019",
+    "name": "Dalton-Branch",
+    "email": "ashley09@garcia.com",
+    "industry": "SaaS",
+    "country": "United Kingdom",
+    "is_synthetic": true
+  },
+  {
+    "id": "cst_020",
+    "name": "Miller, Allen and Arnold",
+    "email": "aaronhayes@harrison.com",
+    "industry": "Manufacturing",
+    "country": "Germany",
+    "is_synthetic": true
+  },
+  {
+    "id": "cst_021",
+    "name": "Heath, Jones and Hall",
+    "email": "kristin93@wilson-walker.com",
+    "industry": "Healthcare",
+    "country": "Germany",
+    "is_synthetic": true
+  },
+  {
+    "id": "cst_022",
+    "name": "Serrano-Jones",
+    "email": "lauralarson@morse.com",
+    "industry": "Logistics",
+    "country": "United Kingdom",
+    "is_synthetic": true
+  },
+  {
+    "id": "cst_023",
+    "name": "Powell, Nelson and Fernandez",
+    "email": "cmiller@navarro-munoz.com",
+    "industry": "Manufacturing",
+    "country": "Germany",
+    "is_synthetic": true
+  },
+  {
+    "id": "cst_024",
+    "name": "Perez Ltd",
+    "email": "keyemily@johnston-hines.com",
+    "industry": "Logistics",
+    "country": "Germany",
+    "is_synthetic": true
+  },
+  {
+    "id": "cst_025",
+    "name": "Stone-Ramos",
+    "email": "howard96@olsen.biz",
+    "industry": "FinTech",
+    "country": "United States",
+    "is_synthetic": true
+  },
+  {
+    "id": "cst_026",
+    "name": "Morris-Garcia",
+    "email": "marksteele@bates-morales.net",
+    "industry": "Logistics",
+    "country": "United States",
+    "is_synthetic": true
+  },
+  {
+    "id": "cst_027",
+    "name": "Gibson LLC",
+    "email": "marcus68@sandoval.info",
+    "industry": "FinTech",
+    "country": "United Kingdom",
+    "is_synthetic": true
+  },
+  {
+    "id": "cst_028",
+    "name": "Brown-Stone",
+    "email": "wgarrett@harris.com",
+    "industry": "Retail",
+    "country": "Germany",
+    "is_synthetic": true
+  },
+  {
+    "id": "cst_029",
+    "name": "Kim-Wolfe",
+    "email": "johnsoncrystal@mckinney.net",
+    "industry": "Healthcare",
+    "country": "Germany",
+    "is_synthetic": true
+  },
+  {
+    "id": "cst_030",
+    "name": "Tran Inc",
+    "email": "victoriadurham@valentine-holland.com",
+    "industry": "FinTech",
+    "country": "United Kingdom",
+    "is_synthetic": true
+  }
+]

@@ -1,0 +1,101 @@
+scenario_id,invoice_id,invoice_number,scenario_type,po_match_status,duplicate_status,contract_status,expected_total,invoiced_total,is_synthetic
+disc_001,inv_0401,INV-2026-0401,duplicate_invoice,EXACT_MATCH,POTENTIAL_DUPLICATE,Expired,32519.03,2084.4,True
+disc_002,inv_0402,INV-2026-0002,duplicate_invoice,EXACT_MATCH,CONFIRMED_DUPLICATE,Expired,3478.14,34020.19,True
+disc_003,inv_0403,INV-2026-0403,duplicate_invoice,EXACT_MATCH,POTENTIAL_DUPLICATE,Expired,4328.15,22136.09,True
+disc_004,inv_0404,INV-2026-0004,duplicate_invoice,EXACT_MATCH,CONFIRMED_DUPLICATE,Expired,34755.26,13643.95,True
+disc_005,inv_0405,INV-2026-0405,duplicate_invoice,EXACT_MATCH,POTENTIAL_DUPLICATE,Expired,64249.01,13608.54,True
+disc_006,inv_0406,INV-2026-0006,duplicate_invoice,EXACT_MATCH,CONFIRMED_DUPLICATE,Expired,51339.87,32321.37,True
+disc_007,inv_0407,INV-2026-0407,duplicate_invoice,EXACT_MATCH,POTENTIAL_DUPLICATE,Expired,22302.93,393.9,True
+disc_008,inv_0408,INV-2026-0008,duplicate_invoice,EXACT_MATCH,CONFIRMED_DUPLICATE,Expired,12214.52,13756.86,True
+disc_009,inv_0409,INV-2026-0409,duplicate_invoice,EXACT_MATCH,POTENTIAL_DUPLICATE,Expired,18225.84,71351.5,True
+disc_010,inv_0410,INV-2026-0010,duplicate_invoice,EXACT_MATCH,CONFIRMED_DUPLICATE,Expired,55313.66,46075.86,True
+disc_011,inv_0411,INV-2026-0411,duplicate_invoice,EXACT_MATCH,POTENTIAL_DUPLICATE,Expired,31074.08,1043.37,True
+disc_012,inv_0412,INV-2026-0012,duplicate_invoice,EXACT_MATCH,CONFIRMED_DUPLICATE,Expired,15282.95,17123.32,True
+disc_013,inv_0413,INV-2026-0413,duplicate_invoice,EXACT_MATCH,POTENTIAL_DUPLICATE,Expired,41886.72,45356.72,True
+disc_014,inv_0414,INV-2026-0014,duplicate_invoice,EXACT_MATCH,CONFIRMED_DUPLICATE,Expired,62845.04,29250.55,True
+disc_015,inv_0415,INV-2026-0415,duplicate_invoice,EXACT_MATCH,POTENTIAL_DUPLICATE,Expired,6715.76,64083.07,True
+disc_016,inv_0416,INV-2026-0016,duplicate_invoice,EXACT_MATCH,CONFIRMED_DUPLICATE,Expiring Soon,10664.68,21521.46,True
+disc_017,inv_0417,INV-2026-0417,duplicate_invoice,EXACT_MATCH,POTENTIAL_DUPLICATE,Expiring Soon,12486.16,73902.0,True
+disc_018,inv_0418,INV-2026-0018,duplicate_invoice,EXACT_MATCH,CONFIRMED_DUPLICATE,Expiring Soon,37553.5,18471.14,True
+disc_019,inv_0419,INV-2026-0419,duplicate_invoice,EXACT_MATCH,POTENTIAL_DUPLICATE,Expiring Soon,6963.78,8534.16,True
+disc_020,inv_0420,INV-2026-0020,duplicate_invoice,EXACT_MATCH,CONFIRMED_DUPLICATE,Expiring Soon,11921.96,29461.95,True
+disc_021,inv_0421,INV-2026-0421,incorrect_amount,MISMATCH,NONE,Expiring Soon,38937.02,50643.72,True
+disc_022,inv_0422,INV-2026-0422,incorrect_amount,MISMATCH,NONE,Expiring Soon,31206.04,31792.5,True
+disc_023,inv_0423,INV-2026-0423,incorrect_amount,MISMATCH,NONE,Expiring Soon,12618.85,17035.4,True
+disc_024,inv_0424,INV-2026-0424,incorrect_amount,MISMATCH,NONE,Expiring Soon,34669.74,43008.63,True
+disc_025,inv_0425,INV-2026-0425,incorrect_amount,MISMATCH,NONE,Expiring Soon,3624.8,4490.06,True
+disc_026,inv_0426,INV-2026-0426,incorrect_amount,MISMATCH,NONE,Expiring Soon,6083.49,7256.26,True
+disc_027,inv_0427,INV-2026-0427,incorrect_amount,MISMATCH,NONE,Expiring Soon,51772.39,68985.43,True
+disc_028,inv_0428,INV-2026-0428,incorrect_amount,MISMATCH,NONE,Expiring Soon,28039.31,28679.72,True
+disc_029,inv_0429,INV-2026-0429,incorrect_amount,MISMATCH,NONE,Expiring Soon,29988.87,30441.78,True
+disc_030,inv_0430,INV-2026-0430,incorrect_amount,MISMATCH,NONE,Expiring Soon,5834.04,7875.92,True
+disc_031,inv_0431,INV-2026-0431,incorrect_amount,MISMATCH,NONE,Active,4192.82,5660.31,True
+disc_032,inv_0432,INV-2026-0432,incorrect_amount,MISMATCH,NONE,Active,13642.11,14143.14,True
+disc_033,inv_0433,INV-2026-0433,incorrect_amount,MISMATCH,NONE,Active,39335.52,50665.28,True
+disc_034,inv_0434,INV-2026-0434,incorrect_amount,MISMATCH,NONE,Active,48375.66,51691.77,True
+disc_035,inv_0435,INV-2026-0435,incorrect_amount,MISMATCH,NONE,Active,32762.05,33569.46,True
+disc_036,inv_0436,INV-2026-0436,incorrect_amount,MISMATCH,NONE,Active,13727.32,18531.89,True
+disc_037,inv_0437,INV-2026-0437,incorrect_amount,MISMATCH,NONE,Active,927.42,1252.01,True
+disc_038,inv_0438,INV-2026-0438,incorrect_amount,MISMATCH,NONE,Active,2403.3,3244.41,True
+disc_039,inv_0439,INV-2026-0439,incorrect_amount,MISMATCH,NONE,Active,18317.24,18948.65,True
+disc_040,inv_0440,INV-2026-0440,incorrect_amount,MISMATCH,NONE,Active,3264.14,4406.56,True
+disc_041,inv_0441,INV-2026-0441,missing_po,MISSING_PO,NONE,Active,,48649.9,True
+disc_042,inv_0442,INV-2026-0442,missing_po,MISSING_PO,NONE,Active,,32760.94,True
+disc_043,inv_0443,INV-2026-0443,missing_po,MISSING_PO,NONE,Active,,63554.05,True
+disc_044,inv_0444,INV-2026-0444,missing_po,MISSING_PO,NONE,Active,,76886.14,True
+disc_045,inv_0445,INV-2026-0445,missing_po,MISSING_PO,NONE,Active,,28608.16,True
+disc_046,inv_0446,INV-2026-0446,missing_po,MISSING_PO,NONE,Active,,23332.99,True
+disc_047,inv_0447,INV-2026-0447,missing_po,MISSING_PO,NONE,Active,,33514.41,True
+disc_048,inv_0448,INV-2026-0448,missing_po,MISSING_PO,NONE,Active,,6117.87,True
+disc_049,inv_0449,INV-2026-0449,missing_po,MISSING_PO,NONE,Active,,2626.43,True
+disc_050,inv_0450,INV-2026-0450,missing_po,MISSING_PO,NONE,Active,,61417.83,True
+disc_051,inv_0451,INV-2026-0451,missing_po,MISSING_PO,NONE,Expired,,2084.4,True
+disc_052,inv_0452,INV-2026-0452,missing_po,MISSING_PO,NONE,Expired,,34020.19,True
+disc_053,inv_0453,INV-2026-0453,missing_po,MISSING_PO,NONE,Expired,,22136.09,True
+disc_054,inv_0454,INV-2026-0454,missing_po,MISSING_PO,NONE,Expired,,13643.95,True
+disc_055,inv_0455,INV-2026-0455,missing_po,MISSING_PO,NONE,Expired,,13608.54,True
+disc_056,inv_0456,INV-2026-0456,missing_po,MISSING_PO,NONE,Expired,,32321.37,True
+disc_057,inv_0457,INV-2026-0457,missing_po,MISSING_PO,NONE,Expired,,393.9,True
+disc_058,inv_0458,INV-2026-0458,missing_po,MISSING_PO,NONE,Expired,,13756.86,True
+disc_059,inv_0459,INV-2026-0459,missing_po,MISSING_PO,NONE,Expired,,71351.5,True
+disc_060,inv_0460,INV-2026-0460,missing_po,MISSING_PO,NONE,Expired,,46075.86,True
+disc_061,inv_0461,INV-2026-0461,incorrect_payment_terms,EXACT_MATCH,NONE,Expired,1043.37,1043.37,True
+disc_062,inv_0462,INV-2026-0462,expired_contract,MISSING_PO,NONE,Expired,,17123.32,True
+disc_063,inv_0463,INV-2026-0463,incorrect_payment_terms,EXACT_MATCH,NONE,Expired,45356.72,45356.72,True
+disc_064,inv_0464,INV-2026-0464,expired_contract,MISSING_PO,NONE,Expired,,29250.55,True
+disc_065,inv_0465,INV-2026-0465,incorrect_payment_terms,EXACT_MATCH,NONE,Expired,64083.07,64083.07,True
+disc_066,inv_0466,INV-2026-0466,expired_contract,MISSING_PO,NONE,Expired,,21521.46,True
+disc_067,inv_0467,INV-2026-0467,incorrect_payment_terms,EXACT_MATCH,NONE,Expiring Soon,73902.0,73902.0,True
+disc_068,inv_0468,INV-2026-0468,expired_contract,MISSING_PO,NONE,Expired,,18471.14,True
+disc_069,inv_0469,INV-2026-0469,incorrect_payment_terms,EXACT_MATCH,NONE,Expiring Soon,8534.16,8534.16,True
+disc_070,inv_0470,INV-2026-0470,expired_contract,MISSING_PO,NONE,Expired,,29461.95,True
+disc_071,inv_0471,INV-2026-0471,incorrect_payment_terms,EXACT_MATCH,NONE,Expiring Soon,29606.44,29606.44,True
+disc_072,inv_0472,INV-2026-0472,expired_contract,MISSING_PO,NONE,Expired,,55390.05,True
+disc_073,inv_0473,INV-2026-0473,incorrect_payment_terms,EXACT_MATCH,NONE,Expiring Soon,19144.68,19144.68,True
+disc_074,inv_0474,INV-2026-0474,expired_contract,MISSING_PO,NONE,Expired,,8180.94,True
+disc_075,inv_0475,INV-2026-0475,incorrect_payment_terms,EXACT_MATCH,NONE,Expiring Soon,27430.38,27430.38,True
+disc_076,inv_0476,INV-2026-0476,expired_contract,MISSING_PO,NONE,Expired,,64767.89,True
+disc_077,inv_0477,INV-2026-0477,incorrect_payment_terms,EXACT_MATCH,NONE,Expiring Soon,13828.69,13828.69,True
+disc_078,inv_0478,INV-2026-0478,expired_contract,MISSING_PO,NONE,Expired,,10566.18,True
+disc_079,inv_0479,INV-2026-0479,incorrect_payment_terms,EXACT_MATCH,NONE,Expiring Soon,16716.82,16716.82,True
+disc_080,inv_0480,INV-2026-0480,expired_contract,MISSING_PO,NONE,Expired,,45049.87,True
+disc_081,inv_0481,INV-2026-0481,tax_discrepancy,MISMATCH,NONE,Active,51503.57,56272.42,True
+disc_082,inv_0482,INV-2026-0482,tax_discrepancy,MISMATCH,NONE,Active,25835.76,28227.96,True
+disc_083,inv_0483,INV-2026-0483,tax_discrepancy,MISMATCH,NONE,Active,13343.03,14578.5,True
+disc_084,inv_0484,INV-2026-0484,tax_discrepancy,MISMATCH,NONE,Active,14783.86,16152.74,True
+disc_085,inv_0485,INV-2026-0485,tax_discrepancy,MISMATCH,NONE,Active,14261.86,15582.41,True
+disc_086,inv_0486,INV-2026-0486,tax_discrepancy,MISMATCH,NONE,Active,11658.17,12737.63,True
+disc_087,inv_0487,INV-2026-0487,tax_discrepancy,MISMATCH,NONE,Active,32447.69,35452.11,True
+disc_088,inv_0488,INV-2026-0488,tax_discrepancy,MISMATCH,NONE,Active,21235.35,23201.58,True
+disc_089,inv_0489,INV-2026-0489,tax_discrepancy,MISMATCH,NONE,Active,12910.87,14106.32,True
+disc_090,inv_0490,INV-2026-0490,tax_discrepancy,MISMATCH,NONE,Active,7206.95,7874.26,True
+disc_091,inv_0491,INV-2026-0491,tax_discrepancy,MISMATCH,NONE,Active,36642.6,40035.43,True
+disc_092,inv_0492,INV-2026-0492,tax_discrepancy,MISMATCH,NONE,Active,7364.88,8046.81,True
+disc_093,inv_0493,INV-2026-0493,tax_discrepancy,MISMATCH,NONE,Active,5215.75,5698.69,True
+disc_094,inv_0494,INV-2026-0494,tax_discrepancy,MISMATCH,NONE,Active,50383.21,55048.32,True
+disc_095,inv_0495,INV-2026-0495,tax_discrepancy,MISMATCH,NONE,Active,17186.91,18778.3,True
+disc_096,inv_0496,INV-2026-0496,tax_discrepancy,MISMATCH,NONE,Active,41812.42,45683.94,True
+disc_097,inv_0497,INV-2026-0497,tax_discrepancy,MISMATCH,NONE,Active,10003.33,10929.56,True
+disc_098,inv_0498,INV-2026-0498,tax_discrepancy,MISMATCH,NONE,Active,21451.67,23437.94,True
+disc_099,inv_0499,INV-2026-0499,tax_discrepancy,MISMATCH,NONE,Active,22013.91,24052.23,True
+disc_100,inv_0500,INV-2026-0500,tax_discrepancy,MISMATCH,NONE,Active,5531.55,6043.74,True
