@@ -22,6 +22,7 @@ import {
 import { useAuth } from '../context/AuthContext';
 import api from '../services/api';
 import CommandPalette from './CommandPalette';
+import Footer from './Footer';
 
 const NAV_GROUPS = [
   {
@@ -237,8 +238,11 @@ export default function Layout() {
           </div>
         </header>
 
-        <main className="flex-1 p-4 lg:p-8 overflow-y-auto">
-          <Outlet />
+        <main className="flex-1 flex flex-col overflow-y-auto">
+          <div key={location.pathname} className="flex-1 p-4 lg:p-8 animate-page-enter">
+            <Outlet />
+          </div>
+          <Footer />
         </main>
       </div>
     </div>

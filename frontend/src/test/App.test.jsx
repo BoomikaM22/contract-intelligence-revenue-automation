@@ -6,6 +6,7 @@ import Login from '../pages/Login';
 import Register from '../pages/Register';
 import StatusBadge from '../components/StatusBadge';
 import Dashboard from '../pages/Dashboard';
+import Footer from '../components/Footer';
 import api from '../services/api';
 
 vi.mock('../context/AuthContext', () => ({
@@ -109,5 +110,18 @@ describe('ContractIQ Frontend Tests', () => {
 
     expect(await screen.findByText(/Unable to load dashboard/i)).toBeInTheDocument();
     expect(screen.getByText(/Database unreachable/i)).toBeInTheDocument();
+  });
+
+  it('renders enterprise Footer with contact details and interactive support modal', async () => {
+    render(
+      <MemoryRouter>
+        <Footer />
+      </MemoryRouter>
+    );
+    expect(screen.getByText('support@contractiq.ai')).toBeInTheDocument();
+    expect(screen.getByText('+1 (415) 890-4210')).toBeInTheDocument();
+    expect(screen.getByText(/548 Market St/i)).toBeInTheDocument();
+    fireEvent.click(screen.getByRole('button', { name: /Contact Support Team/i }));
+    expect(await screen.findByText(/Contact ContractIQ Support/i)).toBeInTheDocument();
   });
 });

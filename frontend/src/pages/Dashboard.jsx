@@ -54,7 +54,7 @@ function KpiCard({ title, value, subtitle, badge, icon: Icon, tone = 'indigo', t
   return (
     <Link
       to={to || '#'}
-      className="group bg-white rounded-2xl border border-slate-200/90 p-5 shadow-sm hover:shadow-md hover:border-indigo-200 transition-all flex flex-col justify-between"
+      className="group card-hover bg-white rounded-2xl border border-slate-200/90 p-5 shadow-sm hover:shadow-md hover:border-indigo-200 flex flex-col justify-between"
     >
       <div className="flex items-start justify-between gap-3">
         <div className={`p-2.5 rounded-xl ring-4 ${t.ring}`}>

@@ -2,6 +2,7 @@ import React, { useState } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
 import { Bot, CheckCircle2, FileCheck2, ShieldCheck, Sparkles } from 'lucide-react';
 import { useAuth } from '../context/AuthContext';
+import Footer from '../components/Footer';
 
 export default function Login() {
   const { login } = useAuth();
@@ -35,7 +36,8 @@ export default function Login() {
   };
 
   return (
-    <div className="min-h-screen grid lg:grid-cols-2 bg-slate-950">
+    <div className="min-h-screen flex flex-col bg-slate-950">
+      <div className="flex-1 grid lg:grid-cols-2">
       {/* Left Brand Showcase */}
       <div className="hidden lg:flex flex-col justify-between p-12 bg-gradient-to-br from-slate-950 via-indigo-950 to-slate-900 text-white border-r border-slate-800/80">
         <div className="flex items-center gap-3">
@@ -148,6 +150,8 @@ export default function Login() {
           </p>
         </div>
       </div>
+      </div>
+      <Footer compact />
     </div>
   );
 }
