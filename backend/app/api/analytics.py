@@ -38,6 +38,7 @@ def get_dashboard_stats(current_user: Dict[str, Any] = Depends(get_current_user)
     collection_rate = round((collected_revenue / total_revenue) * 100, 2) if total_revenue > 0 else 0.0
 
     status_counts: Dict[str, int] = defaultdict(int)
+    status_amounts: Dict[str, float] = defaultdict(float)
     monthly_map: Dict[str, Dict[str, float]] = {}
     aging = {
         "Current": {"bucket": "Current", "count": 0, "amount": 0.0},
@@ -48,12 +49,22 @@ def get_dashboard_stats(current_user: Dict[str, Any] = Depends(get_current_user)
     today = date.today()
 
     for inv in invoices:
-        status_counts[inv.get("status", "Draft")] += 1
+        st = inv.get("status", "Draft")
+        amt = float(inv.get("total_amount", 0.0))
+        paid = float(inv.get("paid_amount", 0.0))
+        status_counts[st] += 1
+        status_amounts[st] = round(status_amounts[st] + amt, 2)
         month = (inv.get("issue_date") or "2026-01")[:7]
         if month not in monthly_map:
-            monthly_map[month] = {"month": month, "billed": 0.0, "collected": 0.0}
-        monthly_map[month]["billed"] = round(monthly_map[month]["billed"] + float(inv.get("total_amount", 0.0)), 2)
-        monthly_map[month]["collected"] = round(monthly_map[month]["collected"] + float(inv.get("paid_amount", 0.0)), 2)
+            monthly_map[month] = {"month": month, "billed": 0.0, "collected": 0.0, "outstanding": 0.0, "collection_rate": 0.0}
+        monthly_map[month]["billed"] = round(monthly_map[month]["billed"] + amt, 2)
+        monthly_map[month]["collected"] = round(monthly_map[month]["collected"] + paid, 2)
+        monthly_map[month]["outstanding"] = round(max(0.0, monthly_map[month]["billed"] - monthly_map[month]["collected"]), 2)
+        monthly_map[month]["collection_rate"] = (
+            round((monthly_map[month]["collected"] / monthly_map[month]["billed"]) * 100, 1)
+            if monthly_map[month]["billed"] > 0
+            else 0.0
+        )
 
         bal = float(inv.get("balance_due", 0.0))
         if bal > 0 and inv.get("status") != "Paid":
@@ -76,7 +87,10 @@ def get_dashboard_stats(current_user: Dict[str, Any] = Depends(get_current_user)
             aging[bkey]["amount"] = round(aging[bkey]["amount"] + bal, 2)
 
     monthly_revenue = [monthly_map[k] for k in sorted(monthly_map.keys())]
-    status_distribution = [{"status": k, "count": v} for k, v in sorted(status_counts.items())]
+    status_distribution = [
+        {"status": k, "count": v, "amount": status_amounts[k]}
+        for k, v in sorted(status_counts.items())
+    ]
     expiring_list = sorted(
         [
             {

@@ -76,8 +76,8 @@ describe('ContractIQ Frontend Tests', () => {
         overdue_invoices: 40,
         pending_approvals: 25,
         payment_collection_rate: 72.0,
-        monthly_revenue: [{ month: '2026-11', billed: 100000, collected: 80000 }],
-        invoice_status_distribution: [{ status: 'Paid', count: 220 }],
+        monthly_revenue: [{ month: '2026-11', billed: 100000, collected: 80000, outstanding: 20000, collection_rate: 80.0 }],
+        invoice_status_distribution: [{ status: 'Paid', count: 220, amount: 900000 }],
         aging_buckets: [{ bucket: 'Current', count: 10, amount: 50000 }],
         expiring_contracts_list: [],
         recent_activity: [],
@@ -94,7 +94,7 @@ describe('ContractIQ Frontend Tests', () => {
     expect(screen.getByText('100')).toBeInTheDocument();
     expect(screen.getByText('$1,250,000')).toBeInTheDocument();
     expect(screen.getByText('72%')).toBeInTheDocument();
-    expect(screen.getByText('AR Aging Buckets')).toBeInTheDocument();
+    expect(screen.getByText('AR Aging Exposure Bar Graph')).toBeInTheDocument();
   });
 
   it('shows error banner when Dashboard API fails', async () => {
