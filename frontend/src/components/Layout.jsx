@@ -294,10 +294,6 @@ export default function Layout() {
           </div>
 
           <div className="flex items-center gap-2">
-            <span className="hidden xl:inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-[11px] font-medium bg-white/90 text-[#176B5E] border border-white shadow-sm">
-              <span className="w-1.5 h-1.5 rounded-full bg-[#176B5E]" />
-              RAG + Agents Ready
-            </span>
             <span className="hidden 2xl:inline-flex items-center px-3 py-1 rounded-full text-[11px] font-medium bg-[#FEF3C7]/90 text-[#B45309] border border-[#FDE68A]">
               Human Approval Gate Active
             </span>
