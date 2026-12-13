@@ -92,7 +92,7 @@ export default function Footer({ compact = false }) {
                 <li><Link to="/settings" className="hover:text-indigo-600 transition">Approval Thresholds</Link></li>
                 <li>
                   <a
-                    href="http://127.0.0.1:8000/docs"
+                    href="http://127.0.0.1:8001/docs"
                     target="_blank"
                     rel="noreferrer"
                     className="hover:text-indigo-600 transition"

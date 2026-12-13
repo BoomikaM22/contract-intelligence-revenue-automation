@@ -29,7 +29,16 @@ export default function Register() {
       await register(form);
       navigate('/');
     } catch (err) {
-      setError(err.response?.data?.detail || 'Registration failed');
+      const status = err.response?.status;
+      if (err.response?.data?.detail) {
+        setError(err.response.data.detail);
+      } else if (status === 404 || status === 405 || status >= 500 || !err.response) {
+        setError(
+          'Backend API server is not reachable from this URL. Use local http://127.0.0.1:5173 or connect your Render backend URL via VITE_API_URL.'
+        );
+      } else {
+        setError('Registration failed');
+      }
     } finally {
       setLoading(false);
     }

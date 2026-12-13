@@ -24,7 +24,16 @@ export default function Login() {
       await login(email, password);
       navigate('/');
     } catch (err) {
-      setError(err.response?.data?.detail || 'Invalid credentials');
+      const status = err.response?.status;
+      if (err.response?.data?.detail) {
+        setError(err.response.data.detail);
+      } else if (status === 404 || status === 405 || status >= 500 || !err.response) {
+        setError(
+          'Backend API server is not reachable from this URL. Start the local FastAPI server (http://127.0.0.1:5173) or connect your Render backend URL via VITE_API_URL on Vercel.'
+        );
+      } else {
+        setError('Invalid credentials');
+      }
     } finally {
       setLoading(false);
     }

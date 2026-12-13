@@ -20,7 +20,7 @@ class Settings(BaseSettings):
     ENVIRONMENT: str = "development"
     DEBUG: bool = True
     API_V1_PREFIX: str = "/api"
-    CORS_ORIGINS: str = "http://localhost:5173,http://127.0.0.1:5173,http://localhost:3000"
+    CORS_ORIGINS: str = "http://localhost:5173,http://127.0.0.1:5173,http://localhost:3000,https://contract-intelligence-revenue-autom.vercel.app,https://contract-intelligence-revenue-automation-foresight7.vercel.app"
 
     # Auth / Security
     SECRET_KEY: str = "dev-secret-key-change-in-production-min-32-chars-9f8a7b6c"
