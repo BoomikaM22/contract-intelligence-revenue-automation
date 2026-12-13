@@ -67,7 +67,7 @@ export default function CommandPalette({ open, onClose }) {
         onClick={(e) => e.stopPropagation()}
       >
         <div className="flex items-center gap-3 px-4 py-3 border-b border-[#E2E8F0]">
-          <Search className="w-4 h-4 text-[#2563EB]" />
+          <Search className="w-4 h-4 text-[#176B5E]" />
           <input
             autoFocus
             type="text"
@@ -96,7 +96,7 @@ export default function CommandPalette({ open, onClose }) {
                       className="w-full flex items-center justify-between px-3 py-2 rounded-lg hover:bg-[#F1F5F9] text-left text-[13px]"
                     >
                       <span className="flex items-center gap-2.5">
-                        <FileCheck2 className="w-4 h-4 text-[#2563EB]" />
+                        <FileCheck2 className="w-4 h-4 text-[#176B5E]" />
                         <span className="font-medium text-[#0F172A]">{c.contract_number}</span>
                         <span className="text-[#64748B] truncate max-w-xs">{c.vendor_name}</span>
                       </span>
@@ -136,7 +136,7 @@ export default function CommandPalette({ open, onClose }) {
                       className="w-full flex items-center justify-between px-3 py-2 rounded-lg hover:bg-[#F1F5F9] text-left text-[13px]"
                     >
                       <span className="flex items-center gap-2.5">
-                        <PackageCheck className="w-4 h-4 text-[#2563EB]" />
+                        <PackageCheck className="w-4 h-4 text-[#176B5E]" />
                         <span className="font-medium text-[#0F172A]">{po.po_number}</span>
                         <span className="text-[#64748B]">{po.vendor_name}</span>
                       </span>
@@ -184,7 +184,7 @@ export default function CommandPalette({ open, onClose }) {
                   onClick={() => go(item.path)}
                   className="w-full flex items-center gap-3 px-3 py-2 rounded-lg hover:bg-[#F1F5F9] text-left text-[13px] text-[#0F172A]"
                 >
-                  <Icon className="w-4 h-4 text-[#2563EB]" />
+                  <Icon className="w-4 h-4 text-[#176B5E]" />
                   <span>{item.label}</span>
                 </button>
               );

@@ -88,7 +88,7 @@ export default function AgentActivity() {
                     isGate
                       ? 'bg-[#FFFBEB] border-[#FDE68A] text-[#92400E]'
                       : active
-                      ? 'bg-[#EFF6FF] border-[#BFDBFE] text-[#172554]'
+                      ? 'bg-[#E5F4F1] border-[#BBE2DA] text-[#114B43]'
                       : 'bg-[#F8FAFC] border-[#E2E8F0] text-[#475569]'
                   }`}
                 >
@@ -120,7 +120,7 @@ export default function AgentActivity() {
             <Card key={ex.id} className="p-5 space-y-2.5">
               <div className="flex flex-wrap items-center justify-between gap-2">
                 <div className="flex items-center gap-2">
-                  <Activity className="w-4 h-4 text-[#2563EB]" />
+                  <Activity className="w-4 h-4 text-[#176B5E]" />
                   <span className="font-semibold text-[#0F172A] text-[14px]">{ex.agent_name}</span>
                   <span className="text-[11px] font-medium px-2 py-0.5 rounded bg-[#F1F5F9] text-[#475569] border border-[#E2E8F0]">{ex.action}</span>
                 </div>

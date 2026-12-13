@@ -151,7 +151,7 @@ export default function InvoiceManagement() {
             type="checkbox"
             checked={discrepancyOnly}
             onChange={(e) => setDiscrepancyOnly(e.target.checked)}
-            className="rounded border-[#CBD5E1] text-[#2563EB] focus:ring-[#2563EB]"
+            className="rounded border-[#CBD5E1] text-[#176B5E] focus:ring-[#176B5E]"
           />
           Discrepancies &amp; Duplicates Only
         </label>
@@ -187,7 +187,7 @@ export default function InvoiceManagement() {
               <tbody className="divide-y divide-[#E2E8F0]">
                 {invoices.map((inv) => (
                   <tr key={inv.id} className="hover:bg-[#F8FAFC] transition-colors">
-                    <td className="px-5 py-3.5 font-medium text-[#2563EB]">
+                    <td className="px-5 py-3.5 font-medium text-[#176B5E]">
                       <Link to={`/invoices/${inv.id}`} className="hover:underline font-semibold">
                         {inv.invoice_number}
                       </Link>
@@ -206,7 +206,7 @@ export default function InvoiceManagement() {
                     <td className="px-4 py-3.5"><StatusBadge status={inv.po_match_status} /></td>
                     <td className="px-4 py-3.5"><StatusBadge status={inv.duplicate_status} /></td>
                     <td className="px-5 py-3.5 text-right">
-                      <Link to={`/invoices/${inv.id}`} className="text-[#2563EB] hover:text-[#1D4ED8] text-[12px] font-medium">
+                      <Link to={`/invoices/${inv.id}`} className="text-[#176B5E] hover:text-[#11554A] text-[12px] font-medium">
                         Open →
                       </Link>
                     </td>
@@ -271,7 +271,7 @@ export default function InvoiceManagement() {
               <div className="space-y-2">
                 <div className="flex items-center justify-between">
                   <span className="text-[11px] font-semibold text-[#64748B] uppercase tracking-wider">Line Items</span>
-                  <button type="button" onClick={addItem} className="text-[12px] font-medium text-[#2563EB] hover:underline">
+                  <button type="button" onClick={addItem} className="text-[12px] font-medium text-[#176B5E] hover:underline">
                     + Add Line Item
                   </button>
                 </div>
@@ -322,7 +322,7 @@ export default function InvoiceManagement() {
                 <div className="text-right text-[12px] space-y-0.5 text-[#475569] tabular-nums">
                   <div>Subtotal: <strong className="text-[#0F172A]">${previewSubtotal.toLocaleString(undefined, { minimumFractionDigits: 2, maximumFractionDigits: 2 })}</strong></div>
                   <div>Tax: <strong className="text-[#0F172A]">${previewTax.toLocaleString(undefined, { minimumFractionDigits: 2, maximumFractionDigits: 2 })}</strong></div>
-                  <div className="text-[14px] text-[#2563EB] font-bold">Total: ${previewTotal.toLocaleString(undefined, { minimumFractionDigits: 2, maximumFractionDigits: 2 })}</div>
+                  <div className="text-[14px] text-[#176B5E] font-bold">Total: ${previewTotal.toLocaleString(undefined, { minimumFractionDigits: 2, maximumFractionDigits: 2 })}</div>
                 </div>
               </div>
 

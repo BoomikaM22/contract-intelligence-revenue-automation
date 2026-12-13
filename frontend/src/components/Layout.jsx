@@ -99,47 +99,47 @@ export default function Layout() {
     .toUpperCase();
 
   return (
-    <div className="min-h-screen flex bg-[#F8FAFC] text-[#0F172A]">
+    <div className="min-h-screen flex text-[#111827]">
       <CommandPalette open={paletteOpen} onClose={() => setPaletteOpen(false)} />
 
       {sidebarOpen && (
         <div
-          className="fixed inset-0 bg-[#0F172A]/45 backdrop-blur-sm z-30 lg:hidden"
+          className="fixed inset-0 bg-[#111827]/35 backdrop-blur-sm z-30 lg:hidden"
           onClick={() => setSidebarOpen(false)}
         />
       )}
 
-      {/* Fixed Enterprise Sidebar */}
+      {/* Floating Mint-Glass Sidebar / Icon Rail */}
       <aside
-        className={`fixed lg:sticky lg:top-0 lg:h-screen inset-y-0 left-0 z-40 bg-[#172554] text-slate-100 flex flex-col border-r border-[#1E293B] transition-all duration-200 shrink-0 ${
-          collapsed ? 'w-[72px]' : 'w-[252px]'
+        className={`fixed lg:sticky lg:top-3 lg:h-[calc(100vh-24px)] inset-y-0 left-0 z-40 lg:ml-3 lg:rounded-[26px] bg-white/85 backdrop-blur-md text-[#111827] flex flex-col border border-white shadow-[0_8px_32px_-8px_rgba(17,24,39,0.06)] transition-all duration-200 shrink-0 ${
+          collapsed ? 'w-[74px]' : 'w-[236px]'
         } ${sidebarOpen ? 'translate-x-0' : '-translate-x-full lg:translate-x-0'}`}
       >
         {/* Brand Header */}
-        <div className="h-14 px-4 flex items-center justify-between border-b border-white/10">
+        <div className="h-14 px-3.5 flex items-center justify-between border-b border-[#EBF2F2]">
           <Link to="/" className="flex items-center gap-2.5 min-w-0">
-            <div className="w-8 h-8 rounded-lg bg-[#2563EB] flex items-center justify-center shrink-0">
+            <div className="w-9 h-9 rounded-full bg-[#176B5E] flex items-center justify-center shrink-0 shadow-[0_2px_8px_rgba(23,107,94,0.28)]">
               <ShieldCheck className="w-4 h-4 text-white" />
             </div>
             {!collapsed && (
               <div className="min-w-0">
-                <div className="font-semibold text-[14px] tracking-tight text-white truncate">
+                <div className="font-semibold text-[14px] tracking-tight text-[#111827] truncate">
                   ContractIQ
                 </div>
-                <div className="text-[11px] text-slate-400 truncate">Revenue Intelligence</div>
+                <div className="text-[11px] text-[#6B7280] truncate">Revenue Intelligence</div>
               </div>
             )}
           </Link>
           <button
             onClick={() => setSidebarOpen(false)}
-            className="lg:hidden p-1 text-slate-400 hover:text-white"
+            className="lg:hidden p-1.5 rounded-full text-[#6B7280] hover:text-[#111827] hover:bg-[#EFF6F5]"
             aria-label="Close navigation"
           >
             <X className="w-4 h-4" />
           </button>
           <button
             onClick={() => setCollapsed((c) => !c)}
-            className="hidden lg:inline-flex p-1.5 rounded-md text-slate-400 hover:text-white hover:bg-white/10 transition-colors"
+            className="hidden lg:inline-flex p-1.5 rounded-full text-[#6B7280] hover:text-[#176B5E] hover:bg-[#EAF4F2] transition-colors"
             title={collapsed ? 'Expand sidebar' : 'Collapse sidebar'}
             aria-label={collapsed ? 'Expand sidebar' : 'Collapse sidebar'}
           >
@@ -148,15 +148,15 @@ export default function Layout() {
         </div>
 
         {/* Navigation Groups */}
-        <nav className="flex-1 overflow-y-auto py-4 px-2.5 space-y-5">
+        <nav className="flex-1 overflow-y-auto py-3.5 px-2.5 space-y-4">
           {NAV_GROUPS.map((group) => (
             <div key={group.label}>
               {!collapsed && (
-                <div className="px-2.5 mb-1.5 text-[10px] font-semibold uppercase tracking-wider text-slate-400">
+                <div className="px-2.5 mb-1.5 text-[10px] font-semibold uppercase tracking-wider text-[#9CA3AF]">
                   {group.label}
                 </div>
               )}
-              <div className="space-y-0.5">
+              <div className="space-y-1">
                 {group.items.map(({ to, label, icon: Icon }) => {
                   const active = to === '/' ? location.pathname === '/' : location.pathname.startsWith(to);
                   return (
@@ -165,21 +165,26 @@ export default function Layout() {
                       to={to}
                       title={collapsed ? label : undefined}
                       onClick={() => setSidebarOpen(false)}
-                      className={`group relative flex items-center justify-between px-2.5 py-2 rounded-lg text-[13px] font-medium transition-colors ${
+                      className={`group flex items-center justify-between px-2 py-1.5 rounded-full text-[13px] font-medium transition-all ${
                         active
-                          ? 'bg-white/10 text-white'
-                          : 'text-slate-300 hover:bg-white/[0.06] hover:text-white'
+                          ? 'bg-[#EAF4F2] text-[#176B5E] font-semibold'
+                          : 'text-[#4B5563] hover:bg-[#F3F8F7] hover:text-[#111827]'
                       }`}
                     >
-                      {active && (
-                        <span className="absolute left-0 top-1.5 bottom-1.5 w-[3px] rounded-r bg-[#2563EB]" />
-                      )}
                       <span className={`flex items-center gap-2.5 min-w-0 ${collapsed ? 'mx-auto' : ''}`}>
-                        <Icon className={`w-4 h-4 shrink-0 ${active ? 'text-[#60A5FA]' : 'text-slate-400 group-hover:text-slate-200'}`} />
+                        <span
+                          className={`w-8 h-8 rounded-full flex items-center justify-center shrink-0 transition-all ${
+                            active
+                              ? 'bg-[#176B5E] text-white shadow-[0_2px_8px_rgba(23,107,94,0.28)]'
+                              : 'bg-white border border-[#E6EFEF] text-[#6B7280] group-hover:text-[#176B5E] group-hover:border-[#CBE2DE]'
+                          }`}
+                        >
+                          <Icon className="w-4 h-4" />
+                        </span>
                         {!collapsed && <span className="truncate">{label}</span>}
                       </span>
                       {!collapsed && to === '/notifications' && unreadCount > 0 && (
-                        <span className="px-1.5 py-0.5 text-[10px] rounded-full bg-[#DC2626] text-white font-semibold tabular-nums">
+                        <span className="mr-1 px-1.5 py-0.5 text-[10px] rounded-full bg-[#E11D48] text-white font-semibold tabular-nums">
                           {unreadCount}
                         </span>
                       )}
@@ -192,26 +197,26 @@ export default function Layout() {
         </nav>
 
         {/* Bottom User Profile */}
-        <div className="p-3 border-t border-white/10 bg-[#1E293B]/60">
+        <div className="p-3 border-t border-[#EBF2F2] bg-[#F8FBFB]/70 lg:rounded-b-[26px]">
           <div className={`flex items-center gap-2.5 ${collapsed ? 'justify-center' : 'mb-2.5'}`}>
-            <div className="w-8 h-8 rounded-full bg-[#2563EB]/25 border border-[#2563EB]/40 flex items-center justify-center text-[11px] font-semibold text-blue-100 shrink-0">
+            <div className="w-8 h-8 rounded-full bg-[#176B5E] flex items-center justify-center text-[11px] font-semibold text-white shrink-0">
               {initials}
             </div>
             {!collapsed && (
               <div className="min-w-0 flex-1">
-                <div className="text-[13px] font-medium text-white truncate">{user?.full_name}</div>
-                <div className="text-[11px] text-slate-400 truncate">{user?.organization_name || 'Organization'}</div>
+                <div className="text-[13px] font-semibold text-[#111827] truncate">{user?.full_name}</div>
+                <div className="text-[11px] text-[#6B7280] truncate">{user?.organization_name || 'Organization'}</div>
               </div>
             )}
           </div>
           {!collapsed ? (
             <div className="flex items-center justify-between gap-2">
-              <span className="px-2 py-0.5 rounded bg-white/10 text-[10px] font-medium text-slate-200 capitalize">
+              <span className="px-2.5 py-0.5 rounded-full bg-[#E5F4F1] text-[10px] font-semibold text-[#176B5E] capitalize">
                 {user?.role?.replace('_', ' ')}
               </span>
               <button
                 onClick={handleLogout}
-                className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-md bg-white/10 hover:bg-white/15 text-[11px] font-medium text-slate-200 transition-colors"
+                className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-white border border-[#DCE8E7] hover:bg-[#F3F8F7] text-[11px] font-medium text-[#374151] transition-colors"
               >
                 <LogOut className="w-3 h-3" />
                 Sign Out
@@ -221,7 +226,7 @@ export default function Layout() {
             <button
               onClick={handleLogout}
               title="Sign Out"
-              className="mt-2 w-full flex items-center justify-center p-1.5 rounded-md text-slate-300 hover:bg-white/10 hover:text-white transition-colors"
+              className="mt-2 w-full flex items-center justify-center p-2 rounded-full text-[#6B7280] hover:bg-[#EAF4F2] hover:text-[#176B5E] transition-colors"
             >
               <LogOut className="w-4 h-4" />
             </button>
@@ -231,47 +236,98 @@ export default function Layout() {
 
       {/* Main Content Area */}
       <div className="flex-1 flex flex-col min-w-0">
-        <header className="sticky top-0 z-20 h-14 bg-[#FFFFFF]/95 backdrop-blur-sm border-b border-[#E2E8F0] px-4 lg:px-8 flex items-center justify-between gap-4">
-          <div className="flex items-center gap-3 flex-1 min-w-0">
+        <header className="sticky top-0 z-20 h-16 px-4 lg:px-8 flex items-center justify-between gap-4 backdrop-blur-md bg-[#DDF1EE]/55 border-b border-white/60">
+          <div className="flex items-center gap-2.5 flex-1 min-w-0">
             <button
               onClick={() => setSidebarOpen(true)}
-              className="lg:hidden p-1.5 rounded-lg text-[#64748B] hover:bg-[#F1F5F9]"
+              className="lg:hidden p-2 rounded-full bg-white/90 border border-white text-[#4B5563] shadow-sm"
               aria-label="Open navigation"
             >
-              <Menu className="w-5 h-5" />
+              <Menu className="w-4 h-4" />
             </button>
+
+            <div className="hidden md:flex items-center gap-2">
+              <Link
+                to="/agents"
+                className={`inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full text-[12px] font-medium transition-all ${
+                  location.pathname.startsWith('/agents')
+                    ? 'bg-[#176B5E] text-white shadow-sm'
+                    : 'bg-white/90 text-[#111827] hover:bg-white border border-white shadow-[0_2px_8px_rgba(17,24,39,0.03)]'
+                }`}
+              >
+                <Activity className="w-3.5 h-3.5" /> AI Agents
+              </Link>
+              <Link
+                to="/analytics"
+                className={`inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full text-[12px] font-medium transition-all ${
+                  location.pathname.startsWith('/analytics')
+                    ? 'bg-[#176B5E] text-white shadow-sm'
+                    : 'bg-white/90 text-[#111827] hover:bg-white border border-white shadow-[0_2px_8px_rgba(17,24,39,0.03)]'
+                }`}
+              >
+                <BarChart3 className="w-3.5 h-3.5" /> Analytics
+              </Link>
+              <Link
+                to="/invoices"
+                className={`inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full text-[12px] font-medium transition-all ${
+                  location.pathname.startsWith('/invoices')
+                    ? 'bg-[#176B5E] text-white shadow-sm'
+                    : 'bg-white/90 text-[#111827] hover:bg-white border border-white shadow-[0_2px_8px_rgba(17,24,39,0.03)]'
+                }`}
+              >
+                <Receipt className="w-3.5 h-3.5" /> Invoices
+              </Link>
+            </div>
 
             <button
               onClick={() => setPaletteOpen(true)}
-              className="flex items-center justify-between gap-3 w-full max-w-md h-9 px-3 rounded-lg bg-[#F8FAFC] hover:bg-[#F1F5F9] border border-[#E2E8F0] text-[13px] text-[#64748B] transition-colors"
+              className="flex items-center justify-between gap-3 w-full max-w-xs h-9 px-3.5 rounded-full bg-white/85 hover:bg-white border border-white shadow-[0_2px_10px_rgba(17,24,39,0.03)] text-[12px] text-[#6B7280] transition-all"
             >
               <span className="flex items-center gap-2 truncate">
-                <Search className="w-3.5 h-3.5 text-[#94A3B8] shrink-0" />
-                <span className="truncate">Search contracts, invoices, POs, or actions...</span>
+                <Search className="w-3.5 h-3.5 text-[#9CA3AF] shrink-0" />
+                <span className="truncate">Search contracts, invoices, POs...</span>
               </span>
-              <kbd className="hidden sm:inline-block px-1.5 py-0.5 text-[10px] font-medium text-[#64748B] bg-white border border-[#E2E8F0] rounded">
+              <kbd className="hidden sm:inline-block px-1.5 py-0.5 text-[10px] font-medium text-[#6B7280] bg-[#F4F7F7] border border-[#E2ECEB] rounded-full">
                 ⌘K
               </kbd>
             </button>
           </div>
 
-          <div className="flex items-center gap-2.5">
-            <span className="hidden md:inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-[11px] font-medium bg-[#F8FAFC] text-[#16A34A] border border-[#E2E8F0]">
-              <span className="w-1.5 h-1.5 rounded-full bg-[#16A34A]" />
+          <div className="flex items-center gap-2">
+            <span className="hidden xl:inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-[11px] font-medium bg-white/90 text-[#176B5E] border border-white shadow-sm">
+              <span className="w-1.5 h-1.5 rounded-full bg-[#176B5E]" />
               RAG + Agents Ready
             </span>
-            <span className="hidden xl:inline-flex items-center px-2.5 py-1 rounded-full text-[11px] font-medium bg-[#FFFBEB] text-[#D97706] border border-[#FDE68A]">
+            <span className="hidden 2xl:inline-flex items-center px-3 py-1 rounded-full text-[11px] font-medium bg-[#FEF3C7]/90 text-[#B45309] border border-[#FDE68A]">
               Human Approval Gate Active
             </span>
+
+            <div className="hidden sm:flex items-center gap-2 pl-1.5 pr-3 py-1 rounded-full bg-white/90 border border-white shadow-[0_2px_8px_rgba(17,24,39,0.03)]">
+              <div className="w-7 h-7 rounded-full bg-[#176B5E] text-white text-[10px] font-semibold flex items-center justify-center">
+                {initials}
+              </div>
+              <div className="leading-tight">
+                <div className="text-[12px] font-semibold text-[#111827] max-w-[110px] truncate">{user?.full_name}</div>
+                <div className="text-[10px] text-[#6B7280] capitalize">{user?.role?.replace('_', ' ')}</div>
+              </div>
+            </div>
+
             <Link
               to="/notifications"
-              className="relative p-2 rounded-lg text-[#64748B] hover:text-[#0F172A] hover:bg-[#F1F5F9] transition-colors"
+              className="relative w-9 h-9 rounded-full bg-white/90 hover:bg-white border border-white shadow-[0_2px_8px_rgba(17,24,39,0.03)] flex items-center justify-center text-[#4B5563] hover:text-[#176B5E] transition-colors"
               aria-label="Notifications"
             >
               <Bell className="w-4 h-4" />
               {unreadCount > 0 && (
-                <span className="absolute top-1.5 right-1.5 w-2 h-2 rounded-full bg-[#DC2626] ring-2 ring-white" />
+                <span className="absolute top-1.5 right-1.5 w-2 h-2 rounded-full bg-[#E11D48] ring-2 ring-white" />
               )}
+            </Link>
+            <Link
+              to="/settings"
+              className="w-9 h-9 rounded-full bg-white/90 hover:bg-white border border-white shadow-[0_2px_8px_rgba(17,24,39,0.03)] flex items-center justify-center text-[#4B5563] hover:text-[#176B5E] transition-colors"
+              aria-label="Settings"
+            >
+              <Settings className="w-4 h-4" />
             </Link>
           </div>
         </header>

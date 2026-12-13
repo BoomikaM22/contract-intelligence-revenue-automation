@@ -85,7 +85,7 @@ export default function Payments() {
                 {payments.map((p) => (
                   <tr key={p.id} className="hover:bg-[#F8FAFC] transition-colors">
                     <td className="px-5 py-3.5 font-mono text-[12px] text-[#475569]">{p.reference_number}</td>
-                    <td className="px-4 py-3.5 font-semibold text-[#2563EB]">{p.invoice_number}</td>
+                    <td className="px-4 py-3.5 font-semibold text-[#176B5E]">{p.invoice_number}</td>
                     <td className="px-4 py-3.5 text-[#475569] tabular-nums">{p.payment_date}</td>
                     <td className="px-4 py-3.5 text-[#475569]">{p.payment_method}</td>
                     <td className="px-4 py-3.5 font-semibold text-[#16A34A] tabular-nums">{p.currency} {Number(p.amount).toLocaleString()}</td>

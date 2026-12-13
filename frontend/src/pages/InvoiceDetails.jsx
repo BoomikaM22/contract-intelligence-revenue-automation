@@ -92,7 +92,7 @@ export default function InvoiceDetails() {
     <div className="space-y-6">
       <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3">
         <div>
-          <Link to="/invoices" className="inline-flex items-center gap-1.5 text-[12px] font-medium text-[#2563EB] hover:underline mb-2">
+          <Link to="/invoices" className="inline-flex items-center gap-1.5 text-[12px] font-medium text-[#176B5E] hover:underline mb-2">
             <ArrowLeft className="w-3.5 h-3.5" /> Back to Invoices
           </Link>
           <div className="flex flex-wrap items-center gap-2.5">
@@ -123,18 +123,18 @@ export default function InvoiceDetails() {
       <Card className="p-5 space-y-4">
         <div className="flex items-center justify-between border-b border-[#F1F5F9] pb-3">
           <h2 className="font-semibold text-[#0F172A] flex items-center gap-2 text-[15px]">
-            <GitCompare className="w-4 h-4 text-[#2563EB]" /> 3-Way Reconciliation: Contract ↔ Purchase Order ↔ Invoice
+            <GitCompare className="w-4 h-4 text-[#176B5E]" /> 3-Way Reconciliation: Contract ↔ Purchase Order ↔ Invoice
           </h2>
           <StatusBadge status={invoice.po_match_status} />
         </div>
         <div className="grid grid-cols-1 md:grid-cols-3 gap-4 text-[12px]">
           <div className="p-4 rounded-xl bg-[#F8FAFC] border border-[#E2E8F0] space-y-1.5">
             <div className="font-semibold text-[#0F172A] flex items-center gap-1.5 text-[13px] pb-1">
-              <FileCheck2 className="w-4 h-4 text-[#2563EB]" /> Linked Contract
+              <FileCheck2 className="w-4 h-4 text-[#176B5E]" /> Linked Contract
             </div>
             {contract ? (
               <>
-                <Link to={`/contracts/${contract.id}`} className="text-[#2563EB] font-semibold hover:underline block">
+                <Link to={`/contracts/${contract.id}`} className="text-[#176B5E] font-semibold hover:underline block">
                   {contract.contract_number}
                 </Link>
                 <div className="text-[#475569]">Status: <strong className="text-[#0F172A]">{contract.status}</strong></div>
@@ -148,7 +148,7 @@ export default function InvoiceDetails() {
 
           <div className="p-4 rounded-xl bg-[#F8FAFC] border border-[#E2E8F0] space-y-1.5">
             <div className="font-semibold text-[#0F172A] flex items-center gap-1.5 text-[13px] pb-1">
-              <PackageCheck className="w-4 h-4 text-[#2563EB]" /> Linked Purchase Order
+              <PackageCheck className="w-4 h-4 text-[#176B5E]" /> Linked Purchase Order
             </div>
             {po ? (
               <>
@@ -162,9 +162,9 @@ export default function InvoiceDetails() {
             )}
           </div>
 
-          <div className="p-4 rounded-xl bg-[#EFF6FF]/60 border border-[#BFDBFE] space-y-1.5">
-            <div className="font-semibold text-[#172554] text-[13px] pb-1">Submitted Invoice</div>
-            <div className="font-semibold text-[#2563EB]">{invoice.invoice_number}</div>
+          <div className="p-4 rounded-xl bg-[#E5F4F1]/60 border border-[#BBE2DA] space-y-1.5">
+            <div className="font-semibold text-[#114B43] text-[13px] pb-1">Submitted Invoice</div>
+            <div className="font-semibold text-[#176B5E]">{invoice.invoice_number}</div>
             <div className="text-[#334155]">Terms: {invoice.payment_terms} • Tax: {(Number(invoice.tax_rate) * 100).toFixed(1)}%</div>
             <div className="text-[#334155] tabular-nums">Total: <strong className="text-[#0F172A]">{invoice.currency} {Number(invoice.total_amount).toLocaleString()}</strong></div>
             <div className="text-[#334155] tabular-nums">Balance Due: <strong className="text-[#DC2626]">{invoice.currency} {Number(invoice.balance_due).toLocaleString()}</strong></div>
@@ -251,7 +251,7 @@ export default function InvoiceDetails() {
                   type="checkbox"
                   checked={humanApproved}
                   onChange={(e) => setHumanApproved(e.target.checked)}
-                  className="mt-0.5 rounded border-[#CBD5E1] text-[#2563EB] focus:ring-[#2563EB]"
+                  className="mt-0.5 rounded border-[#CBD5E1] text-[#176B5E] focus:ring-[#176B5E]"
                 />
                 <span>I confirm human authorization to record this payment (no external bank transfer is executed).</span>
               </label>

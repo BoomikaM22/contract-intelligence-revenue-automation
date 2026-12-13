@@ -25,7 +25,7 @@ export function ToastProvider({ children }) {
     success: <CheckCircle2 className="w-4 h-4 text-[#16A34A] shrink-0" />,
     error: <AlertCircle className="w-4 h-4 text-[#DC2626] shrink-0" />,
     warning: <AlertCircle className="w-4 h-4 text-[#D97706] shrink-0" />,
-    info: <Info className="w-4 h-4 text-[#2563EB] shrink-0" />,
+    info: <Info className="w-4 h-4 text-[#176B5E] shrink-0" />,
   };
 
   return (

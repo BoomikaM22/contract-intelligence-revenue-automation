@@ -46,17 +46,20 @@ export default function Login() {
   };
 
   return (
-    <div className="min-h-screen flex flex-col bg-[#F8FAFC]">
+    <div className="min-h-screen flex flex-col">
       <div className="flex-1 grid lg:grid-cols-2">
         {/* Left Enterprise Showcase */}
-        <div className="hidden lg:flex flex-col justify-between p-12 bg-[#172554] text-white border-r border-[#1E293B]">
+        <div
+          className="hidden lg:flex flex-col justify-between p-12 text-white"
+          style={{ background: 'linear-gradient(145deg, #27796E 0%, #114B43 100%)' }}
+        >
           <div className="flex items-center gap-3">
-            <div className="w-9 h-9 rounded-lg bg-[#2563EB] flex items-center justify-center">
+            <div className="w-10 h-10 rounded-full bg-white/15 border border-white/25 flex items-center justify-center">
               <ShieldCheck className="w-5 h-5 text-white" />
             </div>
             <div>
               <div className="font-semibold text-[16px] tracking-tight">ContractIQ</div>
-              <div className="text-[12px] text-slate-300">Enterprise Revenue &amp; Legal Intelligence</div>
+              <div className="text-[12px] text-emerald-100/80">Enterprise Revenue &amp; Legal Intelligence</div>
             </div>
           </div>
 
@@ -64,53 +67,53 @@ export default function Login() {
             <h2 className="text-[28px] font-semibold leading-snug tracking-tight">
               Turn Commercial Contracts &amp; Invoices into Audited Revenue Intelligence.
             </h2>
-            <p className="text-[14px] text-slate-300 leading-relaxed">
+            <p className="text-[14px] text-emerald-50/85 leading-relaxed">
               Built with CUAD 41-clause extraction, Hybrid SentenceTransformer RAG with page citations,
               3-way PO validation, IsolationForest anomaly detection, and strict human approval gates.
             </p>
             <div className="grid grid-cols-1 gap-2.5 pt-2 text-[13px]">
-              <div className="flex items-center gap-3 p-3 rounded-lg bg-white/5 border border-white/10">
-                <FileCheck2 className="w-4 h-4 text-[#60A5FA] shrink-0" />
+              <div className="flex items-center gap-3 p-3.5 rounded-2xl bg-white/10 border border-white/15 backdrop-blur-sm">
+                <FileCheck2 className="w-4 h-4 text-[#A7F3D0] shrink-0" />
                 <span>41 CUAD Clause Extraction + Tesseract OCR Ingestion</span>
               </div>
-              <div className="flex items-center gap-3 p-3 rounded-lg bg-white/5 border border-white/10">
-                <Bot className="w-4 h-4 text-[#4ADE80] shrink-0" />
+              <div className="flex items-center gap-3 p-3.5 rounded-2xl bg-white/10 border border-white/15 backdrop-blur-sm">
+                <Bot className="w-4 h-4 text-[#6EE7B7] shrink-0" />
                 <span>4 Specialized AI Agents with Human-in-the-Loop Governance</span>
               </div>
-              <div className="flex items-center gap-3 p-3 rounded-lg bg-white/5 border border-white/10">
-                <CheckCircle2 className="w-4 h-4 text-[#FBBF24] shrink-0" />
+              <div className="flex items-center gap-3 p-3.5 rounded-2xl bg-white/10 border border-white/15 backdrop-blur-sm">
+                <CheckCircle2 className="w-4 h-4 text-[#FDE68A] shrink-0" />
                 <span>3-Way Contract ↔ PO ↔ Invoice Reconciliation</span>
               </div>
             </div>
           </div>
 
-          <div className="text-[12px] text-slate-400">
+          <div className="text-[12px] text-emerald-100/75">
             Zero autonomous financial transfers • All ledger entries human-approved
           </div>
         </div>
 
         {/* Right Login Form */}
-        <div className="flex items-center justify-center p-6 sm:p-10 bg-[#F8FAFC]">
-          <div className="w-full max-w-md bg-[#FFFFFF] rounded-xl border border-[#E2E8F0] shadow-[0_1px_3px_rgba(15,23,42,0.05)] p-8">
+        <div className="flex items-center justify-center p-6 sm:p-10">
+          <div className="w-full max-w-md bg-[#FFFFFF]/95 rounded-[24px] border border-[#E6EFEF] shadow-[0_12px_36px_-10px_rgba(17,24,39,0.08)] p-8">
             <div className="flex items-center gap-3 mb-6">
-              <div className="w-9 h-9 rounded-lg bg-[#172554] flex items-center justify-center lg:hidden">
+              <div className="w-9 h-9 rounded-full bg-[#176B5E] flex items-center justify-center lg:hidden">
                 <ShieldCheck className="w-5 h-5 text-white" />
               </div>
               <div>
-                <h1 className="text-[20px] font-semibold text-[#0F172A]">Sign in to ContractIQ</h1>
-                <p className="text-[12px] text-[#64748B]">Contract Intelligence &amp; Revenue Automation</p>
+                <h1 className="text-[20px] font-semibold text-[#111827]">Sign in to ContractIQ</h1>
+                <p className="text-[12px] text-[#6B7280]">Contract Intelligence &amp; Revenue Automation</p>
               </div>
             </div>
 
             {error && (
-              <div className="mb-4 p-3 rounded-lg bg-[#FEF2F2] border border-[#FECACA] text-[13px] text-[#DC2626]">
+              <div className="mb-4 p-3 rounded-xl bg-[#FFE4E6] border border-[#FECDD3] text-[13px] text-[#E11D48]">
                 {error}
               </div>
             )}
 
             <form onSubmit={handleSubmit} className="space-y-4">
               <div>
-                <label className="block text-[13px] font-medium text-[#0F172A] mb-1.5">Work Email</label>
+                <label className="block text-[13px] font-medium text-[#111827] mb-1.5">Work Email</label>
                 <input
                   type="email"
                   value={email}
@@ -121,7 +124,7 @@ export default function Login() {
                 />
               </div>
               <div>
-                <label className="block text-[13px] font-medium text-[#0F172A] mb-1.5">Password</label>
+                <label className="block text-[13px] font-medium text-[#111827] mb-1.5">Password</label>
                 <input
                   type="password"
                   value={password}
@@ -136,15 +139,15 @@ export default function Login() {
               </Button>
             </form>
 
-            <div className="mt-4 pt-4 border-t border-[#E2E8F0]">
+            <div className="mt-4 pt-4 border-t border-[#EFF4F4]">
               <Button type="button" variant="secondary" size="md" onClick={fillDemo} className="w-full text-[12px]">
                 Fill Demo Workspace Credentials (Synthetic Data)
               </Button>
             </div>
 
-            <p className="mt-5 text-center text-[13px] text-[#64748B]">
+            <p className="mt-5 text-center text-[13px] text-[#6B7280]">
               New to ContractIQ?{' '}
-              <Link to="/register" className="text-[#2563EB] font-medium hover:underline">
+              <Link to="/register" className="text-[#176B5E] font-semibold hover:underline">
                 Create an organization account
               </Link>
             </p>

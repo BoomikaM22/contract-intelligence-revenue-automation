@@ -80,8 +80,8 @@ export default function DocumentUpload() {
       <Card className="p-6">
         <form onSubmit={handleUpload} className="space-y-4">
           {error && <div className="p-3 rounded-lg bg-[#FEF2F2] border border-[#FECACA] text-[#DC2626] text-[13px] font-medium">{error}</div>}
-          <label className="block border-2 border-dashed border-[#CBD5E1] hover:border-[#2563EB] hover:bg-[#EFF6FF]/40 rounded-xl p-8 text-center cursor-pointer transition-all">
-            <div className="w-11 h-11 rounded-xl bg-[#EFF6FF] border border-[#DBEAFE] text-[#2563EB] flex items-center justify-center mx-auto mb-3">
+          <label className="block border-2 border-dashed border-[#CBD5E1] hover:border-[#176B5E] hover:bg-[#E5F4F1]/40 rounded-xl p-8 text-center cursor-pointer transition-all">
+            <div className="w-11 h-11 rounded-xl bg-[#E5F4F1] border border-[#CCE6E2] text-[#176B5E] flex items-center justify-center mx-auto mb-3">
               <UploadCloud className="w-5 h-5" />
             </div>
             <div className="text-[14px] font-semibold text-[#0F172A]">Click to select a commercial document</div>
@@ -93,7 +93,7 @@ export default function DocumentUpload() {
               className="hidden"
             />
             {file && (
-              <p className="mt-3 inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#EFF6FF] border border-[#BFDBFE] text-[#1D4ED8] text-[12px] font-semibold">
+              <p className="mt-3 inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#E5F4F1] border border-[#BBE2DA] text-[#11554A] text-[12px] font-semibold">
                 <CheckCircle2 className="w-3.5 h-3.5" /> {file.name} ({(file.size / 1024).toFixed(1)} KB)
               </p>
             )}
@@ -117,7 +117,7 @@ export default function DocumentUpload() {
                 type="checkbox"
                 checked={autoExtract}
                 onChange={(e) => setAutoExtract(e.target.checked)}
-                className="rounded border-[#CBD5E1] text-[#2563EB] focus:ring-[#2563EB]"
+                className="rounded border-[#CBD5E1] text-[#176B5E] focus:ring-[#176B5E]"
               />
               Auto-extract structured fields &amp; CUAD clauses
             </label>
@@ -169,7 +169,7 @@ export default function DocumentUpload() {
                 {docs.map((d) => (
                   <tr key={d.id} className="hover:bg-[#F8FAFC] transition-colors">
                     <td className="px-5 py-3.5 font-medium text-[#0F172A] flex items-center gap-2">
-                      <FileText className="w-4 h-4 text-[#2563EB] shrink-0" />
+                      <FileText className="w-4 h-4 text-[#176B5E] shrink-0" />
                       {d.filename}
                     </td>
                     <td className="px-4 py-3.5 capitalize text-[#475569]">{d.doc_category}</td>

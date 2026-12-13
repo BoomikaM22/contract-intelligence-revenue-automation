@@ -86,7 +86,7 @@ export default function AIAssistant() {
       <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3">
         <div>
           <h1 className="text-[24px] font-semibold tracking-tight text-[#0F172A] flex items-center gap-2">
-            AI Document Assistant (Hybrid RAG) <Sparkles className="w-5 h-5 text-[#2563EB]" />
+            AI Document Assistant (Hybrid RAG) <Sparkles className="w-5 h-5 text-[#176B5E]" />
           </h1>
           <p className="text-[13px] text-[#64748B] mt-1">SentenceTransformer + ChromaDB retrieval with page citations &amp; organization isolation</p>
         </div>
@@ -109,7 +109,7 @@ export default function AIAssistant() {
         <Card className="lg:col-span-4 p-5 space-y-4 h-fit">
           <div>
             <h2 className="text-[14px] font-semibold text-[#0F172A] flex items-center gap-2">
-              <FileText className="w-4 h-4 text-[#2563EB]" />
+              <FileText className="w-4 h-4 text-[#176B5E]" />
               {docPreview ? docPreview.filename : 'Workspace RAG Context'}
             </h2>
             {docPreview ? (
@@ -135,7 +135,7 @@ export default function AIAssistant() {
                 <button
                   key={sq}
                   onClick={() => askQuestion(sq)}
-                  className="text-left text-[12px] px-3 py-2 rounded-lg bg-[#F8FAFC] text-[#2563EB] hover:bg-[#EFF6FF] border border-[#E2E8F0] hover:border-[#BFDBFE] font-medium transition-colors"
+                  className="text-left text-[12px] px-3 py-2 rounded-lg bg-[#F8FAFC] text-[#176B5E] hover:bg-[#E5F4F1] border border-[#E2E8F0] hover:border-[#BBE2DA] font-medium transition-colors"
                 >
                   {sq}
                 </button>
@@ -152,16 +152,16 @@ export default function AIAssistant() {
                 <div
                   className={`max-w-2xl rounded-xl p-4 text-[13px] ${
                     m.role === 'user'
-                      ? 'bg-[#2563EB] text-white shadow-sm'
+                      ? 'bg-[#176B5E] text-white shadow-sm'
                       : 'bg-[#F8FAFC] border border-[#E2E8F0] text-[#0F172A]'
                   }`}
                 >
                   {m.role === 'assistant' && (
                     <div className="flex items-center gap-2 text-[11px] text-[#64748B] mb-1.5">
-                      <Bot className="w-3.5 h-3.5 text-[#2563EB]" />
+                      <Bot className="w-3.5 h-3.5 text-[#176B5E]" />
                       <span className="font-medium text-[#475569]">{m.provider || 'ContractIQ RAG'}</span>
                       {m.confidence > 0 && (
-                        <span className="px-1.5 py-0.5 rounded-full bg-[#EFF6FF] border border-[#BFDBFE] text-[#2563EB] font-semibold tabular-nums">
+                        <span className="px-1.5 py-0.5 rounded-full bg-[#E5F4F1] border border-[#BBE2DA] text-[#176B5E] font-semibold tabular-nums">
                           {Math.round(m.confidence * 100)}% conf
                         </span>
                       )}
@@ -179,7 +179,7 @@ export default function AIAssistant() {
                       <div className="text-[11px] font-semibold text-[#475569] uppercase tracking-wider">Sources &amp; Page Citations:</div>
                       {m.citations.map((c, cIdx) => (
                         <div key={cIdx} className="text-[12px] bg-[#FFFFFF] p-2.5 rounded-lg border border-[#E2E8F0]">
-                          <span className="font-semibold text-[#2563EB]">
+                          <span className="font-semibold text-[#176B5E]">
                             {c.filename} (p.{c.page_number}, score {c.score})
                           </span>
                           <p className="text-[#475569] mt-0.5 line-clamp-2">{c.excerpt}</p>

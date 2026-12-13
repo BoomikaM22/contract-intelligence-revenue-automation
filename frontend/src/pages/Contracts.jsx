@@ -84,7 +84,7 @@ export default function Contracts() {
         actions={
           <>
             <Button variant="secondary" onClick={openCuadCatalog}>
-              <BookOpen className="w-4 h-4 text-[#2563EB]" />
+              <BookOpen className="w-4 h-4 text-[#176B5E]" />
               CUAD 41-Clause Taxonomy
             </Button>
             <Button variant="secondary" onClick={exportCsv}>
@@ -156,7 +156,7 @@ export default function Contracts() {
               <tbody className="divide-y divide-[#E2E8F0]">
                 {contracts.map((c) => (
                   <tr key={c.id} className="hover:bg-[#F8FAFC] transition-colors">
-                    <td className="px-5 py-3.5 font-medium text-[#2563EB]">
+                    <td className="px-5 py-3.5 font-medium text-[#176B5E]">
                       <Link to={`/contracts/${c.id}`} className="hover:underline font-semibold">
                         {c.contract_number}
                       </Link>
@@ -173,7 +173,7 @@ export default function Contracts() {
                     <td className="px-4 py-3.5 text-[#475569] tabular-nums">{c.expiry_date || 'N/A'}</td>
                     <td className="px-4 py-3.5"><StatusBadge status={c.status} /></td>
                     <td className="px-5 py-3.5 text-right">
-                      <Link to={`/contracts/${c.id}`} className="text-[#2563EB] hover:text-[#1D4ED8] font-medium text-[12px]">
+                      <Link to={`/contracts/${c.id}`} className="text-[#176B5E] hover:text-[#11554A] font-medium text-[12px]">
                         Inspect →
                       </Link>
                     </td>
@@ -208,7 +208,7 @@ export default function Contracts() {
                     <div key={idx} className="p-3.5 rounded-lg border border-[#E2E8F0] bg-[#F8FAFC] text-[12px] space-y-1">
                       <div className="flex items-center justify-between gap-2">
                         <span className="font-semibold text-[#0F172A]">{idx + 1}. {cat.category}</span>
-                        <span className="px-2 py-0.5 rounded-full bg-[#EFF6FF] text-[#2563EB] border border-[#BFDBFE] font-medium shrink-0 tabular-nums">
+                        <span className="px-2 py-0.5 rounded-full bg-[#E5F4F1] text-[#176B5E] border border-[#BBE2DA] font-medium shrink-0 tabular-nums">
                           {freq} CUAD matches
                         </span>
                       </div>

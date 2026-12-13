@@ -111,7 +111,7 @@ export default function PurchaseOrders() {
               <tbody className="divide-y divide-[#E2E8F0]">
                 {pos.map((po) => (
                   <tr key={po.id} className="hover:bg-[#F8FAFC] transition-colors">
-                    <td className="px-5 py-3.5 font-semibold text-[#2563EB]">{po.po_number}</td>
+                    <td className="px-5 py-3.5 font-semibold text-[#176B5E]">{po.po_number}</td>
                     <td className="px-4 py-3.5 font-medium text-[#0F172A]">{po.vendor_name}</td>
                     <td className="px-4 py-3.5 text-[#475569]">{po.customer_name}</td>
                     <td className="px-4 py-3.5 text-[#475569] tabular-nums">{po.issue_date}</td>

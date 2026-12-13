@@ -43,55 +43,83 @@ import {
   AGING_SERIES_COLORS,
   AXIS_TICK_STYLE,
   CHART_COLORS,
+  DotMatrixBar,
   EnterpriseChartTooltip,
   formatCompactCurrency,
   GRID_STYLE,
 } from '../utils/chartTheme';
 
-function KpiCard({ title, value, subtitle, badge, badgeTone = 'neutral', icon: Icon, sparkData = [], sparkKey = 'billed', to }) {
-  const badgeClasses = {
-    neutral: 'bg-[#F1F5F9] text-[#0F172A] border-[#E2E8F0]',
-    info: 'bg-[#EFF6FF] text-[#2563EB] border-[#BFDBFE]',
-    success: 'bg-[#F0FDF4] text-[#16A34A] border-[#BBF7D0]',
-    warning: 'bg-[#FFFBEB] text-[#D97706] border-[#FDE68A]',
-    danger: 'bg-[#FEF2F2] text-[#DC2626] border-[#FECACA]',
-  };
+function KpiCard({
+  title,
+  value,
+  subtitle,
+  badge,
+  badgeTone = 'neutral',
+  icon: Icon,
+  sparkData = [],
+  sparkKey = 'billed',
+  sparkColor = '#176B5E',
+  featured = false,
+  to,
+}) {
+  const badgeClasses = featured
+    ? 'bg-white/15 text-white border-white/25'
+    : {
+        neutral: 'bg-[#F3F4F6] text-[#111827] border-[#E5E7EB]',
+        info: 'bg-[#E5F4F1] text-[#176B5E] border-[#BBE2DA]',
+        success: 'bg-[#E5F4F1] text-[#176B5E] border-[#BBE2DA]',
+        warning: 'bg-[#FEF3C7] text-[#B45309] border-[#FDE68A]',
+        danger: 'bg-[#FFE4E6] text-[#E11D48] border-[#FECDD3]',
+      }[badgeTone];
 
   return (
     <Link
       to={to || '#'}
-      className="group bg-[#FFFFFF] rounded-xl border border-[#E2E8F0] p-5 shadow-[0_1px_2px_rgba(15,23,42,0.03)] hover:border-[#2563EB]/50 transition-colors flex flex-col justify-between"
+      style={featured ? { background: 'linear-gradient(135deg, #27796E 0%, #114B43 100%)' } : undefined}
+      className={`group rounded-[22px] p-5 transition-all flex flex-col justify-between ${
+        featured
+          ? 'text-white shadow-[0_14px_30px_-10px_rgba(17,75,67,0.45)] border border-[#2D867A]/40 hover:-translate-y-0.5'
+          : 'bg-[#FFFFFF]/95 border border-[#E6EFEF] shadow-[0_6px_24px_-6px_rgba(17,24,39,0.04)] hover:border-[#BBE2DA] hover:-translate-y-0.5'
+      }`}
     >
       <div className="flex items-center justify-between gap-3">
-        <span className="text-[12px] font-medium text-[#64748B]">{title}</span>
-        <div className="w-8 h-8 rounded-lg bg-[#F1F5F9] text-[#1E293B] flex items-center justify-center shrink-0">
+        <span className={`text-[12px] font-medium ${featured ? 'text-emerald-50/90' : 'text-[#6B7280]'}`}>
+          {title}
+        </span>
+        <div
+          className={`w-9 h-9 rounded-full flex items-center justify-center shrink-0 ${
+            featured
+              ? 'bg-white/15 text-white border border-white/20'
+              : 'bg-[#EFF6F5] text-[#176B5E] border border-[#DCEAE8]'
+          }`}
+        >
           <Icon className="w-4 h-4" />
         </div>
       </div>
 
       <div className="mt-3 flex items-end justify-between gap-3">
         <div className="min-w-0">
-          <p className="text-[24px] leading-tight font-semibold text-[#0F172A] tracking-tight tabular-nums">
+          <p className={`text-[26px] leading-tight font-semibold tracking-tight tabular-nums ${featured ? 'text-white' : 'text-[#111827]'}`}>
             {value}
           </p>
           {badge && (
-            <span className={`inline-block mt-2 px-2 py-0.5 rounded-full text-[11px] font-medium border ${badgeClasses[badgeTone]}`}>
+            <span className={`inline-block mt-2 px-2.5 py-0.5 rounded-full text-[11px] font-medium border ${badgeClasses}`}>
               {badge}
             </span>
           )}
         </div>
 
         {sparkData.length > 1 && (
-          <div className="w-20 h-9 shrink-0">
+          <div className="w-24 h-11 shrink-0">
             <ResponsiveContainer width="100%" height="100%">
               <AreaChart data={sparkData}>
                 <Area
                   type="monotone"
                   dataKey={sparkKey}
-                  stroke="#2563EB"
-                  strokeWidth={1.6}
-                  fill="#2563EB"
-                  fillOpacity={0.08}
+                  stroke={featured ? '#FFFFFF' : sparkColor}
+                  strokeWidth={1.8}
+                  fill={featured ? '#FFFFFF' : sparkColor}
+                  fillOpacity={featured ? 0.16 : 0.14}
                   isAnimationActive={false}
                 />
               </AreaChart>
@@ -100,9 +128,9 @@ function KpiCard({ title, value, subtitle, badge, badgeTone = 'neutral', icon: I
         )}
       </div>
 
-      <div className="mt-3 pt-3 border-t border-[#F1F5F9] flex items-center justify-between text-[12px] text-[#64748B]">
+      <div className={`mt-3 pt-3 border-t flex items-center justify-between text-[12px] ${featured ? 'border-white/15 text-emerald-50/85' : 'border-[#EFF4F4] text-[#6B7280]'}`}>
         <span className="truncate">{subtitle}</span>
-        <ArrowUpRight className="w-3.5 h-3.5 text-[#94A3B8] group-hover:text-[#2563EB] shrink-0 transition-colors" />
+        <ArrowUpRight className={`w-3.5 h-3.5 shrink-0 transition-colors ${featured ? 'text-white/80 group-hover:text-white' : 'text-[#9CA3AF] group-hover:text-[#176B5E]'}`} />
       </div>
     </Link>
   );
@@ -197,8 +225,8 @@ export default function Dashboard() {
         title="Executive Revenue & Contract Intelligence"
         subtitle={`${user?.organization_name || 'Enterprise Workspace'} • Live MongoDB & Relational Ledger Telemetry`}
         breadcrumb={
-          <span className="inline-flex items-center gap-1.5 text-[11px] font-medium text-[#64748B]">
-            <ShieldCheck className="w-3.5 h-3.5 text-[#16A34A]" />
+          <span className="inline-flex items-center gap-1.5 text-[11px] font-medium text-[#176B5E]">
+            <ShieldCheck className="w-3.5 h-3.5 text-[#176B5E]" />
             <span>Workspace Overview</span>
           </span>
         }
@@ -210,41 +238,41 @@ export default function Dashboard() {
               </Button>
             )}
             <Link to="/upload">
-              <Button variant="primary" size="md">
-                <UploadCloud className="w-4 h-4" /> Upload Document
+              <Button variant="secondary" size="md">
+                <UploadCloud className="w-4 h-4 text-[#176B5E]" /> Upload Document
               </Button>
             </Link>
             <Link to="/assistant">
-              <Button variant="secondary" size="md">
-                <Bot className="w-4 h-4 text-[#2563EB]" /> Ask AI (RAG)
+              <Button variant="primary" size="md">
+                <Bot className="w-4 h-4" /> Ask AI (RAG)
               </Button>
             </Link>
             <Button variant="secondary" size="md" onClick={loadDashboard} title="Refresh telemetry">
-              <RefreshCw className="w-4 h-4 text-[#64748B]" />
+              <RefreshCw className="w-4 h-4 text-[#6B7280]" />
             </Button>
           </>
         }
       />
 
       {/* Portfolio Collection Summary Strip */}
-      <Card className="px-5 py-4 flex flex-wrap items-center justify-between gap-4">
+      <Card className="px-6 py-4 flex flex-wrap items-center justify-between gap-4">
         <div className="flex flex-wrap items-center gap-6 text-[13px]">
           <div>
-            <span className="text-[#64748B]">Collected Revenue</span>
-            <div className="text-[18px] font-semibold text-[#0F172A] tabular-nums">
+            <span className="text-[#6B7280]">Collected Revenue</span>
+            <div className="text-[18px] font-semibold text-[#111827] tabular-nums">
               ${Number(stats.collected_revenue).toLocaleString()}
             </div>
           </div>
-          <div className="h-8 w-px bg-[#E2E8F0] hidden sm:block" />
+          <div className="h-8 w-px bg-[#E6EFEF] hidden sm:block" />
           <div>
-            <span className="text-[#64748B]">Payment Collection Rate</span>
+            <span className="text-[#6B7280]">Payment Collection Rate</span>
             <div className="flex items-center gap-3 mt-0.5">
-              <span className="text-[18px] font-semibold text-[#0F172A] tabular-nums">
+              <span className="text-[18px] font-semibold text-[#111827] tabular-nums">
                 {stats.payment_collection_rate}%
               </span>
-              <div className="w-32 h-2 rounded-full bg-[#F1F5F9] overflow-hidden">
+              <div className="w-32 h-2 rounded-full bg-[#EAF4F2] overflow-hidden">
                 <div
-                  className="h-full rounded-full bg-[#2563EB] transition-all duration-300"
+                  className="h-full rounded-full bg-[#176B5E] transition-all duration-300"
                   style={{ width: `${Math.min(100, Math.max(0, stats.payment_collection_rate))}%` }}
                 />
               </div>
@@ -254,13 +282,13 @@ export default function Dashboard() {
 
         {/* Slicers & Chart Controls */}
         <div className="flex flex-wrap items-center gap-2">
-          <span className="inline-flex items-center gap-1.5 text-[12px] font-medium text-[#64748B]">
-            <Filter className="w-3.5 h-3.5 text-[#2563EB]" /> Slicers:
+          <span className="inline-flex items-center gap-1.5 text-[12px] font-medium text-[#6B7280]">
+            <Filter className="w-3.5 h-3.5 text-[#176B5E]" /> Slicers:
           </span>
           <select
             value={selectedMonth || ''}
             onChange={(e) => setSelectedMonth(e.target.value || null)}
-            className={`${SELECT_CLS} h-8 text-[12px] bg-[#F8FAFC]`}
+            className={`${SELECT_CLS} h-8 text-[12px] bg-[#F7FAFA]`}
           >
             <option value="">All Months ({monthlyList.length})</option>
             {monthlyList.map((m) => (
@@ -270,10 +298,10 @@ export default function Dashboard() {
 
           <button
             onClick={() => setShowLabels((v) => !v)}
-            className={`h-8 inline-flex items-center gap-1.5 px-2.5 rounded-lg text-[12px] font-medium border transition-colors ${
+            className={`h-8 inline-flex items-center gap-1.5 px-3 rounded-full text-[12px] font-medium border transition-colors ${
               showLabels
-                ? 'bg-[#EFF6FF] text-[#2563EB] border-[#BFDBFE]'
-                : 'bg-[#FFFFFF] text-[#64748B] border-[#E2E8F0] hover:bg-[#F8FAFC]'
+                ? 'bg-[#E5F4F1] text-[#176B5E] border-[#BBE2DA]'
+                : 'bg-[#FFFFFF] text-[#6B7280] border-[#DCE8E7] hover:bg-[#F3F8F7]'
             }`}
           >
             <Tag className="w-3.5 h-3.5" /> Labels: {showLabels ? 'ON' : 'OFF'}
@@ -285,7 +313,7 @@ export default function Dashboard() {
                 setSelectedStatus(null);
                 setSelectedMonth(null);
               }}
-              className="h-8 inline-flex items-center gap-1 px-2.5 rounded-lg text-[12px] font-medium bg-[#FEF2F2] text-[#DC2626] border border-[#FECACA] hover:bg-rose-100"
+              className="h-8 inline-flex items-center gap-1 px-3 rounded-full text-[12px] font-medium bg-[#FFE4E6] text-[#E11D48] border border-[#FECDD3] hover:bg-rose-100"
             >
               <RotateCcw className="w-3 h-3" /> Reset
             </button>
@@ -302,15 +330,15 @@ export default function Dashboard() {
               <button
                 key={s.status}
                 onClick={() => setSelectedStatus(active ? null : s.status)}
-                className={`inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-[12px] font-medium border transition-colors ${
+                className={`inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full text-[12px] font-medium border transition-all ${
                   active
-                    ? 'bg-[#172554] text-white border-[#172554]'
-                    : 'bg-[#FFFFFF] text-[#64748B] border-[#E2E8F0] hover:text-[#0F172A] hover:bg-[#F8FAFC]'
+                    ? 'bg-[#176B5E] text-white border-[#176B5E] shadow-sm'
+                    : 'bg-[#FFFFFF]/90 text-[#6B7280] border-[#DCE8E7] hover:text-[#111827] hover:bg-[#FFFFFF]'
                 }`}
               >
                 <span
                   className="w-2 h-2 rounded-full"
-                  style={{ backgroundColor: CHART_COLORS[idx % CHART_COLORS.length] }}
+                  style={{ backgroundColor: active ? '#FFFFFF' : CHART_COLORS[idx % CHART_COLORS.length] }}
                 />
                 {s.status}
               </button>
@@ -320,20 +348,20 @@ export default function Dashboard() {
       )}
 
       {activeStatusRow && (
-        <div className="bg-[#EFF6FF] border border-[#BFDBFE] rounded-xl px-4 py-2.5 flex flex-wrap items-center justify-between gap-3 text-[13px] text-[#172554] animate-fade-in">
+        <div className="bg-[#E5F4F1] border border-[#BBE2DA] rounded-2xl px-4 py-2.5 flex flex-wrap items-center justify-between gap-3 text-[13px] text-[#114B43] animate-fade-in">
           <div>
             <strong>Filter Active ({activeStatusRow.status}):</strong>{' '}
             {activeStatusRow.count} invoices totaling{' '}
             <strong>${Number(activeStatusRow.amount || 0).toLocaleString()}</strong> (
             {((activeStatusRow.count / Math.max(1, stats.total_invoices)) * 100).toFixed(1)}% of total invoices)
           </div>
-          <Link to="/invoices" className="font-semibold text-[#2563EB] hover:underline">
+          <Link to="/invoices" className="font-semibold text-[#176B5E] hover:underline">
             View in Invoices →
           </Link>
         </div>
       )}
 
-      {/* 4 Uniform Enterprise KPI Cards */}
+      {/* 4 Bento KPI Cards (Featured Teal Revenue Card + 3 White Mint-Bordered Sparkline Cards) */}
       <div className="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-4 gap-4">
         <KpiCard
           title="Commercial Contracts"
@@ -344,6 +372,7 @@ export default function Dashboard() {
           icon={FileCheck2}
           sparkData={monthlyList}
           sparkKey="billed"
+          sparkColor="#176B5E"
           to="/contracts"
         />
         <KpiCard
@@ -355,6 +384,7 @@ export default function Dashboard() {
           icon={DollarSign}
           sparkData={monthlyList}
           sparkKey="collected"
+          featured
           to="/analytics"
         />
         <KpiCard
@@ -366,6 +396,7 @@ export default function Dashboard() {
           icon={Clock}
           sparkData={monthlyList}
           sparkKey="outstanding"
+          sparkColor="#EAB308"
           to="/payments"
         />
         <KpiCard
@@ -377,18 +408,19 @@ export default function Dashboard() {
           icon={AlertTriangle}
           sparkData={monthlyList}
           sparkKey="collection_rate"
+          sparkColor="#F43F5E"
           to="/invoices"
         />
       </div>
 
-      {/* Main Charts: 7-col Revenue Trend + 5-col Invoice Status Donut */}
+      {/* Main Charts: 7-col Revenue Trend (Dot-Matrix + Line) + 5-col Invoice Status Donut */}
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-5">
         <Card className="lg:col-span-7 flex flex-col">
           <CardHeader
             title="Revenue Performance & Collection Rate (%)"
             subtitle="Monthly billed and collected revenue with collection efficiency trend"
             action={
-              <div className="inline-flex rounded-lg bg-[#F1F5F9] p-0.5 text-[12px] font-medium">
+              <div className="inline-flex rounded-full bg-[#EFF6F5] border border-[#DCE8E7] p-0.5 text-[12px] font-medium">
                 {[
                   { id: 'combo', label: 'Combo' },
                   { id: 'bar', label: 'Bar' },
@@ -397,8 +429,8 @@ export default function Dashboard() {
                   <button
                     key={m.id}
                     onClick={() => setChartType(m.id)}
-                    className={`px-2.5 py-1 rounded-md transition-colors ${
-                      chartType === m.id ? 'bg-white text-[#0F172A] shadow-sm' : 'text-[#64748B] hover:text-[#0F172A]'
+                    className={`px-3 py-1 rounded-full transition-colors ${
+                      chartType === m.id ? 'bg-[#176B5E] text-white shadow-sm' : 'text-[#6B7280] hover:text-[#111827]'
                     }`}
                   >
                     {m.label}
@@ -426,16 +458,16 @@ export default function Dashboard() {
                         tickLine={false}
                         tickFormatter={(v) => `${v}%`}
                       />
-                      <Tooltip content={<EnterpriseChartTooltip />} cursor={{ fill: '#F1F5F9' }} />
-                      <Legend wrapperStyle={{ fontSize: '12px', color: '#64748B' }} />
-                      <Bar yAxisId="left" dataKey="billed" name="Billed ($)" fill="#2563EB" radius={[4, 4, 0, 0]} barSize={20}>
+                      <Tooltip content={<EnterpriseChartTooltip />} cursor={{ fill: '#EFF6F5' }} />
+                      <Legend wrapperStyle={{ fontSize: '12px', color: '#6B7280' }} />
+                      <Bar yAxisId="left" dataKey="billed" name="Billed ($)" fill="#649E95" shape={<DotMatrixBar />} barSize={26}>
                         {showLabels && (
-                          <LabelList dataKey="billed" position="top" formatter={formatCompactCurrency} style={{ fontSize: 10, fill: '#1E293B', fontWeight: 500 }} />
+                          <LabelList dataKey="billed" position="top" formatter={formatCompactCurrency} style={{ fontSize: 10, fill: '#111827', fontWeight: 600 }} />
                         )}
                       </Bar>
-                      <Bar yAxisId="left" dataKey="collected" name="Collected ($)" fill="#172554" radius={[4, 4, 0, 0]} barSize={20}>
+                      <Bar yAxisId="left" dataKey="collected" name="Collected ($)" fill="#176B5E" radius={[6, 6, 0, 0]} barSize={16}>
                         {showLabels && (
-                          <LabelList dataKey="collected" position="top" formatter={formatCompactCurrency} style={{ fontSize: 10, fill: '#475569', fontWeight: 500 }} />
+                          <LabelList dataKey="collected" position="top" formatter={formatCompactCurrency} style={{ fontSize: 10, fill: '#176B5E', fontWeight: 600 }} />
                         )}
                       </Bar>
                       <Line
@@ -443,9 +475,9 @@ export default function Dashboard() {
                         type="monotone"
                         dataKey="collection_rate"
                         name="Collection Rate (%)"
-                        stroke="#16A34A"
-                        strokeWidth={2.2}
-                        dot={{ r: 3.5, fill: '#16A34A', strokeWidth: 2, stroke: '#FFFFFF' }}
+                        stroke="#EAB308"
+                        strokeWidth={2.4}
+                        dot={{ r: 4, fill: '#EAB308', strokeWidth: 2, stroke: '#FFFFFF' }}
                       />
                     </ComposedChart>
                   ) : chartType === 'bar' ? (
@@ -453,26 +485,26 @@ export default function Dashboard() {
                       <CartesianGrid {...GRID_STYLE} vertical={false} />
                       <XAxis dataKey="month" tick={AXIS_TICK_STYLE} axisLine={false} tickLine={false} />
                       <YAxis tick={AXIS_TICK_STYLE} axisLine={false} tickLine={false} tickFormatter={formatCompactCurrency} />
-                      <Tooltip content={<EnterpriseChartTooltip />} cursor={{ fill: '#F1F5F9' }} />
+                      <Tooltip content={<EnterpriseChartTooltip />} cursor={{ fill: '#EFF6F5' }} />
                       <Legend wrapperStyle={{ fontSize: '12px' }} />
-                      <Bar dataKey="billed" name="Billed ($)" fill="#2563EB" radius={[4, 4, 0, 0]} barSize={18}>
-                        {showLabels && <LabelList dataKey="billed" position="top" formatter={formatCompactCurrency} style={{ fontSize: 10, fill: '#1E293B' }} />}
+                      <Bar dataKey="billed" name="Billed ($)" fill="#649E95" shape={<DotMatrixBar />} barSize={24}>
+                        {showLabels && <LabelList dataKey="billed" position="top" formatter={formatCompactCurrency} style={{ fontSize: 10, fill: '#111827' }} />}
                       </Bar>
-                      <Bar dataKey="collected" name="Collected ($)" fill="#16A34A" radius={[4, 4, 0, 0]} barSize={18}>
-                        {showLabels && <LabelList dataKey="collected" position="top" formatter={formatCompactCurrency} style={{ fontSize: 10, fill: '#16A34A' }} />}
+                      <Bar dataKey="collected" name="Collected ($)" fill="#176B5E" radius={[6, 6, 0, 0]} barSize={16}>
+                        {showLabels && <LabelList dataKey="collected" position="top" formatter={formatCompactCurrency} style={{ fontSize: 10, fill: '#176B5E' }} />}
                       </Bar>
-                      <Bar dataKey="outstanding" name="Outstanding ($)" fill="#94A3B8" radius={[4, 4, 0, 0]} barSize={18} />
+                      <Bar dataKey="outstanding" name="Outstanding ($)" fill="#F43F5E" radius={[6, 6, 0, 0]} barSize={14} />
                     </BarChart>
                   ) : (
                     <AreaChart data={filteredMonthly} margin={{ top: 12, right: 8, left: 0, bottom: 0 }}>
                       <defs>
-                        <linearGradient id="stripeBlue" x1="0" y1="0" x2="0" y2="1">
-                          <stop offset="5%" stopColor="#2563EB" stopOpacity={0.18} />
-                          <stop offset="95%" stopColor="#2563EB" stopOpacity={0.0} />
+                        <linearGradient id="finoraTeal" x1="0" y1="0" x2="0" y2="1">
+                          <stop offset="5%" stopColor="#176B5E" stopOpacity={0.22} />
+                          <stop offset="95%" stopColor="#176B5E" stopOpacity={0.0} />
                         </linearGradient>
-                        <linearGradient id="stripeNavy" x1="0" y1="0" x2="0" y2="1">
-                          <stop offset="5%" stopColor="#16A34A" stopOpacity={0.14} />
-                          <stop offset="95%" stopColor="#16A34A" stopOpacity={0.0} />
+                        <linearGradient id="finoraAmber" x1="0" y1="0" x2="0" y2="1">
+                          <stop offset="5%" stopColor="#EAB308" stopOpacity={0.18} />
+                          <stop offset="95%" stopColor="#EAB308" stopOpacity={0.0} />
                         </linearGradient>
                       </defs>
                       <CartesianGrid {...GRID_STYLE} vertical={false} />
@@ -480,14 +512,14 @@ export default function Dashboard() {
                       <YAxis tick={AXIS_TICK_STYLE} axisLine={false} tickLine={false} tickFormatter={formatCompactCurrency} />
                       <Tooltip content={<EnterpriseChartTooltip />} />
                       <Legend wrapperStyle={{ fontSize: '12px' }} />
-                      <Area type="monotone" dataKey="billed" name="Billed ($)" stroke="#2563EB" strokeWidth={2} fill="url(#stripeBlue)" />
-                      <Area type="monotone" dataKey="collected" name="Collected ($)" stroke="#16A34A" strokeWidth={2} fill="url(#stripeNavy)" />
+                      <Area type="monotone" dataKey="billed" name="Billed ($)" stroke="#176B5E" strokeWidth={2.2} fill="url(#finoraTeal)" />
+                      <Area type="monotone" dataKey="collected" name="Collected ($)" stroke="#EAB308" strokeWidth={2.2} fill="url(#finoraAmber)" />
                     </AreaChart>
                   )}
                 </ResponsiveContainer>
               </div>
             ) : (
-              <div className="h-72 flex items-center justify-center text-[13px] text-[#64748B]">
+              <div className="h-72 flex items-center justify-center text-[13px] text-[#6B7280]">
                 No monthly invoice data yet.
               </div>
             )}
@@ -499,19 +531,19 @@ export default function Dashboard() {
             title="Invoice Status Distribution"
             subtitle="Click a slice to cross-filter details"
             action={
-              <div className="inline-flex rounded-lg bg-[#F1F5F9] p-0.5 text-[12px] font-medium">
+              <div className="inline-flex rounded-full bg-[#EFF6F5] border border-[#DCE8E7] p-0.5 text-[12px] font-medium">
                 <button
                   onClick={() => setPieMetric('count')}
-                  className={`px-2.5 py-1 rounded-md transition-colors ${
-                    pieMetric === 'count' ? 'bg-white text-[#0F172A] shadow-sm' : 'text-[#64748B]'
+                  className={`px-3 py-1 rounded-full transition-colors ${
+                    pieMetric === 'count' ? 'bg-[#176B5E] text-white shadow-sm' : 'text-[#6B7280]'
                   }`}
                 >
                   Count
                 </button>
                 <button
                   onClick={() => setPieMetric('amount')}
-                  className={`px-2.5 py-1 rounded-md transition-colors ${
-                    pieMetric === 'amount' ? 'bg-white text-[#0F172A] shadow-sm' : 'text-[#64748B]'
+                  className={`px-3 py-1 rounded-full transition-colors ${
+                    pieMetric === 'amount' ? 'bg-[#176B5E] text-white shadow-sm' : 'text-[#6B7280]'
                   }`}
                 >
                   Revenue ($)
@@ -596,7 +628,7 @@ export default function Dashboard() {
                           <tr
                             key={item.status}
                             onClick={() => setSelectedStatus(isSel ? null : item.status)}
-                            className={`cursor-pointer hover:bg-[#F8FAFC] ${isSel ? 'bg-[#EFF6FF] font-semibold' : ''}`}
+                            className={`cursor-pointer hover:bg-[#F8FAFC] ${isSel ? 'bg-[#E5F4F1] font-semibold' : ''}`}
                           >
                             <td className="py-1.5 flex items-center gap-2 text-[#0F172A]">
                               <span
@@ -629,7 +661,7 @@ export default function Dashboard() {
             title="AR Aging Exposure Bar Graph"
             subtitle="Outstanding balance ($) by overdue age"
             action={
-              <Link to="/payments" className="text-[12px] font-medium text-[#2563EB] hover:underline">
+              <Link to="/payments" className="text-[12px] font-medium text-[#176B5E] hover:underline">
                 Monitor →
               </Link>
             }
@@ -645,15 +677,15 @@ export default function Dashboard() {
                   >
                     <CartesianGrid {...GRID_STYLE} horizontal={false} />
                     <XAxis type="number" tick={AXIS_TICK_STYLE} axisLine={false} tickLine={false} tickFormatter={formatCompactCurrency} />
-                    <YAxis type="category" dataKey="bucket" width={98} tick={{ fontSize: 11, fill: '#0F172A', fontWeight: 500 }} axisLine={false} tickLine={false} />
+                    <YAxis type="category" dataKey="bucket" width={98} tick={{ fontSize: 11, fill: '#111827', fontWeight: 500 }} axisLine={false} tickLine={false} />
                     <Tooltip
-                      cursor={{ fill: '#F8FAFC' }}
+                      cursor={{ fill: '#EFF6F5' }}
                       formatter={(val, _, props) => [
                         `$${Number(val).toLocaleString()} (${props.payload.count} inv)`,
                         'Exposure',
                       ]}
                     />
-                    <Bar dataKey="amount" radius={[0, 4, 4, 0]} barSize={20}>
+                    <Bar dataKey="amount" radius={[0, 8, 8, 0]} barSize={20}>
                       {stats.aging_buckets.map((_, idx) => (
                         <Cell key={idx} fill={AGING_SERIES_COLORS[idx % AGING_SERIES_COLORS.length]} />
                       ))}
@@ -661,14 +693,14 @@ export default function Dashboard() {
                         dataKey="amount"
                         position="right"
                         formatter={formatCompactCurrency}
-                        style={{ fontSize: 11, fill: '#0F172A', fontWeight: 600 }}
+                        style={{ fontSize: 11, fill: '#111827', fontWeight: 600 }}
                       />
                     </Bar>
                   </BarChart>
                 </ResponsiveContainer>
               </div>
             ) : (
-              <div className="h-52 flex items-center justify-center text-[13px] text-[#64748B]">No open receivables.</div>
+              <div className="h-52 flex items-center justify-center text-[13px] text-[#6B7280]">No open receivables.</div>
             )}
           </div>
         </Card>
@@ -682,39 +714,44 @@ export default function Dashboard() {
             }
             subtitle="Upcoming commercial expirations"
             action={
-              <Link to="/contracts" className="text-[12px] font-medium text-[#2563EB] hover:underline">
-                All →
+              <Link to="/contracts" className="text-[12px] font-medium text-[#176B5E] hover:underline">
+                View All
               </Link>
             }
           />
           <div className="p-4">
             {stats.expiring_contracts_list?.length > 0 ? (
-              <div className="divide-y divide-[#F1F5F9]">
+              <div className="divide-y divide-[#EFF4F4]">
                 {stats.expiring_contracts_list.map((c) => (
                   <Link
                     key={c.id}
                     to={`/contracts/${c.id}`}
-                    className="flex items-center justify-between gap-3 py-2.5 px-2 rounded-lg hover:bg-[#F8FAFC] transition-colors"
+                    className="flex items-center justify-between gap-3 py-3 px-2.5 rounded-2xl hover:bg-[#F3F8F7] transition-colors"
                   >
-                    <div className="min-w-0">
-                      <div className="text-[13px] font-medium text-[#0F172A]">{c.contract_number}</div>
-                      <div className="text-[12px] text-[#64748B] truncate">{c.vendor_name}</div>
+                    <div className="flex items-center gap-3 min-w-0">
+                      <div className="w-8 h-8 rounded-full bg-[#EFF6F5] border border-[#DCEAE8] flex items-center justify-center text-[#176B5E] shrink-0">
+                        <FileCheck2 className="w-3.5 h-3.5" />
+                      </div>
+                      <div className="min-w-0">
+                        <div className="text-[13px] font-semibold text-[#111827]">{c.contract_number}</div>
+                        <div className="text-[12px] text-[#6B7280] truncate">{c.vendor_name}</div>
+                      </div>
                     </div>
                     <div className="text-right shrink-0">
-                      <span className="inline-block px-2 py-0.5 rounded-full bg-[#FFFBEB] border border-[#FDE68A] text-[#D97706] text-[11px] font-medium">
-                        {c.expiry_date}
-                      </span>
                       {c.contract_value != null && (
-                        <div className="text-[12px] font-medium text-[#0F172A] mt-0.5 tabular-nums">
+                        <div className="text-[13px] font-semibold text-[#111827] tabular-nums">
                           ${Number(c.contract_value).toLocaleString()}
                         </div>
                       )}
+                      <span className="inline-block mt-0.5 px-2 py-0.5 rounded-full bg-[#FEF3C7] text-[#B45309] text-[10px] font-medium">
+                        {c.expiry_date}
+                      </span>
                     </div>
                   </Link>
                 ))}
               </div>
             ) : (
-              <div className="text-[13px] text-[#64748B] py-10 text-center">No contracts expiring soon.</div>
+              <div className="text-[13px] text-[#6B7280] py-10 text-center">No contracts expiring soon.</div>
             )}
           </div>
         </Card>
@@ -723,24 +760,24 @@ export default function Dashboard() {
           <CardHeader
             title={
               <span className="inline-flex items-center gap-1.5">
-                <History className="w-4 h-4 text-[#2563EB]" /> Audit Feed
+                <History className="w-4 h-4 text-[#176B5E]" /> Audit Feed
               </span>
             }
             subtitle="Live governance log"
             action={
-              <Link to="/notifications" className="text-[12px] font-medium text-[#2563EB] hover:underline">
+              <Link to="/notifications" className="text-[12px] font-medium text-[#176B5E] hover:underline">
                 Log →
               </Link>
             }
           />
           <div className="p-5">
             {stats.recent_activity?.length > 0 ? (
-              <div className="relative pl-3.5 border-l border-[#E2E8F0] space-y-3.5">
+              <div className="relative pl-3.5 border-l border-[#DCE8E7] space-y-3.5">
                 {stats.recent_activity.slice(0, 5).map((ev) => (
                   <div key={ev.id} className="relative text-[12px]">
-                    <span className="absolute -left-[19px] top-1.5 w-2 h-2 rounded-full bg-[#2563EB] ring-4 ring-white" />
-                    <div className="font-medium text-[#0F172A] truncate">{ev.action}</div>
-                    <div className="text-[#64748B] flex items-center justify-between gap-2 text-[11px]">
+                    <span className="absolute -left-[19px] top-1.5 w-2 h-2 rounded-full bg-[#176B5E] ring-4 ring-white" />
+                    <div className="font-medium text-[#111827] truncate">{ev.action}</div>
+                    <div className="text-[#6B7280] flex items-center justify-between gap-2 text-[11px]">
                       <span className="truncate">{ev.entity_type}</span>
                       <span className="shrink-0 tabular-nums">{new Date(ev.timestamp).toLocaleTimeString()}</span>
                     </div>
@@ -748,21 +785,21 @@ export default function Dashboard() {
                 ))}
               </div>
             ) : (
-              <div className="text-[13px] text-[#64748B] py-10 text-center">No recent audit events.</div>
+              <div className="text-[13px] text-[#6B7280] py-10 text-center">No recent audit events.</div>
             )}
           </div>
         </Card>
       </div>
 
       {/* Bottom AI Workflow Strip */}
-      <Card className="p-4 flex flex-wrap items-center justify-between gap-4">
-        <div className="flex items-center gap-3">
-          <div className="w-9 h-9 rounded-lg bg-[#EFF6FF] text-[#2563EB] flex items-center justify-center shrink-0">
+      <Card className="p-5 flex flex-wrap items-center justify-between gap-4">
+        <div className="flex items-center gap-3.5">
+          <div className="w-10 h-10 rounded-full bg-[#E5F4F1] text-[#176B5E] flex items-center justify-center shrink-0">
             <Sparkles className="w-4 h-4" />
           </div>
           <div>
-            <h3 className="font-semibold text-[13px] text-[#0F172A]">Multi-Agent Revenue Pipeline Ready</h3>
-            <p className="text-[12px] text-[#64748B]">
+            <h3 className="font-semibold text-[14px] text-[#111827]">Multi-Agent Revenue Pipeline Ready</h3>
+            <p className="text-[12px] text-[#6B7280]">
               Launch contract extraction, 3-way PO validation, overdue monitoring, or BI reporting with one click.
             </p>
           </div>
@@ -772,7 +809,7 @@ export default function Dashboard() {
             <Button variant="secondary" size="sm">Review Flagged Invoices</Button>
           </Link>
           <Link to="/agents">
-            <Button variant="navy" size="sm">Open Agent Orchestrator →</Button>
+            <Button variant="primary" size="sm">Open Agent Orchestrator →</Button>
           </Link>
         </div>
       </Card>

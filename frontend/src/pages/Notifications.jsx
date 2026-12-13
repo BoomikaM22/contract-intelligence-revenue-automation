@@ -62,11 +62,11 @@ export default function Notifications() {
               <Card
                 key={n.id}
                 className={`p-4 flex items-start justify-between gap-4 transition ${
-                  n.is_read ? 'opacity-75' : 'border-[#BFDBFE]'
+                  n.is_read ? 'opacity-75' : 'border-[#BBE2DA]'
                 }`}
               >
                 <div className="flex items-start gap-3">
-                  <div className="p-2 rounded-lg bg-[#EFF6FF] border border-[#DBEAFE] text-[#2563EB]">
+                  <div className="p-2 rounded-lg bg-[#E5F4F1] border border-[#CCE6E2] text-[#176B5E]">
                     <Bell className="w-4 h-4" />
                   </div>
                   <div>

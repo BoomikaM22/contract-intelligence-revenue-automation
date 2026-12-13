@@ -1,27 +1,27 @@
 import React from 'react';
 
-// Disciplined Enterprise SaaS Chart Palette (Stripe / Ramp / Mercury style)
+// Editorial Mint-Teal Fintech Palette (Finora-inspired aesthetic)
 export const CHART_COLORS = [
-  '#2563EB', // Professional Blue (Primary)
-  '#16A34A', // Success Green
-  '#D97706', // Warning Amber
-  '#DC2626', // Danger Red
-  '#172554', // Deep Navy
-  '#64748B', // Slate
-  '#0EA5E9', // Sky Accent
-  '#94A3B8', // Muted Slate
+  '#176B5E', // Primary Deep Emerald Teal
+  '#3B9385', // Seafoam Teal
+  '#EAB308', // Warm Amber
+  '#F43F5E', // Soft Coral Rose
+  '#0F766E', // Rich Teal
+  '#6B7280', // Cool Slate
+  '#14B8A6', // Bright Teal
+  '#9CA3AF', // Muted Slate
 ];
 
-export const AGING_SERIES_COLORS = ['#16A34A', '#D97706', '#EA580C', '#DC2626'];
+export const AGING_SERIES_COLORS = ['#176B5E', '#EAB308', '#F97316', '#F43F5E'];
 
 export const AXIS_TICK_STYLE = {
   fontSize: 11,
-  fill: '#64748B',
+  fill: '#6B7280',
   fontWeight: 500,
 };
 
 export const GRID_STYLE = {
-  stroke: '#E2E8F0',
+  stroke: '#E5EFEF',
   strokeDasharray: '3 3',
 };
 
@@ -32,10 +32,43 @@ export function formatCompactCurrency(val) {
   return `$${num.toFixed(0)}`;
 }
 
+// Custom SVG Dot-Matrix Column shape for Recharts <Bar shape={<DotMatrixBar />} />
+export function DotMatrixBar({ x, y, width, height, fill = '#5A958D' }) {
+  if (!width || !height || height <= 2) return null;
+  const cols = Math.max(2, Math.min(4, Math.floor(width / 7)));
+  const r = Math.min(2.6, Math.max(1.8, (width / cols - 2.5) / 2));
+  const stepY = r * 2 + 2.8;
+  const stepX = width / cols;
+  const rows = Math.max(1, Math.floor(height / stepY));
+  const dots = [];
+
+  for (let row = 0; row < rows; row++) {
+    const cy = y + height - r - 1 - row * stepY;
+    if (cy < y) break;
+    const isPeak = row >= rows - 2;
+    for (let col = 0; col < cols; col++) {
+      // Taper outer columns near the top for the organic fintech dot-matrix silhouette
+      if (cols >= 3 && row > rows * 0.72 && (col === 0 || col === cols - 1)) continue;
+      const cx = x + col * stepX + stepX / 2;
+      dots.push(
+        <circle
+          key={`${row}-${col}`}
+          cx={cx}
+          cy={cy}
+          r={r}
+          fill={fill}
+          fillOpacity={isPeak ? 0.92 : 0.65}
+        />
+      );
+    }
+  }
+  return <g>{dots}</g>;
+}
+
 export function EnterpriseChartTooltip({ active, payload, label, valuePrefix = '$' }) {
   if (!active || !payload?.length) return null;
   return (
-    <div className="bg-[#0F172A] text-white px-3.5 py-2.5 rounded-lg shadow-lg border border-[#1E293B] text-xs space-y-1.5">
+    <div className="bg-[#111827] text-white px-3.5 py-2.5 rounded-2xl shadow-xl border border-[#1F2937] text-xs space-y-1.5">
       {label && (
         <div className="font-semibold text-slate-200 border-b border-slate-700/80 pb-1">
           {label}

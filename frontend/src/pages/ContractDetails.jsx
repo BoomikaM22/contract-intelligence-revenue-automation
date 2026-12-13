@@ -86,7 +86,7 @@ export default function ContractDetails() {
     <div className="space-y-6">
       <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3">
         <div>
-          <Link to="/contracts" className="inline-flex items-center gap-1.5 text-[12px] font-medium text-[#2563EB] hover:underline mb-2">
+          <Link to="/contracts" className="inline-flex items-center gap-1.5 text-[12px] font-medium text-[#176B5E] hover:underline mb-2">
             <ArrowLeft className="w-3.5 h-3.5" /> Back to Contracts
           </Link>
           <div className="flex flex-wrap items-center gap-2.5">
@@ -121,9 +121,9 @@ export default function ContractDetails() {
       )}
 
       {agentRun && (
-        <div className="bg-[#EFF6FF] border border-[#BFDBFE] rounded-xl p-4 text-[13px]">
-          <div className="font-semibold text-[#172554]">ContractAnalysisAgent Execution ({agentRun.id})</div>
-          <pre className="mt-2 text-[12px] text-[#1E293B] whitespace-pre-wrap overflow-x-auto font-mono bg-[#FFFFFF]/80 p-3 rounded-lg border border-[#DBEAFE]">
+        <div className="bg-[#E5F4F1] border border-[#BBE2DA] rounded-xl p-4 text-[13px]">
+          <div className="font-semibold text-[#114B43]">ContractAnalysisAgent Execution ({agentRun.id})</div>
+          <pre className="mt-2 text-[12px] text-[#1E293B] whitespace-pre-wrap overflow-x-auto font-mono bg-[#FFFFFF]/80 p-3 rounded-lg border border-[#CCE6E2]">
             {JSON.stringify(agentRun.output_summary, null, 2)}
           </pre>
         </div>
@@ -141,7 +141,7 @@ export default function ContractDetails() {
               {contract.contract_value != null ? `${contract.currency} ${Number(contract.contract_value).toLocaleString()}` : 'Null (Review)'}
             </span>
           </div>
-          <div className="flex justify-between gap-2"><span className="text-[#64748B]">Confidence:</span> <span className="font-semibold text-[#2563EB] tabular-nums">{Math.round((contract.extraction_confidence || 0) * 100)}%</span></div>
+          <div className="flex justify-between gap-2"><span className="text-[#64748B]">Confidence:</span> <span className="font-semibold text-[#176B5E] tabular-nums">{Math.round((contract.extraction_confidence || 0) * 100)}%</span></div>
         </Card>
 
         <Card className="p-5 space-y-2.5 text-[13px]">
@@ -186,7 +186,7 @@ export default function ContractDetails() {
       {/* CUAD Clause Detections */}
       <Card>
         <div className="px-5 py-4 border-b border-[#E2E8F0] flex items-center gap-2">
-          <ShieldAlert className="w-4 h-4 text-[#2563EB]" />
+          <ShieldAlert className="w-4 h-4 text-[#176B5E]" />
           <h2 className="text-[15px] font-semibold text-[#0F172A]">
             CUAD Clause Extraction ({presentClauses.length} detected)
           </h2>
@@ -206,7 +206,7 @@ export default function ContractDetails() {
                           ? 'bg-[#FEF2F2] text-[#DC2626] border-[#FECACA]'
                           : cl.risk_level === 'medium'
                           ? 'bg-[#FFFBEB] text-[#D97706] border-[#FDE68A]'
-                          : 'bg-[#EFF6FF] text-[#2563EB] border-[#BFDBFE]'
+                          : 'bg-[#E5F4F1] text-[#176B5E] border-[#BBE2DA]'
                       }`}
                     >
                       {cl.risk_level} risk • p.{cl.page_number || 1}

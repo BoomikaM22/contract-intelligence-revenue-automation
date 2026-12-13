@@ -20,6 +20,7 @@ import { Card, CardHeader, PageHeader } from '../components/ui';
 import {
   AXIS_TICK_STYLE,
   CHART_COLORS,
+  DotMatrixBar,
   EnterpriseChartTooltip,
   formatCompactCurrency,
   GRID_STYLE,
@@ -61,30 +62,30 @@ export default function BusinessAnalytics() {
             subtitle="Precision, recall, F1-score, and confusion matrix over labeled invoice scenarios"
           />
           <div className="p-5 grid grid-cols-2 sm:grid-cols-4 gap-4">
-            <div className="p-4 rounded-lg bg-[#F8FAFC] border border-[#E2E8F0]">
-              <div className="text-[12px] text-[#64748B] font-medium">Precision</div>
-              <div className="text-[22px] font-semibold text-[#0F172A] mt-1 tabular-nums">{(metrics.precision * 100).toFixed(1)}%</div>
-              <div className="w-full h-1.5 bg-[#E2E8F0] rounded-full mt-2.5 overflow-hidden">
-                <div className="h-full bg-[#2563EB] rounded-full" style={{ width: `${metrics.precision * 100}%` }} />
+            <div className="p-4 rounded-2xl bg-[#E5F4F1]/60 border border-[#CCE6E2]">
+              <div className="text-[12px] text-[#176B5E] font-medium">Precision</div>
+              <div className="text-[22px] font-semibold text-[#111827] mt-1 tabular-nums">{(metrics.precision * 100).toFixed(1)}%</div>
+              <div className="w-full h-1.5 bg-white rounded-full mt-2.5 overflow-hidden">
+                <div className="h-full bg-[#176B5E] rounded-full" style={{ width: `${metrics.precision * 100}%` }} />
               </div>
             </div>
-            <div className="p-4 rounded-lg bg-[#F8FAFC] border border-[#E2E8F0]">
-              <div className="text-[12px] text-[#64748B] font-medium">Recall</div>
-              <div className="text-[22px] font-semibold text-[#0F172A] mt-1 tabular-nums">{(metrics.recall * 100).toFixed(1)}%</div>
-              <div className="w-full h-1.5 bg-[#E2E8F0] rounded-full mt-2.5 overflow-hidden">
-                <div className="h-full bg-[#16A34A] rounded-full" style={{ width: `${metrics.recall * 100}%` }} />
+            <div className="p-4 rounded-2xl bg-[#FEF3C7]/45 border border-[#FDE68A]">
+              <div className="text-[12px] text-[#B45309] font-medium">Recall</div>
+              <div className="text-[22px] font-semibold text-[#111827] mt-1 tabular-nums">{(metrics.recall * 100).toFixed(1)}%</div>
+              <div className="w-full h-1.5 bg-white rounded-full mt-2.5 overflow-hidden">
+                <div className="h-full bg-[#EAB308] rounded-full" style={{ width: `${metrics.recall * 100}%` }} />
               </div>
             </div>
-            <div className="p-4 rounded-lg bg-[#F8FAFC] border border-[#E2E8F0]">
-              <div className="text-[12px] text-[#64748B] font-medium">F1-Score</div>
-              <div className="text-[22px] font-semibold text-[#0F172A] mt-1 tabular-nums">{(metrics.f1_score * 100).toFixed(1)}%</div>
-              <div className="w-full h-1.5 bg-[#E2E8F0] rounded-full mt-2.5 overflow-hidden">
-                <div className="h-full bg-[#172554] rounded-full" style={{ width: `${metrics.f1_score * 100}%` }} />
+            <div className="p-4 rounded-2xl bg-[#FFE4E6]/45 border border-[#FECDD3]">
+              <div className="text-[12px] text-[#E11D48] font-medium">F1-Score</div>
+              <div className="text-[22px] font-semibold text-[#111827] mt-1 tabular-nums">{(metrics.f1_score * 100).toFixed(1)}%</div>
+              <div className="w-full h-1.5 bg-white rounded-full mt-2.5 overflow-hidden">
+                <div className="h-full bg-[#F43F5E] rounded-full" style={{ width: `${metrics.f1_score * 100}%` }} />
               </div>
             </div>
-            <div className="p-4 rounded-lg bg-[#F8FAFC] border border-[#E2E8F0]">
-              <div className="text-[12px] text-[#64748B] font-medium">Confusion Matrix (TP / FP / FN)</div>
-              <div className="text-[18px] font-semibold text-[#0F172A] mt-2 tabular-nums">
+            <div className="p-4 rounded-2xl bg-[#F4F7F7] border border-[#DCE8E7]">
+              <div className="text-[12px] text-[#6B7280] font-medium">Confusion Matrix (TP / FP / FN)</div>
+              <div className="text-[18px] font-semibold text-[#111827] mt-2 tabular-nums">
                 {metrics.true_positives || 0} / {metrics.false_positives || 0} / {metrics.false_negatives || 0}
               </div>
             </div>
@@ -104,11 +105,11 @@ export default function BusinessAnalytics() {
                 <CartesianGrid {...GRID_STYLE} vertical={false} />
                 <XAxis dataKey="month" tick={AXIS_TICK_STYLE} axisLine={false} tickLine={false} />
                 <YAxis tick={AXIS_TICK_STYLE} axisLine={false} tickLine={false} tickFormatter={formatCompactCurrency} />
-                <Tooltip content={<EnterpriseChartTooltip />} cursor={{ fill: '#F1F5F9' }} />
+                <Tooltip content={<EnterpriseChartTooltip />} cursor={{ fill: '#EFF6F5' }} />
                 <Legend wrapperStyle={{ fontSize: '12px' }} />
-                <Bar dataKey="billed" name="Billed ($)" fill="#2563EB" radius={[4, 4, 0, 0]} barSize={20} />
-                <Bar dataKey="collected" name="Collected ($)" fill="#172554" radius={[4, 4, 0, 0]} barSize={20} />
-                <Line type="monotone" dataKey="outstanding" name="Outstanding ($)" stroke="#D97706" strokeWidth={2.2} dot={{ r: 3.5, fill: '#D97706', stroke: '#FFFFFF', strokeWidth: 2 }} />
+                <Bar dataKey="billed" name="Billed ($)" fill="#649E95" shape={<DotMatrixBar />} barSize={24} />
+                <Bar dataKey="collected" name="Collected ($)" fill="#176B5E" radius={[6, 6, 0, 0]} barSize={16} />
+                <Line type="monotone" dataKey="outstanding" name="Outstanding ($)" stroke="#EAB308" strokeWidth={2.4} dot={{ r: 3.5, fill: '#EAB308', stroke: '#FFFFFF', strokeWidth: 2 }} />
               </ComposedChart>
             </ResponsiveContainer>
           </div>
@@ -159,11 +160,11 @@ export default function BusinessAnalytics() {
                 <XAxis type="number" tick={AXIS_TICK_STYLE} axisLine={false} tickLine={false} tickFormatter={formatCompactCurrency} />
                 <YAxis type="category" dataKey="vendor" width={150} tick={{ fontSize: 11, fill: '#0F172A', fontWeight: 500 }} axisLine={false} tickLine={false} />
                 <Tooltip
-                  cursor={{ fill: '#F8FAFC' }}
+                  cursor={{ fill: '#EFF6F5' }}
                   formatter={(v) => [`$${Number(v).toLocaleString()}`, 'Total Billed']}
                 />
-                <Bar dataKey="total_billed" name="Total Billed" fill="#2563EB" radius={[0, 4, 4, 0]} barSize={18}>
-                  <LabelList dataKey="total_billed" position="right" formatter={formatCompactCurrency} style={{ fontSize: 11, fill: '#0F172A', fontWeight: 600 }} />
+                <Bar dataKey="total_billed" name="Total Billed" fill="#176B5E" radius={[0, 8, 8, 0]} barSize={18}>
+                  <LabelList dataKey="total_billed" position="right" formatter={formatCompactCurrency} style={{ fontSize: 11, fill: '#111827', fontWeight: 600 }} />
                 </Bar>
               </BarChart>
             </ResponsiveContainer>
