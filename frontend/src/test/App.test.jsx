@@ -119,8 +119,8 @@ describe('ContractIQ Frontend Tests', () => {
       </MemoryRouter>
     );
     expect(screen.getByText('support@contractiq.ai')).toBeInTheDocument();
-    expect(screen.getByText('+1 (415) 890-4210')).toBeInTheDocument();
-    expect(screen.getByText(/548 Market St/i)).toBeInTheDocument();
+    expect(screen.getByText('+91 98400 88888')).toBeInTheDocument();
+    expect(screen.getByText(/Chennai, Tamil Nadu/i)).toBeInTheDocument();
     fireEvent.click(screen.getByRole('button', { name: /Contact Support Team/i }));
     expect(await screen.findByText(/Contact ContractIQ Support/i)).toBeInTheDocument();
   });

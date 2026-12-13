@@ -33,9 +33,9 @@ export default function Footer({ compact = false }) {
           <div className="flex flex-wrap items-center gap-3">
             <a href="mailto:support@contractiq.ai" className="hover:text-[#176B5E] transition-colors">support@contractiq.ai</a>
             <span className="text-[#CBD5E1]">•</span>
-            <span>+1 (415) 890-4210</span>
+            <span>+91 98400 88888</span>
             <span className="text-[#CBD5E1]">•</span>
-            <span>San Francisco, CA</span>
+            <span>Chennai, India</span>
           </div>
         </div>
       </footer>
@@ -113,17 +113,17 @@ export default function Footer({ compact = false }) {
                 </li>
                 <li className="flex items-center gap-2">
                   <Phone className="w-3.5 h-3.5 text-[#176B5E] shrink-0" />
-                  <a href="tel:+14158904210" className="hover:text-[#176B5E] transition-colors">
-                    +1 (415) 890-4210
+                  <a href="tel:+919840088888" className="hover:text-[#176B5E] transition-colors">
+                    +91 98400 88888
                   </a>
                 </li>
                 <li className="flex items-start gap-2">
                   <MapPin className="w-3.5 h-3.5 text-[#176B5E] shrink-0 mt-0.5" />
-                  <span>548 Market St, Suite 41200, San Francisco, CA 94104</span>
+                  <span>TIDEL Park, Taramani, Chennai, Tamil Nadu 600113, India</span>
                 </li>
                 <li className="flex items-center gap-2">
                   <Clock className="w-3.5 h-3.5 text-[#176B5E] shrink-0" />
-                  <span>Mon–Fri • 9:00 AM – 6:00 PM PT</span>
+                  <span>Mon–Fri • 9:30 AM – 6:30 PM IST</span>
                 </li>
               </ul>
               <Button variant="primary" size="sm" onClick={() => setContactOpen(true)}>
