@@ -1,0 +1,9 @@
+.venv
+tests
+__pycache__
+*.pyc
+.pytest_cache
+chroma_db
+uploads
+*.db
+*.sqlite

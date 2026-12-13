@@ -1,5 +1,6 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
+  "fluid": true,
   "services": {
     "frontend": {
       "root": "frontend",
@@ -10,9 +11,14 @@
     },
     "backend": {
       "root": "backend",
+      "framework": "fastapi",
       "entrypoint": "main:app",
-      "maxDuration": 60,
-      "excludeFiles": "{tests/**,**/__pycache__/**,**/*.pyc,.venv/**,chroma_db/**,uploads/**,*.db,*.sqlite}"
+      "functions": {
+        "main.py": {
+          "maxDuration": 60,
+          "excludeFiles": "{tests/**,**/__pycache__/**,**/*.pyc,.venv/**,chroma_db/**,uploads/**,*.db,*.sqlite}"
+        }
+      }
     }
   },
   "rewrites": [
@@ -23,4 +29,3 @@
     { "source": "/(.*)", "destination": { "service": "frontend" } }
   ]
 }
-
