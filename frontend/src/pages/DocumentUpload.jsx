@@ -1,6 +1,7 @@
 import React, { useEffect, useState } from 'react';
 import { CheckCircle2, FileText, ShieldAlert, Trash2, UploadCloud } from 'lucide-react';
 import api from '../services/api';
+import { Button, Card, PageHeader, SELECT_CLS } from '../components/ui';
 import { useToast } from '../context/ToastContext';
 
 const SUPPORTED_FORMATS = ['PDF (Native + OCR)', 'DOCX', 'TXT', 'PNG', 'JPG / JPEG'];
@@ -61,132 +62,131 @@ export default function DocumentUpload() {
   };
 
   return (
-    <div className="space-y-6 max-w-[1440px] mx-auto">
-      <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3">
-        <div>
-          <h1 className="text-2xl font-bold text-slate-900">Document Upload &amp; OCR Ingestion</h1>
-          <p className="text-sm text-slate-500">
-            Extracts text with Tesseract OCR fallback, sanitizes prompt injections, and indexes chunks into ChromaDB.
-          </p>
-        </div>
-        <div className="flex flex-wrap gap-1.5">
-          {SUPPORTED_FORMATS.map((fmt) => (
-            <span key={fmt} className="px-2.5 py-1 rounded-full bg-slate-100 border border-slate-200 text-[11px] font-medium text-slate-700">
-              {fmt}
-            </span>
-          ))}
-        </div>
-      </div>
-
-      <form onSubmit={handleUpload} className="bg-white rounded-2xl border border-slate-200/90 p-6 space-y-4 shadow-sm">
-        {error && <div className="p-3 rounded-xl bg-rose-50 border border-rose-200 text-rose-700 text-sm">{error}</div>}
-        <label className="block border-2 border-dashed border-slate-300 hover:border-indigo-400 hover:bg-indigo-50/30 rounded-2xl p-8 text-center cursor-pointer transition-all">
-          <div className="w-12 h-12 rounded-2xl bg-indigo-50 text-indigo-600 flex items-center justify-center mx-auto mb-3">
-            <UploadCloud className="w-6 h-6" />
+    <div className="space-y-6">
+      <PageHeader
+        title="Document Upload & OCR Ingestion"
+        subtitle="Extracts text with Tesseract OCR fallback, sanitizes prompt injections, and indexes chunks into ChromaDB."
+        actions={
+          <div className="flex flex-wrap gap-1.5">
+            {SUPPORTED_FORMATS.map((fmt) => (
+              <span key={fmt} className="px-2.5 py-1 rounded-full bg-[#F1F5F9] border border-[#E2E8F0] text-[11px] font-medium text-[#475569]">
+                {fmt}
+              </span>
+            ))}
           </div>
-          <div className="text-sm font-semibold text-slate-800">Click to select a commercial document</div>
-          <div className="text-xs text-slate-500 mt-1">Max 20 MB • SHA-256 verified</div>
-          <input
-            type="file"
-            accept=".pdf,.docx,.txt,.png,.jpg,.jpeg"
-            onChange={(e) => setFile(e.target.files?.[0] || null)}
-            className="hidden"
-          />
-          {file && (
-            <p className="mt-3 inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-indigo-100 text-indigo-800 text-xs font-semibold">
-              <CheckCircle2 className="w-3.5 h-3.5" /> {file.name} ({(file.size / 1024).toFixed(1)} KB)
-            </p>
-          )}
-        </label>
+        }
+      />
 
-        <div className="flex flex-wrap items-center gap-4 pt-1">
-          <select
-            value={category}
-            onChange={(e) => setCategory(e.target.value)}
-            className="px-3.5 py-2 rounded-xl border border-slate-300 text-sm bg-white"
-          >
-            <option value="">Auto-Classify Document</option>
-            <option value="contract">Commercial Contract</option>
-            <option value="invoice">Invoice</option>
-            <option value="purchase_order">Purchase Order</option>
-            <option value="receipt">Receipt</option>
-          </select>
-
-          <label className="inline-flex items-center gap-2 text-sm text-slate-700">
+      <Card className="p-6">
+        <form onSubmit={handleUpload} className="space-y-4">
+          {error && <div className="p-3 rounded-lg bg-[#FEF2F2] border border-[#FECACA] text-[#DC2626] text-[13px] font-medium">{error}</div>}
+          <label className="block border-2 border-dashed border-[#CBD5E1] hover:border-[#2563EB] hover:bg-[#EFF6FF]/40 rounded-xl p-8 text-center cursor-pointer transition-all">
+            <div className="w-11 h-11 rounded-xl bg-[#EFF6FF] border border-[#DBEAFE] text-[#2563EB] flex items-center justify-center mx-auto mb-3">
+              <UploadCloud className="w-5 h-5" />
+            </div>
+            <div className="text-[14px] font-semibold text-[#0F172A]">Click to select a commercial document</div>
+            <div className="text-[12px] text-[#64748B] mt-1">Max 20 MB • SHA-256 verified</div>
             <input
-              type="checkbox"
-              checked={autoExtract}
-              onChange={(e) => setAutoExtract(e.target.checked)}
+              type="file"
+              accept=".pdf,.docx,.txt,.png,.jpg,.jpeg"
+              onChange={(e) => setFile(e.target.files?.[0] || null)}
+              className="hidden"
             />
-            Auto-extract structured fields &amp; CUAD clauses
+            {file && (
+              <p className="mt-3 inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#EFF6FF] border border-[#BFDBFE] text-[#1D4ED8] text-[12px] font-semibold">
+                <CheckCircle2 className="w-3.5 h-3.5" /> {file.name} ({(file.size / 1024).toFixed(1)} KB)
+              </p>
+            )}
           </label>
 
-          <button
-            type="submit"
-            disabled={uploading}
-            className="ml-auto px-5 py-2.5 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white text-sm font-semibold shadow-sm disabled:opacity-60 transition"
-          >
-            {uploading ? 'Processing & Indexing...' : 'Upload & Ingest'}
-          </button>
-        </div>
-      </form>
+          <div className="flex flex-wrap items-center gap-4 pt-1">
+            <select
+              value={category}
+              onChange={(e) => setCategory(e.target.value)}
+              className={SELECT_CLS}
+            >
+              <option value="">Auto-Classify Document</option>
+              <option value="contract">Commercial Contract</option>
+              <option value="invoice">Invoice</option>
+              <option value="purchase_order">Purchase Order</option>
+              <option value="receipt">Receipt</option>
+            </select>
+
+            <label className="inline-flex items-center gap-2 text-[13px] text-[#334155] cursor-pointer">
+              <input
+                type="checkbox"
+                checked={autoExtract}
+                onChange={(e) => setAutoExtract(e.target.checked)}
+                className="rounded border-[#CBD5E1] text-[#2563EB] focus:ring-[#2563EB]"
+              />
+              Auto-extract structured fields &amp; CUAD clauses
+            </label>
+
+            <Button type="submit" variant="primary" size="md" disabled={uploading} className="ml-auto">
+              {uploading ? 'Processing & Indexing...' : 'Upload & Ingest'}
+            </Button>
+          </div>
+        </form>
+      </Card>
 
       {result && (
-        <div className="bg-emerald-50 border border-emerald-200 rounded-2xl p-5 space-y-2 animate-fade-in">
+        <div className="bg-[#F0FDF4] border border-[#BBF7D0] rounded-xl p-5 space-y-2 animate-fade-in">
           <div className="flex flex-wrap items-center justify-between gap-2">
-            <h2 className="font-semibold text-emerald-900">Ingested: {result.filename}</h2>
-            <span className="text-xs px-2.5 py-1 rounded-full bg-emerald-200/80 text-emerald-900 font-semibold">
+            <h2 className="text-[14px] font-semibold text-[#166534]">Ingested: {result.filename}</h2>
+            <span className="text-[11px] px-2.5 py-0.5 rounded-full bg-[#DCFCE7] border border-[#BBF7D0] text-[#15803D] font-semibold">
               {result.doc_category} • {result.page_count} page(s) • {result.chunk_count} RAG chunks
             </span>
           </div>
           {result.prompt_injection_flagged && (
-            <div className="flex items-center gap-2 text-xs text-amber-800 bg-amber-100 px-3 py-2 rounded-xl border border-amber-200">
-              <ShieldAlert className="w-4 h-4 shrink-0" />
+            <div className="flex items-center gap-2 text-[12px] text-[#92400E] bg-[#FFFBEB] px-3 py-2 rounded-lg border border-[#FDE68A]">
+              <ShieldAlert className="w-4 h-4 shrink-0 text-[#D97706]" />
               Untrusted prompt-injection directive detected and sanitized automatically.
             </div>
           )}
-          <p className="text-xs text-slate-700 whitespace-pre-wrap">{result.extracted_preview}</p>
+          <p className="text-[12px] text-[#334155] whitespace-pre-wrap leading-relaxed">{result.extracted_preview}</p>
         </div>
       )}
 
-      <div className="bg-white rounded-2xl border border-slate-200/90 overflow-x-auto shadow-sm">
-        <div className="px-5 py-4 border-b border-slate-200 font-semibold text-slate-900 text-sm">
+      <Card className="overflow-hidden">
+        <div className="px-5 py-4 border-b border-[#E2E8F0] font-semibold text-[#0F172A] text-[15px]">
           Uploaded Documents ({docs.length})
         </div>
-        {docs.length === 0 ? (
-          <div className="p-10 text-center text-sm text-slate-500">No documents uploaded yet.</div>
-        ) : (
-          <table className="w-full text-sm text-left">
-            <thead className="bg-slate-50 text-xs text-slate-500 uppercase">
-              <tr>
-                <th className="px-4 py-3">Filename</th>
-                <th className="px-4 py-3">Category</th>
-                <th className="px-4 py-3">Pages / Chunks</th>
-                <th className="px-4 py-3">OCR</th>
-                <th className="px-4 py-3 text-right">Delete</th>
-              </tr>
-            </thead>
-            <tbody className="divide-y divide-slate-100">
-              {docs.map((d) => (
-                <tr key={d.id} className="hover:bg-slate-50/80 transition-colors">
-                  <td className="px-4 py-3 font-medium text-slate-800 flex items-center gap-2">
-                    <FileText className="w-4 h-4 text-indigo-500" />
-                    {d.filename}
-                  </td>
-                  <td className="px-4 py-3 capitalize">{d.doc_category}</td>
-                  <td className="px-4 py-3">{d.page_count}p / {d.chunk_count} chunks</td>
-                  <td className="px-4 py-3">{d.ocr_used ? 'OCR Applied' : 'Native Text'}</td>
-                  <td className="px-4 py-3 text-right">
-                    <button onClick={() => handleDelete(d.id)} className="text-rose-600 hover:text-rose-800 p-1 rounded-lg hover:bg-rose-50">
-                      <Trash2 className="w-4 h-4 inline" />
-                    </button>
-                  </td>
+        <div className="overflow-x-auto">
+          {docs.length === 0 ? (
+            <div className="p-10 text-center text-[13px] text-[#64748B]">No documents uploaded yet.</div>
+          ) : (
+            <table className="w-full text-[13px] text-left">
+              <thead className="bg-[#F8FAFC] border-b border-[#E2E8F0] text-[11px] font-semibold text-[#64748B] uppercase tracking-wider">
+                <tr>
+                  <th className="px-5 py-3">Filename</th>
+                  <th className="px-4 py-3">Category</th>
+                  <th className="px-4 py-3">Pages / Chunks</th>
+                  <th className="px-4 py-3">OCR</th>
+                  <th className="px-5 py-3 text-right">Delete</th>
                 </tr>
-              ))}
-            </tbody>
-          </table>
-        )}
-      </div>
+              </thead>
+              <tbody className="divide-y divide-[#E2E8F0]">
+                {docs.map((d) => (
+                  <tr key={d.id} className="hover:bg-[#F8FAFC] transition-colors">
+                    <td className="px-5 py-3.5 font-medium text-[#0F172A] flex items-center gap-2">
+                      <FileText className="w-4 h-4 text-[#2563EB] shrink-0" />
+                      {d.filename}
+                    </td>
+                    <td className="px-4 py-3.5 capitalize text-[#475569]">{d.doc_category}</td>
+                    <td className="px-4 py-3.5 text-[#475569] tabular-nums">{d.page_count}p / {d.chunk_count} chunks</td>
+                    <td className="px-4 py-3.5 text-[#475569]">{d.ocr_used ? 'OCR Applied' : 'Native Text'}</td>
+                    <td className="px-5 py-3.5 text-right">
+                      <button onClick={() => handleDelete(d.id)} className="text-[#DC2626] hover:text-[#B91C1C] p-1.5 rounded-lg hover:bg-[#FEF2F2] transition-colors">
+                        <Trash2 className="w-4 h-4 inline" />
+                      </button>
+                    </td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          )}
+        </div>
+      </Card>
     </div>
   );
 }

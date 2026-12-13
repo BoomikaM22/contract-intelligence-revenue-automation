@@ -3,6 +3,7 @@ import { Link, useParams } from 'react-router-dom';
 import { AlertTriangle, ArrowLeft, Bot, Edit3, ShieldAlert } from 'lucide-react';
 import api from '../services/api';
 import StatusBadge from '../components/StatusBadge';
+import { Button, Card, CardHeader, INPUT_CLS, SELECT_CLS } from '../components/ui';
 import { useToast } from '../context/ToastContext';
 
 export default function ContractDetails() {
@@ -63,8 +64,19 @@ export default function ContractDetails() {
     addToast('Contract updated & marked reviewed.', 'success');
   };
 
-  if (loading) return <div className="text-sm text-slate-500">Loading contract details...</div>;
-  if (!contract) return <div className="text-sm text-rose-600">Contract not found.</div>;
+  if (loading) {
+    return (
+      <div className="space-y-4">
+        <div className="h-14 w-80 bg-[#E2E8F0]/60 rounded-lg animate-pulse" />
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
+          {[...Array(3)].map((_, i) => (
+            <div key={i} className="h-36 bg-[#FFFFFF] border border-[#E2E8F0] rounded-xl animate-pulse" />
+          ))}
+        </div>
+      </div>
+    );
+  }
+  if (!contract) return <div className="text-[13px] font-medium text-[#DC2626]">Contract not found.</div>;
 
   const presentClauses = (contract.clauses || []).filter((c) => c.present);
   const highRiskCount = presentClauses.filter((c) => c.risk_level === 'high').length;
@@ -74,51 +86,44 @@ export default function ContractDetails() {
     <div className="space-y-6">
       <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3">
         <div>
-          <Link to="/contracts" className="inline-flex items-center gap-1.5 text-xs text-indigo-600 hover:underline mb-2">
+          <Link to="/contracts" className="inline-flex items-center gap-1.5 text-[12px] font-medium text-[#2563EB] hover:underline mb-2">
             <ArrowLeft className="w-3.5 h-3.5" /> Back to Contracts
           </Link>
           <div className="flex flex-wrap items-center gap-2.5">
-            <h1 className="text-2xl font-bold text-slate-900">{contract.contract_number}</h1>
+            <h1 className="text-[24px] font-semibold tracking-tight text-[#0F172A]">{contract.contract_number}</h1>
             <StatusBadge status={contract.status} />
             {contract.needs_human_review && <StatusBadge status="Pending Approval" />}
           </div>
-          <p className="text-sm text-slate-600 mt-1">{contract.title}</p>
+          <p className="text-[13px] text-[#64748B] mt-1">{contract.title}</p>
         </div>
 
-        <div className="flex gap-2">
-          <button
-            onClick={() => setEditing(true)}
-            className="inline-flex items-center gap-2 px-3.5 py-2 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-slate-700 text-sm font-medium"
-          >
-            <Edit3 className="w-4 h-4" /> Edit Terms
-          </button>
-          <button
-            onClick={runAnalysis}
-            disabled={analyzing}
-            className="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white text-sm font-medium shadow-sm"
-          >
+        <div className="flex flex-wrap gap-2">
+          <Button variant="secondary" onClick={() => setEditing(true)}>
+            <Edit3 className="w-4 h-4 text-[#64748B]" /> Edit Terms
+          </Button>
+          <Button variant="primary" onClick={runAnalysis} disabled={analyzing}>
             <Bot className="w-4 h-4" />
             {analyzing ? 'Analyzing...' : 'Run Contract Analysis Agent'}
-          </button>
+          </Button>
         </div>
       </div>
 
       {contract.missing_fields?.length > 0 && (
-        <div className="bg-amber-50 border border-amber-200 rounded-2xl p-4 flex items-start gap-3 text-sm text-amber-900">
-          <AlertTriangle className="w-5 h-5 text-amber-600 shrink-0 mt-0.5" />
+        <div className="bg-[#FFFBEB] border border-[#FDE68A] rounded-xl p-4 flex items-start gap-3 text-[13px] text-[#92400E]">
+          <AlertTriangle className="w-5 h-5 text-[#D97706] shrink-0 mt-0.5" />
           <div>
-            <div className="font-semibold">Human Review Flagged — Missing Extracted Fields</div>
-            <div className="text-xs mt-0.5">
-              Fields kept <code>null</code> (never fabricated): {contract.missing_fields.join(', ')}
+            <div className="font-semibold text-[#78350F]">Human Review Flagged — Missing Extracted Fields</div>
+            <div className="text-[12px] mt-0.5">
+              Fields kept <code className="px-1 py-0.5 rounded bg-[#FEF3C7] font-mono text-[11px]">null</code> (never fabricated): {contract.missing_fields.join(', ')}
             </div>
           </div>
         </div>
       )}
 
       {agentRun && (
-        <div className="bg-indigo-50 border border-indigo-200 rounded-2xl p-4 text-sm">
-          <div className="font-semibold text-indigo-900">ContractAnalysisAgent Execution ({agentRun.id})</div>
-          <pre className="mt-2 text-xs text-indigo-950 whitespace-pre-wrap overflow-x-auto">
+        <div className="bg-[#EFF6FF] border border-[#BFDBFE] rounded-xl p-4 text-[13px]">
+          <div className="font-semibold text-[#172554]">ContractAnalysisAgent Execution ({agentRun.id})</div>
+          <pre className="mt-2 text-[12px] text-[#1E293B] whitespace-pre-wrap overflow-x-auto font-mono bg-[#FFFFFF]/80 p-3 rounded-lg border border-[#DBEAFE]">
             {JSON.stringify(agentRun.output_summary, null, 2)}
           </pre>
         </div>
@@ -126,134 +131,142 @@ export default function ContractDetails() {
 
       {/* Key Metadata */}
       <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
-        <div className="bg-white rounded-2xl border border-slate-200 p-4 space-y-2 text-sm shadow-sm">
-          <h2 className="font-semibold text-slate-900">Parties &amp; Value</h2>
-          <div><span className="text-slate-500">Vendor:</span> {contract.vendor_name || 'Null (Review)'}</div>
-          <div><span className="text-slate-500">Customer:</span> {contract.customer_name || 'Null (Review)'}</div>
-          <div>
-            <span className="text-slate-500">Value:</span>{' '}
-            {contract.contract_value != null ? `${contract.currency} ${Number(contract.contract_value).toLocaleString()}` : 'Null (Review)'}
+        <Card className="p-5 space-y-2.5 text-[13px]">
+          <h2 className="text-[14px] font-semibold text-[#0F172A] pb-1 border-b border-[#F1F5F9]">Parties &amp; Value</h2>
+          <div className="flex justify-between gap-2"><span className="text-[#64748B]">Vendor:</span> <span className="font-medium text-[#0F172A] text-right">{contract.vendor_name || 'Null (Review)'}</span></div>
+          <div className="flex justify-between gap-2"><span className="text-[#64748B]">Customer:</span> <span className="font-medium text-[#0F172A] text-right">{contract.customer_name || 'Null (Review)'}</span></div>
+          <div className="flex justify-between gap-2">
+            <span className="text-[#64748B]">Value:</span>
+            <span className="font-semibold text-[#0F172A] tabular-nums">
+              {contract.contract_value != null ? `${contract.currency} ${Number(contract.contract_value).toLocaleString()}` : 'Null (Review)'}
+            </span>
           </div>
-          <div><span className="text-slate-500">Confidence:</span> {Math.round((contract.extraction_confidence || 0) * 100)}%</div>
-        </div>
+          <div className="flex justify-between gap-2"><span className="text-[#64748B]">Confidence:</span> <span className="font-semibold text-[#2563EB] tabular-nums">{Math.round((contract.extraction_confidence || 0) * 100)}%</span></div>
+        </Card>
 
-        <div className="bg-white rounded-2xl border border-slate-200 p-4 space-y-2 text-sm shadow-sm">
-          <h2 className="font-semibold text-slate-900">Dates &amp; Payment Terms</h2>
-          <div><span className="text-slate-500">Effective:</span> {contract.effective_date || 'Null'}</div>
-          <div><span className="text-slate-500">Expiry:</span> {contract.expiry_date || 'Null'}</div>
-          <div><span className="text-slate-500">Payment Terms:</span> {contract.payment_terms || 'Null'}</div>
-          <div><span className="text-slate-500">Billing Frequency:</span> {contract.billing_frequency || 'Null'}</div>
-        </div>
+        <Card className="p-5 space-y-2.5 text-[13px]">
+          <h2 className="text-[14px] font-semibold text-[#0F172A] pb-1 border-b border-[#F1F5F9]">Dates &amp; Payment Terms</h2>
+          <div className="flex justify-between gap-2"><span className="text-[#64748B]">Effective:</span> <span className="font-medium text-[#0F172A] tabular-nums">{contract.effective_date || 'Null'}</span></div>
+          <div className="flex justify-between gap-2"><span className="text-[#64748B]">Expiry:</span> <span className="font-medium text-[#0F172A] tabular-nums">{contract.expiry_date || 'Null'}</span></div>
+          <div className="flex justify-between gap-2"><span className="text-[#64748B]">Payment Terms:</span> <span className="font-medium text-[#0F172A]">{contract.payment_terms || 'Null'}</span></div>
+          <div className="flex justify-between gap-2"><span className="text-[#64748B]">Billing Frequency:</span> <span className="font-medium text-[#0F172A]">{contract.billing_frequency || 'Null'}</span></div>
+        </Card>
 
-        <div className="bg-white rounded-2xl border border-slate-200 p-4 space-y-2 text-sm shadow-sm">
-          <h2 className="font-semibold text-slate-900">Renewal &amp; Risk Matrix</h2>
-          <div><span className="text-slate-500">Renewal:</span> {contract.renewal_terms || 'Not specified'}</div>
-          <div><span className="text-slate-500">Late Penalty:</span> {contract.late_payment_penalties || 'Not specified'}</div>
-          <div className="flex items-center gap-2 pt-1">
-            <span className="px-2 py-0.5 rounded bg-rose-100 text-rose-800 text-xs font-medium">
+        <Card className="p-5 space-y-2.5 text-[13px]">
+          <h2 className="text-[14px] font-semibold text-[#0F172A] pb-1 border-b border-[#F1F5F9]">Renewal &amp; Risk Matrix</h2>
+          <div><span className="text-[#64748B]">Renewal:</span> <span className="text-[#0F172A]">{contract.renewal_terms || 'Not specified'}</span></div>
+          <div><span className="text-[#64748B]">Late Penalty:</span> <span className="text-[#0F172A]">{contract.late_payment_penalties || 'Not specified'}</span></div>
+          <div className="flex items-center gap-2 pt-1.5">
+            <span className="px-2.5 py-0.5 rounded-full bg-[#FEF2F2] text-[#DC2626] border border-[#FECACA] text-[11px] font-semibold tabular-nums">
               {highRiskCount} High Risk
             </span>
-            <span className="px-2 py-0.5 rounded bg-amber-100 text-amber-800 text-xs font-medium">
+            <span className="px-2.5 py-0.5 rounded-full bg-[#FFFBEB] text-[#D97706] border border-[#FDE68A] text-[11px] font-semibold tabular-nums">
               {medRiskCount} Medium Risk
             </span>
           </div>
-        </div>
+        </Card>
       </div>
 
       {/* Obligations */}
-      <div className="bg-white rounded-2xl border border-slate-200 p-5 shadow-sm">
-        <h2 className="font-semibold text-slate-900 mb-3">Extracted Obligations</h2>
-        {contract.obligations?.length ? (
-          <ul className="list-disc pl-5 space-y-1.5 text-sm text-slate-700">
-            {contract.obligations.map((ob, idx) => (
-              <li key={idx}>{ob}</li>
-            ))}
-          </ul>
-        ) : (
-          <p className="text-sm text-slate-500">No obligations extracted.</p>
-        )}
-      </div>
+      <Card>
+        <CardHeader title="Extracted Obligations" />
+        <div className="p-5">
+          {contract.obligations?.length ? (
+            <ul className="list-disc pl-5 space-y-2 text-[13px] text-[#334155]">
+              {contract.obligations.map((ob, idx) => (
+                <li key={idx}>{ob}</li>
+              ))}
+            </ul>
+          ) : (
+            <p className="text-[13px] text-[#64748B]">No obligations extracted.</p>
+          )}
+        </div>
+      </Card>
 
       {/* CUAD Clause Detections */}
-      <div className="bg-white rounded-2xl border border-slate-200 p-5 shadow-sm">
-        <h2 className="font-semibold text-slate-900 mb-3 flex items-center gap-2">
-          <ShieldAlert className="w-4 h-4 text-indigo-600" />
-          CUAD Clause Extraction ({presentClauses.length} detected)
-        </h2>
-        {presentClauses.length === 0 ? (
-          <p className="text-sm text-slate-500">No CUAD clause spans attached to this synthetic/manual contract.</p>
-        ) : (
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
-            {presentClauses.map((cl, idx) => (
-              <div key={idx} className="p-3.5 rounded-xl bg-slate-50 border border-slate-200 text-sm">
-                <div className="flex items-center justify-between mb-1.5">
-                  <span className="font-semibold text-slate-900">{cl.category}</span>
-                  <span
-                    className={`text-xs px-2 py-0.5 rounded-full font-medium ${
-                      cl.risk_level === 'high'
-                        ? 'bg-rose-100 text-rose-800'
-                        : cl.risk_level === 'medium'
-                        ? 'bg-amber-100 text-amber-800'
-                        : 'bg-indigo-100 text-indigo-800'
-                    }`}
-                  >
-                    {cl.risk_level} risk • p.{cl.page_number || 1}
-                  </span>
+      <Card>
+        <div className="px-5 py-4 border-b border-[#E2E8F0] flex items-center gap-2">
+          <ShieldAlert className="w-4 h-4 text-[#2563EB]" />
+          <h2 className="text-[15px] font-semibold text-[#0F172A]">
+            CUAD Clause Extraction ({presentClauses.length} detected)
+          </h2>
+        </div>
+        <div className="p-5">
+          {presentClauses.length === 0 ? (
+            <p className="text-[13px] text-[#64748B]">No CUAD clause spans attached to this synthetic/manual contract.</p>
+          ) : (
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-3.5">
+              {presentClauses.map((cl, idx) => (
+                <div key={idx} className="p-4 rounded-xl bg-[#F8FAFC] border border-[#E2E8F0] text-[13px]">
+                  <div className="flex items-center justify-between gap-2 mb-2">
+                    <span className="font-semibold text-[#0F172A]">{cl.category}</span>
+                    <span
+                      className={`text-[11px] px-2.5 py-0.5 rounded-full font-semibold border shrink-0 ${
+                        cl.risk_level === 'high'
+                          ? 'bg-[#FEF2F2] text-[#DC2626] border-[#FECACA]'
+                          : cl.risk_level === 'medium'
+                          ? 'bg-[#FFFBEB] text-[#D97706] border-[#FDE68A]'
+                          : 'bg-[#EFF6FF] text-[#2563EB] border-[#BFDBFE]'
+                      }`}
+                    >
+                      {cl.risk_level} risk • p.{cl.page_number || 1}
+                    </span>
+                  </div>
+                  <p className="text-[#475569] text-[12px] leading-relaxed">{cl.extracted_text}</p>
                 </div>
-                <p className="text-slate-700 text-xs leading-relaxed">{cl.extracted_text}</p>
-              </div>
-            ))}
-          </div>
-        )}
-      </div>
+              ))}
+            </div>
+          )}
+        </div>
+      </Card>
 
       {editing && (
-        <div className="fixed inset-0 bg-slate-900/50 z-50 flex items-center justify-center p-4">
-          <div className="bg-white rounded-2xl max-w-md w-full p-6 space-y-4">
-            <h2 className="text-lg font-bold text-slate-900">Edit Contract Terms</h2>
-            <form onSubmit={handleSaveEdit} className="space-y-3 text-sm">
+        <div className="fixed inset-0 bg-[#0F172A]/40 backdrop-blur-sm z-50 flex items-center justify-center p-4 animate-fade-in">
+          <div className="bg-[#FFFFFF] rounded-xl max-w-md w-full p-6 space-y-4 border border-[#E2E8F0] shadow-2xl animate-modal-pop">
+            <h2 className="text-[16px] font-semibold text-[#0F172A] border-b border-[#E2E8F0] pb-3">Edit Contract Terms</h2>
+            <form onSubmit={handleSaveEdit} className="space-y-3.5 text-[13px]">
               <div>
-                <label className="block text-xs font-medium text-slate-600 mb-1">Payment Terms</label>
+                <label className="block text-[12px] font-medium text-[#475569] mb-1">Payment Terms</label>
                 <input
                   type="text"
                   value={editForm.payment_terms}
                   onChange={(e) => setEditForm({ ...editForm, payment_terms: e.target.value })}
-                  className="w-full px-3 py-2 border rounded-xl"
+                  className={INPUT_CLS}
                 />
               </div>
               <div>
-                <label className="block text-xs font-medium text-slate-600 mb-1">Expiry Date</label>
+                <label className="block text-[12px] font-medium text-[#475569] mb-1">Expiry Date</label>
                 <input
                   type="date"
                   value={editForm.expiry_date}
                   onChange={(e) => setEditForm({ ...editForm, expiry_date: e.target.value })}
-                  className="w-full px-3 py-2 border rounded-xl"
+                  className={INPUT_CLS}
                 />
               </div>
               <div>
-                <label className="block text-xs font-medium text-slate-600 mb-1">Contract Value</label>
+                <label className="block text-[12px] font-medium text-[#475569] mb-1">Contract Value</label>
                 <input
                   type="number"
                   value={editForm.contract_value}
                   onChange={(e) => setEditForm({ ...editForm, contract_value: e.target.value })}
-                  className="w-full px-3 py-2 border rounded-xl"
+                  className={INPUT_CLS}
                 />
               </div>
               <div>
-                <label className="block text-xs font-medium text-slate-600 mb-1">Status</label>
+                <label className="block text-[12px] font-medium text-[#475569] mb-1">Status</label>
                 <select
                   value={editForm.status}
                   onChange={(e) => setEditForm({ ...editForm, status: e.target.value })}
-                  className="w-full px-3 py-2 border rounded-xl bg-white"
+                  className={`${SELECT_CLS} w-full`}
                 >
                   <option value="Active">Active</option>
                   <option value="Expiring Soon">Expiring Soon</option>
                   <option value="Expired">Expired</option>
                 </select>
               </div>
-              <div className="flex justify-end gap-2 pt-2">
-                <button type="button" onClick={() => setEditing(false)} className="px-4 py-2 rounded-xl border">Cancel</button>
-                <button type="submit" className="px-4 py-2 rounded-xl bg-indigo-600 text-white font-medium">Save</button>
+              <div className="flex justify-end gap-2 pt-2 border-t border-[#E2E8F0]">
+                <Button type="button" variant="secondary" onClick={() => setEditing(false)}>Cancel</Button>
+                <Button type="submit" variant="primary">Save</Button>
               </div>
             </form>
           </div>

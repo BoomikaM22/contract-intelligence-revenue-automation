@@ -1,6 +1,7 @@
 import React, { useEffect, useState } from 'react';
 import { Bot } from 'lucide-react';
 import api from '../services/api';
+import { Button, Card, PageHeader } from '../components/ui';
 import { useToast } from '../context/ToastContext';
 
 export default function Payments() {
@@ -31,68 +32,79 @@ export default function Payments() {
   };
 
   return (
-    <div className="space-y-5 max-w-[1440px] mx-auto">
-      <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3">
-        <div>
-          <h1 className="text-2xl font-bold text-slate-900">Payment Monitoring &amp; Ledger</h1>
-          <p className="text-sm text-slate-500">All payment records require explicit human approval; zero autonomous transactions</p>
-        </div>
-        <button
-          onClick={runMonitoring}
-          className="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white text-sm font-medium shadow-sm transition"
-        >
-          <Bot className="w-4 h-4" />
-          Run Payment Monitoring Agent
-        </button>
-      </div>
+    <div className="space-y-6">
+      <PageHeader
+        title="Payment Monitoring & Ledger"
+        subtitle="All payment records require explicit human approval; zero autonomous transactions"
+        actions={
+          <Button variant="primary" onClick={runMonitoring}>
+            <Bot className="w-4 h-4" />
+            Run Payment Monitoring Agent
+          </Button>
+        }
+      />
 
       {monitorRes && (
-        <div className="bg-amber-50 border border-amber-200 rounded-2xl p-5 space-y-2 animate-fade-in">
-          <div className="font-semibold text-amber-900 text-sm">
+        <div className="bg-[#FFFBEB] border border-[#FDE68A] rounded-xl p-5 space-y-2.5 animate-fade-in">
+          <div className="font-semibold text-[#92400E] text-[14px]">
             PaymentMonitoringAgent Scan: {monitorRes.open_invoices_scanned} open invoices •{' '}
             {monitorRes.newly_marked_overdue} newly overdue • Outstanding ${Number(monitorRes.total_outstanding_balance).toLocaleString()}
           </div>
-          <p className="text-xs text-amber-800">{monitorRes.note}</p>
+          <p className="text-[12px] text-[#78350F]">{monitorRes.note}</p>
           {monitorRes.reminders_drafted_for_approval?.slice(0, 3).map((r) => (
-            <div key={r.invoice_id} className="text-xs bg-white p-3 rounded-xl border border-amber-200">
-              <strong>{r.invoice_number}</strong>: {r.draft_message}
+            <div key={r.invoice_id} className="text-[12px] bg-[#FFFFFF] p-3 rounded-lg border border-[#FDE68A] text-[#334155]">
+              <strong className="text-[#0F172A]">{r.invoice_number}</strong>: {r.draft_message}
             </div>
           ))}
         </div>
       )}
 
-      <div className="bg-white rounded-2xl border border-slate-200/90 overflow-x-auto shadow-sm">
-        {loading ? (
-          <div className="p-8 text-center text-sm text-slate-500">Loading payments...</div>
-        ) : payments.length === 0 ? (
-          <div className="p-8 text-center text-sm text-slate-500">No payments recorded yet.</div>
-        ) : (
-          <table className="w-full text-sm text-left">
-            <thead className="bg-slate-50 border-b text-xs text-slate-500 uppercase">
-              <tr>
-                <th className="px-4 py-3">Reference</th>
-                <th className="px-4 py-3">Invoice #</th>
-                <th className="px-4 py-3">Date</th>
-                <th className="px-4 py-3">Method</th>
-                <th className="px-4 py-3">Amount</th>
-                <th className="px-4 py-3">Approval</th>
-              </tr>
-            </thead>
-            <tbody className="divide-y divide-slate-100">
-              {payments.map((p) => (
-                <tr key={p.id} className="hover:bg-slate-50/80 transition-colors">
-                  <td className="px-4 py-3 font-mono text-xs text-slate-700">{p.reference_number}</td>
-                  <td className="px-4 py-3 font-medium text-indigo-700">{p.invoice_number}</td>
-                  <td className="px-4 py-3">{p.payment_date}</td>
-                  <td className="px-4 py-3">{p.payment_method}</td>
-                  <td className="px-4 py-3 font-semibold text-emerald-700 tabular-nums">{p.currency} {Number(p.amount).toLocaleString()}</td>
-                  <td className="px-4 py-3 text-xs text-emerald-700 font-medium">{p.human_approved ? 'Human Approved' : 'Pending'}</td>
-                </tr>
+      <Card className="overflow-hidden">
+        <div className="overflow-x-auto">
+          {loading ? (
+            <div className="p-8 space-y-3">
+              {[...Array(5)].map((_, i) => (
+                <div key={i} className="h-10 bg-[#F1F5F9] rounded-lg animate-pulse" />
               ))}
-            </tbody>
-          </table>
-        )}
-      </div>
+            </div>
+          ) : payments.length === 0 ? (
+            <div className="p-10 text-center text-[13px] text-[#64748B]">No payments recorded yet.</div>
+          ) : (
+            <table className="w-full text-[13px] text-left">
+              <thead className="bg-[#F8FAFC] border-b border-[#E2E8F0] text-[11px] font-semibold text-[#64748B] uppercase tracking-wider">
+                <tr>
+                  <th className="px-5 py-3">Reference</th>
+                  <th className="px-4 py-3">Invoice #</th>
+                  <th className="px-4 py-3">Date</th>
+                  <th className="px-4 py-3">Method</th>
+                  <th className="px-4 py-3">Amount</th>
+                  <th className="px-5 py-3">Approval</th>
+                </tr>
+              </thead>
+              <tbody className="divide-y divide-[#E2E8F0]">
+                {payments.map((p) => (
+                  <tr key={p.id} className="hover:bg-[#F8FAFC] transition-colors">
+                    <td className="px-5 py-3.5 font-mono text-[12px] text-[#475569]">{p.reference_number}</td>
+                    <td className="px-4 py-3.5 font-semibold text-[#2563EB]">{p.invoice_number}</td>
+                    <td className="px-4 py-3.5 text-[#475569] tabular-nums">{p.payment_date}</td>
+                    <td className="px-4 py-3.5 text-[#475569]">{p.payment_method}</td>
+                    <td className="px-4 py-3.5 font-semibold text-[#16A34A] tabular-nums">{p.currency} {Number(p.amount).toLocaleString()}</td>
+                    <td className="px-5 py-3.5 text-[12px]">
+                      <span className={`inline-flex items-center px-2 py-0.5 rounded-full font-medium border ${
+                        p.human_approved
+                          ? 'bg-[#F0FDF4] text-[#16A34A] border-[#BBF7D0]'
+                          : 'bg-[#FFFBEB] text-[#D97706] border-[#FDE68A]'
+                      }`}>
+                        {p.human_approved ? 'Human Approved' : 'Pending'}
+                      </span>
+                    </td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          )}
+        </div>
+      </Card>
     </div>
   );
 }

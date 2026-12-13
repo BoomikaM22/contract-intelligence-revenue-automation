@@ -1,6 +1,7 @@
 import React, { useEffect, useState } from 'react';
 import { Bot, FileText, Send, Sparkles } from 'lucide-react';
 import api from '../services/api';
+import { Button, Card, INPUT_CLS, SELECT_CLS } from '../components/ui';
 
 const SUGGESTED_QUESTIONS = [
   'What are the payment terms?',
@@ -81,18 +82,18 @@ export default function AIAssistant() {
   };
 
   return (
-    <div className="space-y-4">
+    <div className="space-y-6">
       <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3">
         <div>
-          <h1 className="text-2xl font-bold text-slate-900 flex items-center gap-2">
-            AI Document Assistant (Hybrid RAG) <Sparkles className="w-5 h-5 text-indigo-600" />
+          <h1 className="text-[24px] font-semibold tracking-tight text-[#0F172A] flex items-center gap-2">
+            AI Document Assistant (Hybrid RAG) <Sparkles className="w-5 h-5 text-[#2563EB]" />
           </h1>
-          <p className="text-sm text-slate-500">SentenceTransformer + ChromaDB retrieval with page citations &amp; organization isolation</p>
+          <p className="text-[13px] text-[#64748B] mt-1">SentenceTransformer + ChromaDB retrieval with page citations &amp; organization isolation</p>
         </div>
         <select
           value={selectedDoc}
           onChange={(e) => setSelectedDoc(e.target.value)}
-          className="px-3 py-2 rounded-xl border border-slate-300 text-sm bg-white"
+          className={SELECT_CLS}
         >
           <option value="">All Uploaded Documents &amp; Ledger</option>
           {docs.map((d) => (
@@ -105,81 +106,83 @@ export default function AIAssistant() {
 
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-5">
         {/* Left Context Panel */}
-        <div className="lg:col-span-4 bg-white rounded-2xl border border-slate-200 p-4 space-y-4 shadow-sm h-fit">
+        <Card className="lg:col-span-4 p-5 space-y-4 h-fit">
           <div>
-            <h2 className="text-sm font-semibold text-slate-900 flex items-center gap-2">
-              <FileText className="w-4 h-4 text-indigo-600" />
+            <h2 className="text-[14px] font-semibold text-[#0F172A] flex items-center gap-2">
+              <FileText className="w-4 h-4 text-[#2563EB]" />
               {docPreview ? docPreview.filename : 'Workspace RAG Context'}
             </h2>
             {docPreview ? (
-              <div className="mt-2 space-y-2 text-xs">
-                <div className="text-slate-500">
-                  Category: <strong className="capitalize">{docPreview.doc_category}</strong> • {docPreview.page_count} page(s) • {docPreview.chunk_count} chunks
+              <div className="mt-2.5 space-y-2 text-[12px]">
+                <div className="text-[#64748B]">
+                  Category: <strong className="capitalize text-[#0F172A]">{docPreview.doc_category}</strong> • {docPreview.page_count} page(s) • {docPreview.chunk_count} chunks
                 </div>
-                <pre className="p-3 rounded-xl bg-slate-50 border border-slate-200 text-[11px] text-slate-700 whitespace-pre-wrap max-h-72 overflow-y-auto">
+                <pre className="p-3 rounded-lg bg-[#F8FAFC] border border-[#E2E8F0] text-[11px] font-mono text-[#334155] whitespace-pre-wrap max-h-72 overflow-y-auto">
                   {docPreview.full_text?.slice(0, 2200) || docPreview.extracted_preview}
                 </pre>
               </div>
             ) : (
-              <p className="text-xs text-slate-500 mt-1.5 leading-relaxed">
+              <p className="text-[12px] text-[#64748B] mt-2 leading-relaxed">
                 Select a specific document from the dropdown to inspect its extracted text side-by-side, or query across all uploaded files and live MongoDB invoices.
               </p>
             )}
           </div>
 
-          <div className="pt-2 border-t border-slate-200">
-            <div className="text-xs font-semibold text-slate-700 mb-2">Suggested Queries</div>
+          <div className="pt-3 border-t border-[#E2E8F0]">
+            <div className="text-[12px] font-semibold text-[#0F172A] mb-2">Suggested Queries</div>
             <div className="flex flex-col gap-1.5">
               {SUGGESTED_QUESTIONS.map((sq) => (
                 <button
                   key={sq}
                   onClick={() => askQuestion(sq)}
-                  className="text-left text-xs px-3 py-2 rounded-xl bg-indigo-50/70 text-indigo-700 hover:bg-indigo-100 border border-indigo-200/70 transition"
+                  className="text-left text-[12px] px-3 py-2 rounded-lg bg-[#F8FAFC] text-[#2563EB] hover:bg-[#EFF6FF] border border-[#E2E8F0] hover:border-[#BFDBFE] font-medium transition-colors"
                 >
                   {sq}
                 </button>
               ))}
             </div>
           </div>
-        </div>
+        </Card>
 
         {/* Right Chat Thread */}
         <div className="lg:col-span-8 flex flex-col gap-3">
-          <div className="bg-white rounded-2xl border border-slate-200 p-5 space-y-4 min-h-[420px] max-h-[560px] overflow-y-auto shadow-sm">
+          <Card className="p-5 space-y-4 min-h-[420px] max-h-[560px] overflow-y-auto">
             {messages.map((m, idx) => (
               <div key={idx} className={`flex ${m.role === 'user' ? 'justify-end' : 'justify-start'}`}>
                 <div
-                  className={`max-w-2xl rounded-2xl p-4 text-sm ${
+                  className={`max-w-2xl rounded-xl p-4 text-[13px] ${
                     m.role === 'user'
-                      ? 'bg-indigo-600 text-white shadow-sm'
-                      : 'bg-slate-50 border border-slate-200 text-slate-800'
+                      ? 'bg-[#2563EB] text-white shadow-sm'
+                      : 'bg-[#F8FAFC] border border-[#E2E8F0] text-[#0F172A]'
                   }`}
                 >
                   {m.role === 'assistant' && (
-                    <div className="flex items-center gap-2 text-xs text-slate-500 mb-1.5">
-                      <Bot className="w-3.5 h-3.5 text-indigo-600" />
-                      <span>{m.provider || 'ContractIQ RAG'}</span>
+                    <div className="flex items-center gap-2 text-[11px] text-[#64748B] mb-1.5">
+                      <Bot className="w-3.5 h-3.5 text-[#2563EB]" />
+                      <span className="font-medium text-[#475569]">{m.provider || 'ContractIQ RAG'}</span>
                       {m.confidence > 0 && (
-                        <span className="px-1.5 py-0.5 rounded bg-indigo-100 text-indigo-700 font-medium">
+                        <span className="px-1.5 py-0.5 rounded-full bg-[#EFF6FF] border border-[#BFDBFE] text-[#2563EB] font-semibold tabular-nums">
                           {Math.round(m.confidence * 100)}% conf
                         </span>
                       )}
                       {m.grounded === false && (
-                        <span className="px-1.5 py-0.5 rounded bg-amber-100 text-amber-800">No Matching Evidence</span>
+                        <span className="px-1.5 py-0.5 rounded-full bg-[#FFFBEB] border border-[#FDE68A] text-[#D97706] font-medium">
+                          No Matching Evidence
+                        </span>
                       )}
                     </div>
                   )}
                   <div className="whitespace-pre-wrap leading-relaxed">{m.text}</div>
 
                   {m.citations?.length > 0 && (
-                    <div className="mt-3 pt-2.5 border-t border-slate-200 space-y-1.5">
-                      <div className="text-xs font-semibold text-slate-600">Sources &amp; Page Citations:</div>
+                    <div className="mt-3 pt-2.5 border-t border-[#E2E8F0] space-y-1.5">
+                      <div className="text-[11px] font-semibold text-[#475569] uppercase tracking-wider">Sources &amp; Page Citations:</div>
                       {m.citations.map((c, cIdx) => (
-                        <div key={cIdx} className="text-xs bg-white p-2.5 rounded-xl border border-slate-200">
-                          <span className="font-semibold text-indigo-700">
+                        <div key={cIdx} className="text-[12px] bg-[#FFFFFF] p-2.5 rounded-lg border border-[#E2E8F0]">
+                          <span className="font-semibold text-[#2563EB]">
                             {c.filename} (p.{c.page_number}, score {c.score})
                           </span>
-                          <p className="text-slate-600 mt-0.5 line-clamp-2">{c.excerpt}</p>
+                          <p className="text-[#475569] mt-0.5 line-clamp-2">{c.excerpt}</p>
                         </div>
                       ))}
                     </div>
@@ -187,30 +190,26 @@ export default function AIAssistant() {
                 </div>
               </div>
             ))}
-            {loading && <div className="text-xs text-slate-500">Retrieving chunks and synthesizing grounded answer...</div>}
-          </div>
+            {loading && <div className="text-[12px] text-[#64748B] animate-pulse">Retrieving chunks and synthesizing grounded answer...</div>}
+          </Card>
 
           <form
             onSubmit={(e) => {
               e.preventDefault();
               askQuestion();
             }}
-            className="flex gap-2"
+            className="flex gap-2.5"
           >
             <input
               type="text"
               value={question}
               onChange={(e) => setQuestion(e.target.value)}
               placeholder="Ask about payment terms, renewal clauses, overdue invoices..."
-              className="flex-1 px-4 py-2.5 rounded-xl border border-slate-300 text-sm bg-white shadow-sm"
+              className={`${INPUT_CLS} h-10`}
             />
-            <button
-              type="submit"
-              disabled={loading}
-              className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white text-sm font-medium shadow-sm disabled:opacity-60"
-            >
+            <Button type="submit" variant="primary" size="md" disabled={loading} className="h-10 px-5 shrink-0">
               <Send className="w-4 h-4" /> Ask
-            </button>
+            </Button>
           </form>
         </div>
       </div>

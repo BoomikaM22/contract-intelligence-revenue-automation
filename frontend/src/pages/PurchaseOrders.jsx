@@ -1,7 +1,8 @@
 import React, { useEffect, useState } from 'react';
-import { Plus, Search } from 'lucide-react';
+import { Plus, Search, X } from 'lucide-react';
 import api from '../services/api';
 import StatusBadge from '../components/StatusBadge';
+import { Button, Card, INPUT_CLS, PageHeader } from '../components/ui';
 import { useToast } from '../context/ToastContext';
 
 export default function PurchaseOrders() {
@@ -57,81 +58,89 @@ export default function PurchaseOrders() {
   };
 
   return (
-    <div className="space-y-5 max-w-[1440px] mx-auto">
-      <div className="flex items-center justify-between">
-        <div>
-          <h1 className="text-2xl font-bold text-slate-900">Purchase Orders</h1>
-          <p className="text-sm text-slate-500">Baseline commitments used for 3-way invoice validation</p>
-        </div>
-        <button
-          onClick={() => setShowModal(true)}
-          className="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white text-sm font-medium shadow-sm transition"
-        >
-          <Plus className="w-4 h-4" /> Create PO
-        </button>
-      </div>
+    <div className="space-y-6">
+      <PageHeader
+        title="Purchase Orders"
+        subtitle="Baseline commitments used for 3-way invoice validation"
+        actions={
+          <Button variant="primary" onClick={() => setShowModal(true)}>
+            <Plus className="w-4 h-4" /> Create PO
+          </Button>
+        }
+      />
 
-      <div className="bg-white rounded-2xl border border-slate-200/90 p-4 flex gap-3 shadow-sm">
+      <Card className="p-4 flex gap-3">
         <div className="relative flex-1">
-          <Search className="w-4 h-4 text-slate-400 absolute left-3 top-3" />
+          <Search className="w-4 h-4 text-[#94A3B8] absolute left-3 top-2.5" />
           <input
             type="text"
             value={search}
             onChange={(e) => setSearch(e.target.value)}
             onKeyDown={(e) => e.key === 'Enter' && loadPOs()}
             placeholder="Search PO number, vendor, or customer..."
-            className="w-full pl-9 pr-3 py-2 border border-slate-300 rounded-xl text-sm"
+            className={`${INPUT_CLS} pl-9`}
           />
         </div>
-        <button onClick={loadPOs} className="px-4 py-2 rounded-xl bg-slate-900 text-white text-sm font-medium">
+        <Button variant="navy" onClick={loadPOs}>
           Search
-        </button>
-      </div>
+        </Button>
+      </Card>
 
-      <div className="bg-white rounded-2xl border border-slate-200/90 overflow-x-auto shadow-sm">
-        {loading ? (
-          <div className="p-8 text-center text-sm text-slate-500">Loading purchase orders...</div>
-        ) : pos.length === 0 ? (
-          <div className="p-8 text-center text-sm text-slate-500">No purchase orders found.</div>
-        ) : (
-          <table className="w-full text-sm text-left">
-            <thead className="bg-slate-50 border-b text-xs text-slate-500 uppercase">
-              <tr>
-                <th className="px-4 py-3">PO #</th>
-                <th className="px-4 py-3">Vendor</th>
-                <th className="px-4 py-3">Customer</th>
-                <th className="px-4 py-3">Issue Date</th>
-                <th className="px-4 py-3">Total Amount</th>
-                <th className="px-4 py-3">Status</th>
-              </tr>
-            </thead>
-            <tbody className="divide-y divide-slate-100">
-              {pos.map((po) => (
-                <tr key={po.id} className="hover:bg-slate-50/80 transition-colors">
-                  <td className="px-4 py-3 font-medium text-indigo-700">{po.po_number}</td>
-                  <td className="px-4 py-3">{po.vendor_name}</td>
-                  <td className="px-4 py-3">{po.customer_name}</td>
-                  <td className="px-4 py-3">{po.issue_date}</td>
-                  <td className="px-4 py-3 font-semibold tabular-nums">{po.currency} {Number(po.total_amount).toLocaleString()}</td>
-                  <td className="px-4 py-3"><StatusBadge status={po.status} /></td>
-                </tr>
+      <Card className="overflow-hidden">
+        <div className="overflow-x-auto">
+          {loading ? (
+            <div className="p-8 space-y-3">
+              {[...Array(5)].map((_, i) => (
+                <div key={i} className="h-10 bg-[#F1F5F9] rounded-lg animate-pulse" />
               ))}
-            </tbody>
-          </table>
-        )}
-      </div>
+            </div>
+          ) : pos.length === 0 ? (
+            <div className="p-10 text-center text-[13px] text-[#64748B]">No purchase orders found.</div>
+          ) : (
+            <table className="w-full text-[13px] text-left">
+              <thead className="bg-[#F8FAFC] border-b border-[#E2E8F0] text-[11px] font-semibold text-[#64748B] uppercase tracking-wider">
+                <tr>
+                  <th className="px-5 py-3">PO #</th>
+                  <th className="px-4 py-3">Vendor</th>
+                  <th className="px-4 py-3">Customer</th>
+                  <th className="px-4 py-3">Issue Date</th>
+                  <th className="px-4 py-3">Total Amount</th>
+                  <th className="px-5 py-3">Status</th>
+                </tr>
+              </thead>
+              <tbody className="divide-y divide-[#E2E8F0]">
+                {pos.map((po) => (
+                  <tr key={po.id} className="hover:bg-[#F8FAFC] transition-colors">
+                    <td className="px-5 py-3.5 font-semibold text-[#2563EB]">{po.po_number}</td>
+                    <td className="px-4 py-3.5 font-medium text-[#0F172A]">{po.vendor_name}</td>
+                    <td className="px-4 py-3.5 text-[#475569]">{po.customer_name}</td>
+                    <td className="px-4 py-3.5 text-[#475569] tabular-nums">{po.issue_date}</td>
+                    <td className="px-4 py-3.5 font-semibold text-[#0F172A] tabular-nums">{po.currency} {Number(po.total_amount).toLocaleString()}</td>
+                    <td className="px-5 py-3.5"><StatusBadge status={po.status} /></td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          )}
+        </div>
+      </Card>
 
       {showModal && (
-        <div className="fixed inset-0 bg-slate-950/50 backdrop-blur-sm z-50 flex items-center justify-center p-4">
-          <div className="bg-white rounded-2xl max-w-lg w-full p-6 space-y-4 shadow-2xl animate-modal-pop">
-            <h2 className="text-lg font-bold text-slate-900">Create Purchase Order</h2>
+        <div className="fixed inset-0 bg-[#0F172A]/40 backdrop-blur-sm z-50 flex items-center justify-center p-4 animate-fade-in">
+          <div className="bg-[#FFFFFF] rounded-xl max-w-lg w-full p-6 space-y-4 shadow-2xl border border-[#E2E8F0] animate-modal-pop">
+            <div className="flex items-center justify-between border-b border-[#E2E8F0] pb-3">
+              <h2 className="text-[16px] font-semibold text-[#0F172A]">Create Purchase Order</h2>
+              <button type="button" onClick={() => setShowModal(false)} className="text-[#94A3B8] hover:text-[#0F172A]">
+                <X className="w-4 h-4" />
+              </button>
+            </div>
             <form onSubmit={handleCreate} className="space-y-3">
               <input
                 type="text"
                 placeholder="PO Number (auto-generated if blank)"
                 value={form.po_number}
                 onChange={(e) => setForm({ ...form, po_number: e.target.value })}
-                className="w-full px-3 py-2 border rounded-xl text-sm"
+                className={INPUT_CLS}
               />
               <div className="grid grid-cols-2 gap-3">
                 <input
@@ -139,7 +148,7 @@ export default function PurchaseOrders() {
                   placeholder="Vendor Name"
                   value={form.vendor_name}
                   onChange={(e) => setForm({ ...form, vendor_name: e.target.value })}
-                  className="px-3 py-2 border rounded-xl text-sm"
+                  className={INPUT_CLS}
                   required
                 />
                 <input
@@ -147,7 +156,7 @@ export default function PurchaseOrders() {
                   placeholder="Customer Name"
                   value={form.customer_name}
                   onChange={(e) => setForm({ ...form, customer_name: e.target.value })}
-                  className="px-3 py-2 border rounded-xl text-sm"
+                  className={INPUT_CLS}
                   required
                 />
               </div>
@@ -156,17 +165,17 @@ export default function PurchaseOrders() {
                 placeholder="Line Item Description"
                 value={form.description}
                 onChange={(e) => setForm({ ...form, description: e.target.value })}
-                className="w-full px-3 py-2 border rounded-xl text-sm"
+                className={INPUT_CLS}
                 required
               />
               <div className="grid grid-cols-3 gap-3">
-                <input type="number" value={form.quantity} onChange={(e) => setForm({ ...form, quantity: e.target.value })} className="px-3 py-2 border rounded-xl text-sm" />
-                <input type="number" step="0.01" value={form.unit_price} onChange={(e) => setForm({ ...form, unit_price: e.target.value })} className="px-3 py-2 border rounded-xl text-sm" />
-                <input type="number" step="0.01" value={form.tax_rate} onChange={(e) => setForm({ ...form, tax_rate: e.target.value })} className="px-3 py-2 border rounded-xl text-sm" />
+                <input type="number" value={form.quantity} onChange={(e) => setForm({ ...form, quantity: e.target.value })} className={INPUT_CLS} />
+                <input type="number" step="0.01" value={form.unit_price} onChange={(e) => setForm({ ...form, unit_price: e.target.value })} className={INPUT_CLS} />
+                <input type="number" step="0.01" value={form.tax_rate} onChange={(e) => setForm({ ...form, tax_rate: e.target.value })} className={INPUT_CLS} />
               </div>
-              <div className="flex justify-end gap-2">
-                <button type="button" onClick={() => setShowModal(false)} className="px-4 py-2 rounded-xl border text-sm">Cancel</button>
-                <button type="submit" className="px-4 py-2 rounded-xl bg-indigo-600 text-white text-sm font-medium">Create PO</button>
+              <div className="flex justify-end gap-2 pt-2 border-t border-[#E2E8F0]">
+                <Button type="button" variant="secondary" onClick={() => setShowModal(false)}>Cancel</Button>
+                <Button type="submit" variant="primary">Create PO</Button>
               </div>
             </form>
           </div>

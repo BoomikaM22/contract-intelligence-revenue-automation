@@ -1,8 +1,9 @@
 import React, { useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
-import { Download, Plus, Search, Trash2 } from 'lucide-react';
+import { Download, Plus, Search, Trash2, X } from 'lucide-react';
 import api from '../services/api';
 import StatusBadge from '../components/StatusBadge';
+import { Button, Card, INPUT_CLS, PageHeader, SELECT_CLS } from '../components/ui';
 import { useToast } from '../context/ToastContext';
 
 export default function InvoiceManagement() {
@@ -106,118 +107,126 @@ export default function InvoiceManagement() {
   };
 
   return (
-    <div className="space-y-5">
-      <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3">
-        <div>
-          <h1 className="text-2xl font-bold text-slate-900">Invoice Management ({total})</h1>
-          <p className="text-sm text-slate-500">Automated PO matching, duplicate/anomaly screening &amp; human approval workflow</p>
-        </div>
-        <div className="flex flex-wrap gap-2">
-          <button
-            onClick={exportCsv}
-            className="inline-flex items-center gap-2 px-3.5 py-2 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-slate-700 text-sm font-medium"
-          >
-            <Download className="w-4 h-4" /> Export CSV
-          </button>
-          <button
-            onClick={() => setShowCreate(true)}
-            className="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white text-sm font-medium shadow-sm"
-          >
-            <Plus className="w-4 h-4" />
-            Create Invoice Draft
-          </button>
-        </div>
-      </div>
+    <div className="space-y-6">
+      <PageHeader
+        title={`Invoice Management (${total})`}
+        subtitle="Automated PO matching, duplicate/anomaly screening & human approval workflow"
+        actions={
+          <>
+            <Button variant="secondary" onClick={exportCsv}>
+              <Download className="w-4 h-4 text-[#64748B]" /> Export CSV
+            </Button>
+            <Button variant="primary" onClick={() => setShowCreate(true)}>
+              <Plus className="w-4 h-4" />
+              Create Invoice Draft
+            </Button>
+          </>
+        }
+      />
 
-      <div className="bg-white rounded-2xl border border-slate-200 p-4 flex flex-wrap items-center gap-3 shadow-sm">
+      <Card className="p-4 flex flex-wrap items-center gap-3">
         <div className="relative flex-1 min-w-[200px]">
-          <Search className="w-4 h-4 text-slate-400 absolute left-3 top-3" />
+          <Search className="w-4 h-4 text-[#94A3B8] absolute left-3 top-2.5" />
           <input
             type="text"
             value={search}
             onChange={(e) => setSearch(e.target.value)}
             onKeyDown={(e) => e.key === 'Enter' && loadInvoices()}
             placeholder="Search invoice #, vendor, customer, PO #..."
-            className="w-full pl-9 pr-3 py-2 rounded-xl border border-slate-300 text-sm"
+            className={`${INPUT_CLS} pl-9`}
           />
         </div>
         <select
           value={statusFilter}
           onChange={(e) => setStatusFilter(e.target.value)}
-          className="px-3 py-2 rounded-xl border border-slate-300 text-sm bg-white"
+          className={SELECT_CLS}
         >
           <option value="">All Statuses</option>
           {['Draft', 'Pending Approval', 'Approved', 'Sent', 'Partially Paid', 'Paid', 'Overdue', 'Disputed'].map((s) => (
             <option key={s} value={s}>{s}</option>
           ))}
         </select>
-        <label className="inline-flex items-center gap-2 text-sm text-slate-700">
+        <label className="inline-flex items-center gap-2 text-[13px] text-[#334155] cursor-pointer px-1">
           <input
             type="checkbox"
             checked={discrepancyOnly}
             onChange={(e) => setDiscrepancyOnly(e.target.checked)}
+            className="rounded border-[#CBD5E1] text-[#2563EB] focus:ring-[#2563EB]"
           />
           Discrepancies &amp; Duplicates Only
         </label>
-        <button onClick={loadInvoices} className="px-4 py-2 rounded-xl bg-slate-900 text-white text-sm font-medium">
+        <Button variant="navy" onClick={loadInvoices}>
           Filter
-        </button>
-      </div>
+        </Button>
+      </Card>
 
-      <div className="bg-white rounded-2xl border border-slate-200 overflow-x-auto shadow-sm">
-        {loading ? (
-          <div className="p-8 text-center text-sm text-slate-500">Loading invoices...</div>
-        ) : invoices.length === 0 ? (
-          <div className="p-10 text-center text-sm text-slate-500">No invoices match the current filter.</div>
-        ) : (
-          <table className="w-full text-sm text-left">
-            <thead className="bg-slate-50 border-b border-slate-200 text-xs text-slate-500 uppercase">
-              <tr>
-                <th className="px-4 py-3">Invoice #</th>
-                <th className="px-4 py-3">Vendor / Customer</th>
-                <th className="px-4 py-3">Total / Balance</th>
-                <th className="px-4 py-3">Due Date</th>
-                <th className="px-4 py-3">Status</th>
-                <th className="px-4 py-3">PO Match</th>
-                <th className="px-4 py-3">Duplicate</th>
-                <th className="px-4 py-3 text-right">Details</th>
-              </tr>
-            </thead>
-            <tbody className="divide-y divide-slate-100">
-              {invoices.map((inv) => (
-                <tr key={inv.id} className="hover:bg-slate-50/80 transition-colors">
-                  <td className="px-4 py-3 font-medium text-indigo-700">
-                    <Link to={`/invoices/${inv.id}`}>{inv.invoice_number}</Link>
-                    <div className="text-xs text-slate-500">{inv.po_number || 'No PO'}</div>
-                  </td>
-                  <td className="px-4 py-3">
-                    <div className="font-medium text-slate-800">{inv.vendor_name}</div>
-                    <div className="text-xs text-slate-500">{inv.customer_name}</div>
-                  </td>
-                  <td className="px-4 py-3">
-                    <div className="font-semibold">${Number(inv.total_amount).toLocaleString()}</div>
-                    <div className="text-xs text-slate-500">Bal: ${Number(inv.balance_due).toLocaleString()}</div>
-                  </td>
-                  <td className="px-4 py-3 text-slate-600">{inv.due_date}</td>
-                  <td className="px-4 py-3"><StatusBadge status={inv.status} /></td>
-                  <td className="px-4 py-3"><StatusBadge status={inv.po_match_status} /></td>
-                  <td className="px-4 py-3"><StatusBadge status={inv.duplicate_status} /></td>
-                  <td className="px-4 py-3 text-right">
-                    <Link to={`/invoices/${inv.id}`} className="text-indigo-600 hover:underline text-xs font-medium">
-                      Open →
-                    </Link>
-                  </td>
-                </tr>
+      <Card className="overflow-hidden">
+        <div className="overflow-x-auto">
+          {loading ? (
+            <div className="p-8 space-y-3">
+              {[...Array(5)].map((_, i) => (
+                <div key={i} className="h-10 bg-[#F1F5F9] rounded-lg animate-pulse" />
               ))}
-            </tbody>
-          </table>
-        )}
-      </div>
+            </div>
+          ) : invoices.length === 0 ? (
+            <div className="p-12 text-center text-[13px] text-[#64748B]">No invoices match the current filter.</div>
+          ) : (
+            <table className="w-full text-[13px] text-left">
+              <thead className="bg-[#F8FAFC] border-b border-[#E2E8F0] text-[11px] font-semibold text-[#64748B] uppercase tracking-wider">
+                <tr>
+                  <th className="px-5 py-3">Invoice #</th>
+                  <th className="px-4 py-3">Vendor / Customer</th>
+                  <th className="px-4 py-3">Total / Balance</th>
+                  <th className="px-4 py-3">Due Date</th>
+                  <th className="px-4 py-3">Status</th>
+                  <th className="px-4 py-3">PO Match</th>
+                  <th className="px-4 py-3">Duplicate</th>
+                  <th className="px-5 py-3 text-right">Details</th>
+                </tr>
+              </thead>
+              <tbody className="divide-y divide-[#E2E8F0]">
+                {invoices.map((inv) => (
+                  <tr key={inv.id} className="hover:bg-[#F8FAFC] transition-colors">
+                    <td className="px-5 py-3.5 font-medium text-[#2563EB]">
+                      <Link to={`/invoices/${inv.id}`} className="hover:underline font-semibold">
+                        {inv.invoice_number}
+                      </Link>
+                      <div className="text-[12px] font-normal text-[#64748B] mt-0.5">{inv.po_number || 'No PO'}</div>
+                    </td>
+                    <td className="px-4 py-3.5">
+                      <div className="font-medium text-[#0F172A]">{inv.vendor_name}</div>
+                      <div className="text-[12px] text-[#64748B]">{inv.customer_name}</div>
+                    </td>
+                    <td className="px-4 py-3.5 tabular-nums">
+                      <div className="font-semibold text-[#0F172A]">${Number(inv.total_amount).toLocaleString()}</div>
+                      <div className="text-[12px] text-[#64748B]">Bal: ${Number(inv.balance_due).toLocaleString()}</div>
+                    </td>
+                    <td className="px-4 py-3.5 text-[#475569] tabular-nums">{inv.due_date}</td>
+                    <td className="px-4 py-3.5"><StatusBadge status={inv.status} /></td>
+                    <td className="px-4 py-3.5"><StatusBadge status={inv.po_match_status} /></td>
+                    <td className="px-4 py-3.5"><StatusBadge status={inv.duplicate_status} /></td>
+                    <td className="px-5 py-3.5 text-right">
+                      <Link to={`/invoices/${inv.id}`} className="text-[#2563EB] hover:text-[#1D4ED8] text-[12px] font-medium">
+                        Open →
+                      </Link>
+                    </td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          )}
+        </div>
+      </Card>
 
       {showCreate && (
-        <div className="fixed inset-0 bg-slate-950/50 backdrop-blur-sm z-50 flex items-center justify-center p-4">
-          <div className="bg-white rounded-2xl max-w-2xl w-full p-6 space-y-4 shadow-2xl max-h-[90vh] overflow-y-auto">
-            <h2 className="text-lg font-bold text-slate-900">Create Multi-Line Invoice Draft</h2>
+        <div className="fixed inset-0 bg-[#0F172A]/40 backdrop-blur-sm z-50 flex items-center justify-center p-4 animate-fade-in">
+          <div className="bg-[#FFFFFF] rounded-xl max-w-2xl w-full p-6 space-y-4 shadow-2xl border border-[#E2E8F0] max-h-[90vh] overflow-y-auto animate-modal-pop">
+            <div className="flex items-center justify-between border-b border-[#E2E8F0] pb-3">
+              <h2 className="text-[16px] font-semibold text-[#0F172A]">Create Multi-Line Invoice Draft</h2>
+              <button type="button" onClick={() => setShowCreate(false)} className="text-[#94A3B8] hover:text-[#0F172A]">
+                <X className="w-4 h-4" />
+              </button>
+            </div>
             <form onSubmit={handleCreate} className="space-y-4">
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
                 <input
@@ -225,7 +234,7 @@ export default function InvoiceManagement() {
                   placeholder="Vendor Name"
                   value={form.vendor_name}
                   onChange={(e) => setForm({ ...form, vendor_name: e.target.value })}
-                  className="px-3 py-2 border rounded-xl text-sm"
+                  className={INPUT_CLS}
                   required
                 />
                 <input
@@ -233,7 +242,7 @@ export default function InvoiceManagement() {
                   placeholder="Customer Name"
                   value={form.customer_name}
                   onChange={(e) => setForm({ ...form, customer_name: e.target.value })}
-                  className="px-3 py-2 border rounded-xl text-sm"
+                  className={INPUT_CLS}
                   required
                 />
               </div>
@@ -243,26 +252,26 @@ export default function InvoiceManagement() {
                   placeholder="PO Number (optional)"
                   value={form.po_number}
                   onChange={(e) => setForm({ ...form, po_number: e.target.value })}
-                  className="px-3 py-2 border rounded-xl text-sm"
+                  className={INPUT_CLS}
                 />
                 <input
                   type="date"
                   value={form.issue_date}
                   onChange={(e) => setForm({ ...form, issue_date: e.target.value })}
-                  className="px-3 py-2 border rounded-xl text-sm"
+                  className={INPUT_CLS}
                 />
                 <input
                   type="date"
                   value={form.due_date}
                   onChange={(e) => setForm({ ...form, due_date: e.target.value })}
-                  className="px-3 py-2 border rounded-xl text-sm"
+                  className={INPUT_CLS}
                 />
               </div>
 
               <div className="space-y-2">
                 <div className="flex items-center justify-between">
-                  <span className="text-xs font-semibold text-slate-600 uppercase">Line Items</span>
-                  <button type="button" onClick={addItem} className="text-xs font-medium text-indigo-600 hover:underline">
+                  <span className="text-[11px] font-semibold text-[#64748B] uppercase tracking-wider">Line Items</span>
+                  <button type="button" onClick={addItem} className="text-[12px] font-medium text-[#2563EB] hover:underline">
                     + Add Line Item
                   </button>
                 </div>
@@ -273,7 +282,7 @@ export default function InvoiceManagement() {
                       placeholder="Description"
                       value={it.description}
                       onChange={(e) => updateItem(idx, 'description', e.target.value)}
-                      className="col-span-6 px-3 py-2 border rounded-xl text-sm"
+                      className={`${INPUT_CLS} col-span-6`}
                       required
                     />
                     <input
@@ -282,7 +291,7 @@ export default function InvoiceManagement() {
                       placeholder="Qty"
                       value={it.quantity}
                       onChange={(e) => updateItem(idx, 'quantity', e.target.value)}
-                      className="col-span-2 px-3 py-2 border rounded-xl text-sm"
+                      className={`${INPUT_CLS} col-span-2`}
                     />
                     <input
                       type="number"
@@ -290,40 +299,40 @@ export default function InvoiceManagement() {
                       placeholder="Price"
                       value={it.unit_price}
                       onChange={(e) => updateItem(idx, 'unit_price', e.target.value)}
-                      className="col-span-3 px-3 py-2 border rounded-xl text-sm"
+                      className={`${INPUT_CLS} col-span-3`}
                     />
-                    <button type="button" onClick={() => removeItem(idx)} className="col-span-1 text-rose-500 hover:text-rose-700 flex justify-center">
+                    <button type="button" onClick={() => removeItem(idx)} className="col-span-1 text-[#DC2626] hover:text-[#B91C1C] flex justify-center">
                       <Trash2 className="w-4 h-4" />
                     </button>
                   </div>
                 ))}
               </div>
 
-              <div className="flex flex-wrap items-center justify-between gap-4 bg-slate-50 p-3.5 rounded-xl border border-slate-200 text-sm">
+              <div className="flex flex-wrap items-center justify-between gap-4 bg-[#F8FAFC] p-3.5 rounded-lg border border-[#E2E8F0] text-[13px]">
                 <div className="flex items-center gap-2">
-                  <span className="text-xs text-slate-600">Tax Rate:</span>
+                  <span className="text-[12px] text-[#64748B]">Tax Rate:</span>
                   <input
                     type="number"
                     step="0.01"
                     value={form.tax_rate}
                     onChange={(e) => setForm({ ...form, tax_rate: e.target.value })}
-                    className="w-20 px-2.5 py-1 border rounded-lg text-sm bg-white"
+                    className="w-20 h-8 px-2.5 border border-[#E2E8F0] rounded-lg text-[13px] bg-[#FFFFFF]"
                   />
                 </div>
-                <div className="text-right text-xs space-y-0.5">
-                  <div>Subtotal: <strong>${previewSubtotal.toLocaleString(undefined, { minimumFractionDigits: 2, maximumFractionDigits: 2 })}</strong></div>
-                  <div>Tax: <strong>${previewTax.toLocaleString(undefined, { minimumFractionDigits: 2, maximumFractionDigits: 2 })}</strong></div>
-                  <div className="text-sm text-indigo-700 font-bold">Total: ${previewTotal.toLocaleString(undefined, { minimumFractionDigits: 2, maximumFractionDigits: 2 })}</div>
+                <div className="text-right text-[12px] space-y-0.5 text-[#475569] tabular-nums">
+                  <div>Subtotal: <strong className="text-[#0F172A]">${previewSubtotal.toLocaleString(undefined, { minimumFractionDigits: 2, maximumFractionDigits: 2 })}</strong></div>
+                  <div>Tax: <strong className="text-[#0F172A]">${previewTax.toLocaleString(undefined, { minimumFractionDigits: 2, maximumFractionDigits: 2 })}</strong></div>
+                  <div className="text-[14px] text-[#2563EB] font-bold">Total: ${previewTotal.toLocaleString(undefined, { minimumFractionDigits: 2, maximumFractionDigits: 2 })}</div>
                 </div>
               </div>
 
-              <div className="flex justify-end gap-2 pt-2">
-                <button type="button" onClick={() => setShowCreate(false)} className="px-4 py-2 rounded-xl border text-sm">
+              <div className="flex justify-end gap-2 pt-2 border-t border-[#E2E8F0]">
+                <Button type="button" variant="secondary" onClick={() => setShowCreate(false)}>
                   Cancel
-                </button>
-                <button type="submit" className="px-4 py-2 rounded-xl bg-indigo-600 text-white text-sm font-medium">
+                </Button>
+                <Button type="submit" variant="primary">
                   Create &amp; Validate
-                </button>
+                </Button>
               </div>
             </form>
           </div>

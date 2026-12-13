@@ -3,14 +3,24 @@ export default {
   content: ['./index.html', './src/**/*.{js,ts,jsx,tsx}'],
   theme: {
     extend: {
+      fontFamily: {
+        sans: ['Inter', '-apple-system', 'BlinkMacSystemFont', 'Segoe UI', 'Roboto', 'sans-serif'],
+      },
       colors: {
-        brand: {
-          50: '#eef2ff',
-          100: '#e0e7ff',
-          500: '#4f46e5',
-          600: '#4338ca',
-          700: '#3730a3',
-          900: '#1e1b4b',
+        enterprise: {
+          navy: '#172554',
+          slate: '#1E293B',
+          blue: '#2563EB',
+          bg: '#F8FAFC',
+          card: '#FFFFFF',
+          secondary: '#F1F5F9',
+          border: '#E2E8F0',
+          text: '#0F172A',
+          subtext: '#64748B',
+          muted: '#94A3B8',
+          success: '#16A34A',
+          warning: '#D97706',
+          danger: '#DC2626',
         },
       },
     },
