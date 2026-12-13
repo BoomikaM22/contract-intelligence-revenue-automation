@@ -1,0 +1,11 @@
+{
+  "vendors": 50,
+  "customers": 30,
+  "contracts": 100,
+  "purchase_orders": 150,
+  "invoices": 500,
+  "payments": 300,
+  "discrepancy_scenarios": 100,
+  "seed": 42,
+  "is_synthetic": true
+}

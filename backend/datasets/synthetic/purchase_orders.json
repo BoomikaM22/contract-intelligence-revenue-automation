@@ -1,0 +1,5151 @@
+[
+  {
+    "id": "po_0001",
+    "po_number": "PO-2026-0001",
+    "vendor_id": "vnd_024",
+    "vendor_name": "Miller, Lopez and Larson Services",
+    "customer_id": "cst_010",
+    "customer_name": "Snyder LLC",
+    "contract_id": "cnt_0001",
+    "issue_date": "2026-08-31",
+    "expected_delivery_date": "2026-09-14",
+    "currency": "GBP",
+    "tax_rate": 0.08,
+    "subtotal": 1930.0,
+    "tax_amount": 154.4,
+    "total_amount": 2084.4,
+    "items": [
+      {
+        "description": "Dedicated Engineering Support Hours",
+        "quantity": 10,
+        "unit_price": 193.0,
+        "tax_rate": 0.08,
+        "line_total": 1930.0
+      }
+    ],
+    "status": "Open",
+    "is_synthetic": true
+  },
+  {
+    "id": "po_0002",
+    "po_number": "PO-2026-0002",
+    "vendor_id": "vnd_036",
+    "vendor_name": "May-Ross Labs",
+    "customer_id": "cst_010",
+    "customer_name": "Snyder LLC",
+    "contract_id": "cnt_0002",
+    "issue_date": "2025-08-11",
+    "expected_delivery_date": "2025-08-25",
+    "currency": "USD",
+    "tax_rate": 0.08,
+    "subtotal": 31500.18,
+    "tax_amount": 2520.01,
+    "total_amount": 34020.19,
+    "items": [
+      {
+        "description": "Managed Security & Compliance Audit",
+        "quantity": 5,
+        "unit_price": 2164.86,
+        "tax_rate": 0.08,
+        "line_total": 10824.3
+      },
+      {
+        "description": "Enterprise Cloud Platform License",
+        "quantity": 14,
+        "unit_price": 1285.74,
+        "tax_rate": 0.08,
+        "line_total": 18000.36
+      },
+      {
+        "description": "Dedicated Engineering Support Hours",
+        "quantity": 12,
+        "unit_price": 222.96,
+        "tax_rate": 0.08,
+        "line_total": 2675.52
+      }
+    ],
+    "status": "Open",
+    "is_synthetic": true
+  },
+  {
+    "id": "po_0003",
+    "po_number": "PO-2026-0003",
+    "vendor_id": "vnd_007",
+    "vendor_name": "Mayo-Bowman Tech",
+    "customer_id": "cst_024",
+    "customer_name": "Perez Ltd",
+    "contract_id": "cnt_0003",
+    "issue_date": "2026-03-13",
+    "expected_delivery_date": "2026-03-27",
+    "currency": "USD",
+    "tax_rate": 0.08,
+    "subtotal": 20496.38,
+    "tax_amount": 1639.71,
+    "total_amount": 22136.09,
+    "items": [
+      {
+        "description": "Dedicated Engineering Support Hours",
+        "quantity": 10,
+        "unit_price": 214.59,
+        "tax_rate": 0.08,
+        "line_total": 2145.9
+      },
+      {
+        "description": "Managed Security & Compliance Audit",
+        "quantity": 4,
+        "unit_price": 2541.97,
+        "tax_rate": 0.08,
+        "line_total": 10167.88
+      },
+      {
+        "description": "AI Document Extraction API Tier",
+        "quantity": 10,
+        "unit_price": 818.26,
+        "tax_rate": 0.08,
+        "line_total": 8182.6
+      }
+    ],
+    "status": "Open",
+    "is_synthetic": true
+  },
+  {
+    "id": "po_0004",
+    "po_number": "PO-2026-0004",
+    "vendor_id": "vnd_014",
+    "vendor_name": "Miller Group Tech",
+    "customer_id": "cst_022",
+    "customer_name": "Serrano-Jones",
+    "contract_id": "cnt_0004",
+    "issue_date": "2026-02-04",
+    "expected_delivery_date": "2026-02-18",
+    "currency": "GBP",
+    "tax_rate": 0.08,
+    "subtotal": 12633.29,
+    "tax_amount": 1010.66,
+    "total_amount": 13643.95,
+    "items": [
+      {
+        "description": "AI Document Extraction API Tier",
+        "quantity": 5,
+        "unit_price": 932.58,
+        "tax_rate": 0.08,
+        "line_total": 4662.9
+      },
+      {
+        "description": "Enterprise Cloud Platform License",
+        "quantity": 1,
+        "unit_price": 1253.87,
+        "tax_rate": 0.08,
+        "line_total": 1253.87
+      },
+      {
+        "description": "Data Warehouse Connector Add-On",
+        "quantity": 12,
+        "unit_price": 559.71,
+        "tax_rate": 0.08,
+        "line_total": 6716.52
+      }
+    ],
+    "status": "Open",
+    "is_synthetic": true
+  },
+  {
+    "id": "po_0005",
+    "po_number": "PO-2026-0005",
+    "vendor_id": "vnd_028",
+    "vendor_name": "Contreras PLC Systems",
+    "customer_id": "cst_027",
+    "customer_name": "Gibson LLC",
+    "contract_id": "cnt_0005",
+    "issue_date": "2026-07-13",
+    "expected_delivery_date": "2026-07-27",
+    "currency": "USD",
+    "tax_rate": 0.08,
+    "subtotal": 12600.5,
+    "tax_amount": 1008.04,
+    "total_amount": 13608.54,
+    "items": [
+      {
+        "description": "Annual SLA Priority Support",
+        "quantity": 3,
+        "unit_price": 3325.7,
+        "tax_rate": 0.08,
+        "line_total": 9977.1
+      },
+      {
+        "description": "Dedicated Engineering Support Hours",
+        "quantity": 13,
+        "unit_price": 201.8,
+        "tax_rate": 0.08,
+        "line_total": 2623.4
+      }
+    ],
+    "status": "Open",
+    "is_synthetic": true
+  },
+  {
+    "id": "po_0006",
+    "po_number": "PO-2026-0006",
+    "vendor_id": "vnd_017",
+    "vendor_name": "Jones Inc Systems",
+    "customer_id": "cst_006",
+    "customer_name": "Vaughn, Burton and Garcia",
+    "contract_id": "cnt_0006",
+    "issue_date": "2025-11-22",
+    "expected_delivery_date": "2025-12-06",
+    "currency": "USD",
+    "tax_rate": 0.08,
+    "subtotal": 29927.19,
+    "tax_amount": 2394.18,
+    "total_amount": 32321.37,
+    "items": [
+      {
+        "description": "Data Warehouse Connector Add-On",
+        "quantity": 5,
+        "unit_price": 677.11,
+        "tax_rate": 0.08,
+        "line_total": 3385.55
+      },
+      {
+        "description": "Managed Security & Compliance Audit",
+        "quantity": 8,
+        "unit_price": 2740.43,
+        "tax_rate": 0.08,
+        "line_total": 21923.44
+      },
+      {
+        "description": "AI Document Extraction API Tier",
+        "quantity": 5,
+        "unit_price": 923.64,
+        "tax_rate": 0.08,
+        "line_total": 4618.2
+      }
+    ],
+    "status": "Open",
+    "is_synthetic": true
+  },
+  {
+    "id": "po_0007",
+    "po_number": "PO-2026-0007",
+    "vendor_id": "vnd_045",
+    "vendor_name": "Anderson-Marshall Solutions",
+    "customer_id": "cst_029",
+    "customer_name": "Kim-Wolfe",
+    "contract_id": "cnt_0007",
+    "issue_date": "2026-09-19",
+    "expected_delivery_date": "2026-10-03",
+    "currency": "USD",
+    "tax_rate": 0.08,
+    "subtotal": 364.72,
+    "tax_amount": 29.18,
+    "total_amount": 393.9,
+    "items": [
+      {
+        "description": "Dedicated Engineering Support Hours",
+        "quantity": 2,
+        "unit_price": 182.36,
+        "tax_rate": 0.08,
+        "line_total": 364.72
+      }
+    ],
+    "status": "Open",
+    "is_synthetic": true
+  },
+  {
+    "id": "po_0008",
+    "po_number": "PO-2026-0008",
+    "vendor_id": "vnd_003",
+    "vendor_name": "Wolfe LLC Systems",
+    "customer_id": "cst_010",
+    "customer_name": "Snyder LLC",
+    "contract_id": "cnt_0008",
+    "issue_date": "2026-05-25",
+    "expected_delivery_date": "2026-06-08",
+    "currency": "GBP",
+    "tax_rate": 0.08,
+    "subtotal": 12737.83,
+    "tax_amount": 1019.03,
+    "total_amount": 13756.86,
+    "items": [
+      {
+        "description": "Annual SLA Priority Support",
+        "quantity": 2,
+        "unit_price": 3841.85,
+        "tax_rate": 0.08,
+        "line_total": 7683.7
+      },
+      {
+        "description": "Dedicated Engineering Support Hours",
+        "quantity": 1,
+        "unit_price": 188.39,
+        "tax_rate": 0.08,
+        "line_total": 188.39
+      },
+      {
+        "description": "Managed Security & Compliance Audit",
+        "quantity": 2,
+        "unit_price": 2432.87,
+        "tax_rate": 0.08,
+        "line_total": 4865.74
+      }
+    ],
+    "status": "Open",
+    "is_synthetic": true
+  },
+  {
+    "id": "po_0009",
+    "po_number": "PO-2026-0009",
+    "vendor_id": "vnd_023",
+    "vendor_name": "Phillips Inc Solutions",
+    "customer_id": "cst_025",
+    "customer_name": "Stone-Ramos",
+    "contract_id": "cnt_0009",
+    "issue_date": "2026-03-15",
+    "expected_delivery_date": "2026-03-29",
+    "currency": "EUR",
+    "tax_rate": 0.08,
+    "subtotal": 66066.2,
+    "tax_amount": 5285.3,
+    "total_amount": 71351.5,
+    "items": [
+      {
+        "description": "Annual SLA Priority Support",
+        "quantity": 14,
+        "unit_price": 3708.73,
+        "tax_rate": 0.08,
+        "line_total": 51922.22
+      },
+      {
+        "description": "Managed Security & Compliance Audit",
+        "quantity": 6,
+        "unit_price": 2225.01,
+        "tax_rate": 0.08,
+        "line_total": 13350.06
+      },
+      {
+        "description": "Dedicated Engineering Support Hours",
+        "quantity": 4,
+        "unit_price": 198.48,
+        "tax_rate": 0.08,
+        "line_total": 793.92
+      }
+    ],
+    "status": "Open",
+    "is_synthetic": true
+  },
+  {
+    "id": "po_0010",
+    "po_number": "PO-2026-0010",
+    "vendor_id": "vnd_012",
+    "vendor_name": "Gill, Romero and Rodriguez Solutions",
+    "customer_id": "cst_029",
+    "customer_name": "Kim-Wolfe",
+    "contract_id": "cnt_0010",
+    "issue_date": "2026-05-25",
+    "expected_delivery_date": "2026-06-08",
+    "currency": "EUR",
+    "tax_rate": 0.08,
+    "subtotal": 42662.83,
+    "tax_amount": 3413.03,
+    "total_amount": 46075.86,
+    "items": [
+      {
+        "description": "Managed Security & Compliance Audit",
+        "quantity": 11,
+        "unit_price": 2197.93,
+        "tax_rate": 0.08,
+        "line_total": 24177.23
+      },
+      {
+        "description": "Data Warehouse Connector Add-On",
+        "quantity": 14,
+        "unit_price": 609.64,
+        "tax_rate": 0.08,
+        "line_total": 8534.96
+      },
+      {
+        "description": "AI Document Extraction API Tier",
+        "quantity": 12,
+        "unit_price": 829.22,
+        "tax_rate": 0.08,
+        "line_total": 9950.64
+      }
+    ],
+    "status": "Open",
+    "is_synthetic": true
+  },
+  {
+    "id": "po_0011",
+    "po_number": "PO-2026-0011",
+    "vendor_id": "vnd_027",
+    "vendor_name": "Mahoney Inc Systems",
+    "customer_id": "cst_026",
+    "customer_name": "Morris-Garcia",
+    "contract_id": "cnt_0011",
+    "issue_date": "2026-01-01",
+    "expected_delivery_date": "2026-01-15",
+    "currency": "GBP",
+    "tax_rate": 0.08,
+    "subtotal": 966.08,
+    "tax_amount": 77.29,
+    "total_amount": 1043.37,
+    "items": [
+      {
+        "description": "AI Document Extraction API Tier",
+        "quantity": 1,
+        "unit_price": 966.08,
+        "tax_rate": 0.08,
+        "line_total": 966.08
+      }
+    ],
+    "status": "Open",
+    "is_synthetic": true
+  },
+  {
+    "id": "po_0012",
+    "po_number": "PO-2026-0012",
+    "vendor_id": "vnd_003",
+    "vendor_name": "Wolfe LLC Systems",
+    "customer_id": "cst_028",
+    "customer_name": "Brown-Stone",
+    "contract_id": "cnt_0012",
+    "issue_date": "2026-04-06",
+    "expected_delivery_date": "2026-04-20",
+    "currency": "GBP",
+    "tax_rate": 0.08,
+    "subtotal": 15854.93,
+    "tax_amount": 1268.39,
+    "total_amount": 17123.32,
+    "items": [
+      {
+        "description": "Enterprise Cloud Platform License",
+        "quantity": 4,
+        "unit_price": 1346.18,
+        "tax_rate": 0.08,
+        "line_total": 5384.72
+      },
+      {
+        "description": "Annual SLA Priority Support",
+        "quantity": 3,
+        "unit_price": 3490.07,
+        "tax_rate": 0.08,
+        "line_total": 10470.21
+      }
+    ],
+    "status": "Open",
+    "is_synthetic": true
+  },
+  {
+    "id": "po_0013",
+    "po_number": "PO-2026-0013",
+    "vendor_id": "vnd_015",
+    "vendor_name": "Baker PLC Solutions",
+    "customer_id": "cst_008",
+    "customer_name": "Hernandez, Thompson and Boyd",
+    "contract_id": "cnt_0013",
+    "issue_date": "2026-11-24",
+    "expected_delivery_date": "2026-12-08",
+    "currency": "USD",
+    "tax_rate": 0.08,
+    "subtotal": 41996.96,
+    "tax_amount": 3359.76,
+    "total_amount": 45356.72,
+    "items": [
+      {
+        "description": "Annual SLA Priority Support",
+        "quantity": 10,
+        "unit_price": 3799.49,
+        "tax_rate": 0.08,
+        "line_total": 37994.9
+      },
+      {
+        "description": "Data Warehouse Connector Add-On",
+        "quantity": 3,
+        "unit_price": 672.81,
+        "tax_rate": 0.08,
+        "line_total": 2018.43
+      },
+      {
+        "description": "Dedicated Engineering Support Hours",
+        "quantity": 11,
+        "unit_price": 180.33,
+        "tax_rate": 0.08,
+        "line_total": 1983.63
+      }
+    ],
+    "status": "Open",
+    "is_synthetic": true
+  },
+  {
+    "id": "po_0014",
+    "po_number": "PO-2026-0014",
+    "vendor_id": "vnd_050",
+    "vendor_name": "Robinson-Graham Solutions",
+    "customer_id": "cst_009",
+    "customer_name": "Christian-Rivas",
+    "contract_id": "cnt_0014",
+    "issue_date": "2026-06-18",
+    "expected_delivery_date": "2026-07-02",
+    "currency": "USD",
+    "tax_rate": 0.08,
+    "subtotal": 27083.84,
+    "tax_amount": 2166.71,
+    "total_amount": 29250.55,
+    "items": [
+      {
+        "description": "Dedicated Engineering Support Hours",
+        "quantity": 12,
+        "unit_price": 193.56,
+        "tax_rate": 0.08,
+        "line_total": 2322.72
+      },
+      {
+        "description": "Managed Security & Compliance Audit",
+        "quantity": 8,
+        "unit_price": 2426.82,
+        "tax_rate": 0.08,
+        "line_total": 19414.56
+      },
+      {
+        "description": "Enterprise Cloud Platform License",
+        "quantity": 4,
+        "unit_price": 1336.64,
+        "tax_rate": 0.08,
+        "line_total": 5346.56
+      }
+    ],
+    "status": "Open",
+    "is_synthetic": true
+  },
+  {
+    "id": "po_0015",
+    "po_number": "PO-2026-0015",
+    "vendor_id": "vnd_008",
+    "vendor_name": "Adams-Clark Tech",
+    "customer_id": "cst_029",
+    "customer_name": "Kim-Wolfe",
+    "contract_id": "cnt_0015",
+    "issue_date": "2025-07-11",
+    "expected_delivery_date": "2025-07-25",
+    "currency": "EUR",
+    "tax_rate": 0.08,
+    "subtotal": 59336.18,
+    "tax_amount": 4746.89,
+    "total_amount": 64083.07,
+    "items": [
+      {
+        "description": "Managed Security & Compliance Audit",
+        "quantity": 1,
+        "unit_price": 2398.88,
+        "tax_rate": 0.08,
+        "line_total": 2398.88
+      },
+      {
+        "description": "Data Warehouse Connector Add-On",
+        "quantity": 4,
+        "unit_price": 685.23,
+        "tax_rate": 0.08,
+        "line_total": 2740.92
+      },
+      {
+        "description": "Annual SLA Priority Support",
+        "quantity": 14,
+        "unit_price": 3871.17,
+        "tax_rate": 0.08,
+        "line_total": 54196.38
+      }
+    ],
+    "status": "Open",
+    "is_synthetic": true
+  },
+  {
+    "id": "po_0016",
+    "po_number": "PO-2026-0016",
+    "vendor_id": "vnd_039",
+    "vendor_name": "Mccullough, Hunter and Estrada Systems",
+    "customer_id": "cst_014",
+    "customer_name": "Robinson Group",
+    "contract_id": "cnt_0016",
+    "issue_date": "2026-05-26",
+    "expected_delivery_date": "2026-06-09",
+    "currency": "GBP",
+    "tax_rate": 0.08,
+    "subtotal": 19927.28,
+    "tax_amount": 1594.18,
+    "total_amount": 21521.46,
+    "items": [
+      {
+        "description": "AI Document Extraction API Tier",
+        "quantity": 1,
+        "unit_price": 932.19,
+        "tax_rate": 0.08,
+        "line_total": 932.19
+      },
+      {
+        "description": "Data Warehouse Connector Add-On",
+        "quantity": 4,
+        "unit_price": 688.32,
+        "tax_rate": 0.08,
+        "line_total": 2753.28
+      },
+      {
+        "description": "Enterprise Cloud Platform License",
+        "quantity": 13,
+        "unit_price": 1249.37,
+        "tax_rate": 0.08,
+        "line_total": 16241.81
+      }
+    ],
+    "status": "Open",
+    "is_synthetic": true
+  },
+  {
+    "id": "po_0017",
+    "po_number": "PO-2026-0017",
+    "vendor_id": "vnd_037",
+    "vendor_name": "Carlson LLC Systems",
+    "customer_id": "cst_007",
+    "customer_name": "Hunter LLC",
+    "contract_id": "cnt_0017",
+    "issue_date": "2026-07-10",
+    "expected_delivery_date": "2026-07-24",
+    "currency": "GBP",
+    "tax_rate": 0.08,
+    "subtotal": 68427.78,
+    "tax_amount": 5474.22,
+    "total_amount": 73902.0,
+    "items": [
+      {
+        "description": "AI Document Extraction API Tier",
+        "quantity": 14,
+        "unit_price": 949.81,
+        "tax_rate": 0.08,
+        "line_total": 13297.34
+      },
+      {
+        "description": "Data Warehouse Connector Add-On",
+        "quantity": 6,
+        "unit_price": 656.16,
+        "tax_rate": 0.08,
+        "line_total": 3936.96
+      },
+      {
+        "description": "Annual SLA Priority Support",
+        "quantity": 13,
+        "unit_price": 3937.96,
+        "tax_rate": 0.08,
+        "line_total": 51193.48
+      }
+    ],
+    "status": "Open",
+    "is_synthetic": true
+  },
+  {
+    "id": "po_0018",
+    "po_number": "PO-2026-0018",
+    "vendor_id": "vnd_005",
+    "vendor_name": "Lee, Jones and Stanley Services",
+    "customer_id": "cst_022",
+    "customer_name": "Serrano-Jones",
+    "contract_id": "cnt_0018",
+    "issue_date": "2025-07-30",
+    "expected_delivery_date": "2025-08-13",
+    "currency": "USD",
+    "tax_rate": 0.08,
+    "subtotal": 17102.91,
+    "tax_amount": 1368.23,
+    "total_amount": 18471.14,
+    "items": [
+      {
+        "description": "AI Document Extraction API Tier",
+        "quantity": 9,
+        "unit_price": 818.26,
+        "tax_rate": 0.08,
+        "line_total": 7364.34
+      },
+      {
+        "description": "Annual SLA Priority Support",
+        "quantity": 3,
+        "unit_price": 3246.19,
+        "tax_rate": 0.08,
+        "line_total": 9738.57
+      }
+    ],
+    "status": "Open",
+    "is_synthetic": true
+  },
+  {
+    "id": "po_0019",
+    "po_number": "PO-2026-0019",
+    "vendor_id": "vnd_020",
+    "vendor_name": "White-Ford Solutions",
+    "customer_id": "cst_017",
+    "customer_name": "Everett-Woods",
+    "contract_id": "cnt_0019",
+    "issue_date": "2026-06-09",
+    "expected_delivery_date": "2026-06-23",
+    "currency": "GBP",
+    "tax_rate": 0.08,
+    "subtotal": 7902.0,
+    "tax_amount": 632.16,
+    "total_amount": 8534.16,
+    "items": [
+      {
+        "description": "Enterprise Cloud Platform License",
+        "quantity": 6,
+        "unit_price": 1317.0,
+        "tax_rate": 0.08,
+        "line_total": 7902.0
+      }
+    ],
+    "status": "Open",
+    "is_synthetic": true
+  },
+  {
+    "id": "po_0020",
+    "po_number": "PO-2026-0020",
+    "vendor_id": "vnd_013",
+    "vendor_name": "Sellers, George and Burns Tech",
+    "customer_id": "cst_014",
+    "customer_name": "Robinson Group",
+    "contract_id": "cnt_0020",
+    "issue_date": "2025-12-23",
+    "expected_delivery_date": "2026-01-06",
+    "currency": "USD",
+    "tax_rate": 0.08,
+    "subtotal": 27279.58,
+    "tax_amount": 2182.37,
+    "total_amount": 29461.95,
+    "items": [
+      {
+        "description": "Managed Security & Compliance Audit",
+        "quantity": 5,
+        "unit_price": 2191.44,
+        "tax_rate": 0.08,
+        "line_total": 10957.2
+      },
+      {
+        "description": "Enterprise Cloud Platform License",
+        "quantity": 12,
+        "unit_price": 1206.29,
+        "tax_rate": 0.08,
+        "line_total": 14475.48
+      },
+      {
+        "description": "AI Document Extraction API Tier",
+        "quantity": 2,
+        "unit_price": 923.45,
+        "tax_rate": 0.08,
+        "line_total": 1846.9
+      }
+    ],
+    "status": "Open",
+    "is_synthetic": true
+  },
+  {
+    "id": "po_0021",
+    "po_number": "PO-2026-0021",
+    "vendor_id": "vnd_001",
+    "vendor_name": "Rodriguez, Figueroa and Sanchez Systems",
+    "customer_id": "cst_010",
+    "customer_name": "Snyder LLC",
+    "contract_id": "cnt_0021",
+    "issue_date": "2026-07-20",
+    "expected_delivery_date": "2026-08-03",
+    "currency": "USD",
+    "tax_rate": 0.08,
+    "subtotal": 27413.37,
+    "tax_amount": 2193.07,
+    "total_amount": 29606.44,
+    "items": [
+      {
+        "description": "Managed Security & Compliance Audit",
+        "quantity": 10,
+        "unit_price": 2225.43,
+        "tax_rate": 0.08,
+        "line_total": 22254.3
+      },
+      {
+        "description": "Data Warehouse Connector Add-On",
+        "quantity": 9,
+        "unit_price": 573.23,
+        "tax_rate": 0.08,
+        "line_total": 5159.07
+      }
+    ],
+    "status": "Open",
+    "is_synthetic": true
+  },
+  {
+    "id": "po_0022",
+    "po_number": "PO-2026-0022",
+    "vendor_id": "vnd_029",
+    "vendor_name": "Nelson PLC Tech",
+    "customer_id": "cst_022",
+    "customer_name": "Serrano-Jones",
+    "contract_id": "cnt_0022",
+    "issue_date": "2026-09-04",
+    "expected_delivery_date": "2026-09-18",
+    "currency": "GBP",
+    "tax_rate": 0.08,
+    "subtotal": 51287.08,
+    "tax_amount": 4102.97,
+    "total_amount": 55390.05,
+    "items": [
+      {
+        "description": "Annual SLA Priority Support",
+        "quantity": 13,
+        "unit_price": 3945.16,
+        "tax_rate": 0.08,
+        "line_total": 51287.08
+      }
+    ],
+    "status": "Open",
+    "is_synthetic": true
+  },
+  {
+    "id": "po_0023",
+    "po_number": "PO-2026-0023",
+    "vendor_id": "vnd_019",
+    "vendor_name": "Valdez, Lucas and Brown Services",
+    "customer_id": "cst_017",
+    "customer_name": "Everett-Woods",
+    "contract_id": "cnt_0023",
+    "issue_date": "2026-01-20",
+    "expected_delivery_date": "2026-02-03",
+    "currency": "USD",
+    "tax_rate": 0.08,
+    "subtotal": 17726.56,
+    "tax_amount": 1418.12,
+    "total_amount": 19144.68,
+    "items": [
+      {
+        "description": "Managed Security & Compliance Audit",
+        "quantity": 1,
+        "unit_price": 2759.15,
+        "tax_rate": 0.08,
+        "line_total": 2759.15
+      },
+      {
+        "description": "Dedicated Engineering Support Hours",
+        "quantity": 14,
+        "unit_price": 195.08,
+        "tax_rate": 0.08,
+        "line_total": 2731.12
+      },
+      {
+        "description": "Enterprise Cloud Platform License",
+        "quantity": 11,
+        "unit_price": 1112.39,
+        "tax_rate": 0.08,
+        "line_total": 12236.29
+      }
+    ],
+    "status": "Open",
+    "is_synthetic": true
+  },
+  {
+    "id": "po_0024",
+    "po_number": "PO-2026-0024",
+    "vendor_id": "vnd_015",
+    "vendor_name": "Baker PLC Solutions",
+    "customer_id": "cst_026",
+    "customer_name": "Morris-Garcia",
+    "contract_id": "cnt_0024",
+    "issue_date": "2026-09-01",
+    "expected_delivery_date": "2026-09-15",
+    "currency": "USD",
+    "tax_rate": 0.08,
+    "subtotal": 7574.94,
+    "tax_amount": 606.0,
+    "total_amount": 8180.94,
+    "items": [
+      {
+        "description": "Enterprise Cloud Platform License",
+        "quantity": 6,
+        "unit_price": 1262.49,
+        "tax_rate": 0.08,
+        "line_total": 7574.94
+      }
+    ],
+    "status": "Open",
+    "is_synthetic": true
+  },
+  {
+    "id": "po_0025",
+    "po_number": "PO-2026-0025",
+    "vendor_id": "vnd_050",
+    "vendor_name": "Robinson-Graham Solutions",
+    "customer_id": "cst_003",
+    "customer_name": "Cooke LLC",
+    "contract_id": "cnt_0025",
+    "issue_date": "2026-03-29",
+    "expected_delivery_date": "2026-04-12",
+    "currency": "USD",
+    "tax_rate": 0.08,
+    "subtotal": 25398.5,
+    "tax_amount": 2031.88,
+    "total_amount": 27430.38,
+    "items": [
+      {
+        "description": "Managed Security & Compliance Audit",
+        "quantity": 10,
+        "unit_price": 2539.85,
+        "tax_rate": 0.08,
+        "line_total": 25398.5
+      }
+    ],
+    "status": "Open",
+    "is_synthetic": true
+  },
+  {
+    "id": "po_0026",
+    "po_number": "PO-2026-0026",
+    "vendor_id": "vnd_016",
+    "vendor_name": "Lam-Hayes Labs",
+    "customer_id": "cst_005",
+    "customer_name": "Oconnell Inc",
+    "contract_id": "cnt_0026",
+    "issue_date": "2026-01-17",
+    "expected_delivery_date": "2026-01-31",
+    "currency": "USD",
+    "tax_rate": 0.08,
+    "subtotal": 59970.27,
+    "tax_amount": 4797.62,
+    "total_amount": 64767.89,
+    "items": [
+      {
+        "description": "Managed Security & Compliance Audit",
+        "quantity": 8,
+        "unit_price": 2463.33,
+        "tax_rate": 0.08,
+        "line_total": 19706.64
+      },
+      {
+        "description": "Dedicated Engineering Support Hours",
+        "quantity": 7,
+        "unit_price": 180.33,
+        "tax_rate": 0.08,
+        "line_total": 1262.31
+      },
+      {
+        "description": "Annual SLA Priority Support",
+        "quantity": 12,
+        "unit_price": 3250.11,
+        "tax_rate": 0.08,
+        "line_total": 39001.32
+      }
+    ],
+    "status": "Open",
+    "is_synthetic": true
+  },
+  {
+    "id": "po_0027",
+    "po_number": "PO-2026-0027",
+    "vendor_id": "vnd_045",
+    "vendor_name": "Anderson-Marshall Solutions",
+    "customer_id": "cst_017",
+    "customer_name": "Everett-Woods",
+    "contract_id": "cnt_0027",
+    "issue_date": "2026-05-01",
+    "expected_delivery_date": "2026-05-15",
+    "currency": "USD",
+    "tax_rate": 0.08,
+    "subtotal": 12804.34,
+    "tax_amount": 1024.35,
+    "total_amount": 13828.69,
+    "items": [
+      {
+        "description": "Data Warehouse Connector Add-On",
+        "quantity": 8,
+        "unit_price": 673.21,
+        "tax_rate": 0.08,
+        "line_total": 5385.68
+      },
+      {
+        "description": "AI Document Extraction API Tier",
+        "quantity": 7,
+        "unit_price": 837.02,
+        "tax_rate": 0.08,
+        "line_total": 5859.14
+      },
+      {
+        "description": "Dedicated Engineering Support Hours",
+        "quantity": 8,
+        "unit_price": 194.94,
+        "tax_rate": 0.08,
+        "line_total": 1559.52
+      }
+    ],
+    "status": "Open",
+    "is_synthetic": true
+  },
+  {
+    "id": "po_0028",
+    "po_number": "PO-2026-0028",
+    "vendor_id": "vnd_030",
+    "vendor_name": "Walters LLC Tech",
+    "customer_id": "cst_022",
+    "customer_name": "Serrano-Jones",
+    "contract_id": "cnt_0028",
+    "issue_date": "2026-02-21",
+    "expected_delivery_date": "2026-03-07",
+    "currency": "USD",
+    "tax_rate": 0.08,
+    "subtotal": 9783.5,
+    "tax_amount": 782.68,
+    "total_amount": 10566.18,
+    "items": [
+      {
+        "description": "Dedicated Engineering Support Hours",
+        "quantity": 11,
+        "unit_price": 187.93,
+        "tax_rate": 0.08,
+        "line_total": 2067.23
+      },
+      {
+        "description": "Managed Security & Compliance Audit",
+        "quantity": 3,
+        "unit_price": 2572.09,
+        "tax_rate": 0.08,
+        "line_total": 7716.27
+      }
+    ],
+    "status": "Open",
+    "is_synthetic": true
+  },
+  {
+    "id": "po_0029",
+    "po_number": "PO-2026-0029",
+    "vendor_id": "vnd_047",
+    "vendor_name": "Gonzales-Reeves Systems",
+    "customer_id": "cst_029",
+    "customer_name": "Kim-Wolfe",
+    "contract_id": "cnt_0029",
+    "issue_date": "2026-03-30",
+    "expected_delivery_date": "2026-04-13",
+    "currency": "GBP",
+    "tax_rate": 0.08,
+    "subtotal": 15478.54,
+    "tax_amount": 1238.28,
+    "total_amount": 16716.82,
+    "items": [
+      {
+        "description": "Enterprise Cloud Platform License",
+        "quantity": 14,
+        "unit_price": 1105.61,
+        "tax_rate": 0.08,
+        "line_total": 15478.54
+      }
+    ],
+    "status": "Open",
+    "is_synthetic": true
+  },
+  {
+    "id": "po_0030",
+    "po_number": "PO-2026-0030",
+    "vendor_id": "vnd_049",
+    "vendor_name": "James, Smith and Bell Services",
+    "customer_id": "cst_008",
+    "customer_name": "Hernandez, Thompson and Boyd",
+    "contract_id": "cnt_0030",
+    "issue_date": "2025-10-06",
+    "expected_delivery_date": "2025-10-20",
+    "currency": "USD",
+    "tax_rate": 0.08,
+    "subtotal": 41712.84,
+    "tax_amount": 3337.03,
+    "total_amount": 45049.87,
+    "items": [
+      {
+        "description": "Annual SLA Priority Support",
+        "quantity": 12,
+        "unit_price": 3476.07,
+        "tax_rate": 0.08,
+        "line_total": 41712.84
+      }
+    ],
+    "status": "Open",
+    "is_synthetic": true
+  },
+  {
+    "id": "po_0031",
+    "po_number": "PO-2026-0031",
+    "vendor_id": "vnd_018",
+    "vendor_name": "Kennedy, Mueller and Aguirre Solutions",
+    "customer_id": "cst_015",
+    "customer_name": "Ward LLC",
+    "contract_id": "cnt_0031",
+    "issue_date": "2026-10-13",
+    "expected_delivery_date": "2026-10-27",
+    "currency": "EUR",
+    "tax_rate": 0.08,
+    "subtotal": 47688.49,
+    "tax_amount": 3815.08,
+    "total_amount": 51503.57,
+    "items": [
+      {
+        "description": "Enterprise Cloud Platform License",
+        "quantity": 11,
+        "unit_price": 1116.67,
+        "tax_rate": 0.08,
+        "line_total": 12283.37
+      },
+      {
+        "description": "Data Warehouse Connector Add-On",
+        "quantity": 6,
+        "unit_price": 671.04,
+        "tax_rate": 0.08,
+        "line_total": 4026.24
+      },
+      {
+        "description": "Managed Security & Compliance Audit",
+        "quantity": 13,
+        "unit_price": 2413.76,
+        "tax_rate": 0.08,
+        "line_total": 31378.88
+      }
+    ],
+    "status": "Open",
+    "is_synthetic": true
+  },
+  {
+    "id": "po_0032",
+    "po_number": "PO-2026-0032",
+    "vendor_id": "vnd_006",
+    "vendor_name": "Wood and Sons Services",
+    "customer_id": "cst_005",
+    "customer_name": "Oconnell Inc",
+    "contract_id": "cnt_0032",
+    "issue_date": "2026-08-31",
+    "expected_delivery_date": "2026-09-14",
+    "currency": "USD",
+    "tax_rate": 0.08,
+    "subtotal": 23922.0,
+    "tax_amount": 1913.76,
+    "total_amount": 25835.76,
+    "items": [
+      {
+        "description": "Data Warehouse Connector Add-On",
+        "quantity": 6,
+        "unit_price": 555.54,
+        "tax_rate": 0.08,
+        "line_total": 3333.24
+      },
+      {
+        "description": "Managed Security & Compliance Audit",
+        "quantity": 9,
+        "unit_price": 2287.64,
+        "tax_rate": 0.08,
+        "line_total": 20588.76
+      }
+    ],
+    "status": "Open",
+    "is_synthetic": true
+  },
+  {
+    "id": "po_0033",
+    "po_number": "PO-2026-0033",
+    "vendor_id": "vnd_027",
+    "vendor_name": "Mahoney Inc Systems",
+    "customer_id": "cst_011",
+    "customer_name": "Smith, Vaughan and Miller",
+    "contract_id": "cnt_0033",
+    "issue_date": "2026-03-23",
+    "expected_delivery_date": "2026-04-06",
+    "currency": "GBP",
+    "tax_rate": 0.08,
+    "subtotal": 12354.66,
+    "tax_amount": 988.37,
+    "total_amount": 13343.03,
+    "items": [
+      {
+        "description": "AI Document Extraction API Tier",
+        "quantity": 6,
+        "unit_price": 944.64,
+        "tax_rate": 0.08,
+        "line_total": 5667.84
+      },
+      {
+        "description": "Enterprise Cloud Platform License",
+        "quantity": 6,
+        "unit_price": 1114.47,
+        "tax_rate": 0.08,
+        "line_total": 6686.82
+      }
+    ],
+    "status": "Open",
+    "is_synthetic": true
+  },
+  {
+    "id": "po_0034",
+    "po_number": "PO-2026-0034",
+    "vendor_id": "vnd_050",
+    "vendor_name": "Robinson-Graham Solutions",
+    "customer_id": "cst_019",
+    "customer_name": "Dalton-Branch",
+    "contract_id": "cnt_0034",
+    "issue_date": "2025-08-03",
+    "expected_delivery_date": "2025-08-17",
+    "currency": "USD",
+    "tax_rate": 0.08,
+    "subtotal": 13688.76,
+    "tax_amount": 1095.1,
+    "total_amount": 14783.86,
+    "items": [
+      {
+        "description": "AI Document Extraction API Tier",
+        "quantity": 10,
+        "unit_price": 962.43,
+        "tax_rate": 0.08,
+        "line_total": 9624.3
+      },
+      {
+        "description": "Dedicated Engineering Support Hours",
+        "quantity": 14,
+        "unit_price": 209.31,
+        "tax_rate": 0.08,
+        "line_total": 2930.34
+      },
+      {
+        "description": "Enterprise Cloud Platform License",
+        "quantity": 1,
+        "unit_price": 1134.12,
+        "tax_rate": 0.08,
+        "line_total": 1134.12
+      }
+    ],
+    "status": "Open",
+    "is_synthetic": true
+  },
+  {
+    "id": "po_0035",
+    "po_number": "PO-2026-0035",
+    "vendor_id": "vnd_023",
+    "vendor_name": "Phillips Inc Solutions",
+    "customer_id": "cst_010",
+    "customer_name": "Snyder LLC",
+    "contract_id": "cnt_0035",
+    "issue_date": "2025-12-07",
+    "expected_delivery_date": "2025-12-21",
+    "currency": "EUR",
+    "tax_rate": 0.08,
+    "subtotal": 13205.43,
+    "tax_amount": 1056.43,
+    "total_amount": 14261.86,
+    "items": [
+      {
+        "description": "Managed Security & Compliance Audit",
+        "quantity": 1,
+        "unit_price": 2268.84,
+        "tax_rate": 0.08,
+        "line_total": 2268.84
+      },
+      {
+        "description": "Annual SLA Priority Support",
+        "quantity": 3,
+        "unit_price": 3645.53,
+        "tax_rate": 0.08,
+        "line_total": 10936.59
+      }
+    ],
+    "status": "Open",
+    "is_synthetic": true
+  },
+  {
+    "id": "po_0036",
+    "po_number": "PO-2026-0036",
+    "vendor_id": "vnd_018",
+    "vendor_name": "Kennedy, Mueller and Aguirre Solutions",
+    "customer_id": "cst_014",
+    "customer_name": "Robinson Group",
+    "contract_id": "cnt_0036",
+    "issue_date": "2026-04-04",
+    "expected_delivery_date": "2026-04-18",
+    "currency": "EUR",
+    "tax_rate": 0.08,
+    "subtotal": 10794.6,
+    "tax_amount": 863.57,
+    "total_amount": 11658.17,
+    "items": [
+      {
+        "description": "AI Document Extraction API Tier",
+        "quantity": 12,
+        "unit_price": 899.55,
+        "tax_rate": 0.08,
+        "line_total": 10794.6
+      }
+    ],
+    "status": "Open",
+    "is_synthetic": true
+  },
+  {
+    "id": "po_0037",
+    "po_number": "PO-2026-0037",
+    "vendor_id": "vnd_030",
+    "vendor_name": "Walters LLC Tech",
+    "customer_id": "cst_030",
+    "customer_name": "Tran Inc",
+    "contract_id": "cnt_0037",
+    "issue_date": "2026-09-10",
+    "expected_delivery_date": "2026-09-24",
+    "currency": "USD",
+    "tax_rate": 0.08,
+    "subtotal": 30044.16,
+    "tax_amount": 2403.53,
+    "total_amount": 32447.69,
+    "items": [
+      {
+        "description": "Annual SLA Priority Support",
+        "quantity": 9,
+        "unit_price": 3338.24,
+        "tax_rate": 0.08,
+        "line_total": 30044.16
+      }
+    ],
+    "status": "Open",
+    "is_synthetic": true
+  },
+  {
+    "id": "po_0038",
+    "po_number": "PO-2026-0038",
+    "vendor_id": "vnd_028",
+    "vendor_name": "Contreras PLC Systems",
+    "customer_id": "cst_005",
+    "customer_name": "Oconnell Inc",
+    "contract_id": "cnt_0038",
+    "issue_date": "2025-09-22",
+    "expected_delivery_date": "2025-10-06",
+    "currency": "USD",
+    "tax_rate": 0.08,
+    "subtotal": 19662.36,
+    "tax_amount": 1572.99,
+    "total_amount": 21235.35,
+    "items": [
+      {
+        "description": "Managed Security & Compliance Audit",
+        "quantity": 6,
+        "unit_price": 2346.98,
+        "tax_rate": 0.08,
+        "line_total": 14081.88
+      },
+      {
+        "description": "AI Document Extraction API Tier",
+        "quantity": 6,
+        "unit_price": 930.08,
+        "tax_rate": 0.08,
+        "line_total": 5580.48
+      }
+    ],
+    "status": "Open",
+    "is_synthetic": true
+  },
+  {
+    "id": "po_0039",
+    "po_number": "PO-2026-0039",
+    "vendor_id": "vnd_030",
+    "vendor_name": "Walters LLC Tech",
+    "customer_id": "cst_011",
+    "customer_name": "Smith, Vaughan and Miller",
+    "contract_id": "cnt_0039",
+    "issue_date": "2026-06-30",
+    "expected_delivery_date": "2026-07-14",
+    "currency": "USD",
+    "tax_rate": 0.08,
+    "subtotal": 11954.51,
+    "tax_amount": 956.36,
+    "total_amount": 12910.87,
+    "items": [
+      {
+        "description": "Enterprise Cloud Platform License",
+        "quantity": 3,
+        "unit_price": 1306.33,
+        "tax_rate": 0.08,
+        "line_total": 3918.99
+      },
+      {
+        "description": "Annual SLA Priority Support",
+        "quantity": 1,
+        "unit_price": 3739.72,
+        "tax_rate": 0.08,
+        "line_total": 3739.72
+      },
+      {
+        "description": "AI Document Extraction API Tier",
+        "quantity": 5,
+        "unit_price": 859.16,
+        "tax_rate": 0.08,
+        "line_total": 4295.8
+      }
+    ],
+    "status": "Open",
+    "is_synthetic": true
+  },
+  {
+    "id": "po_0040",
+    "po_number": "PO-2026-0040",
+    "vendor_id": "vnd_006",
+    "vendor_name": "Wood and Sons Services",
+    "customer_id": "cst_016",
+    "customer_name": "Raymond, Little and Mullins",
+    "contract_id": "cnt_0040",
+    "issue_date": "2026-12-01",
+    "expected_delivery_date": "2026-12-15",
+    "currency": "USD",
+    "tax_rate": 0.08,
+    "subtotal": 6673.1,
+    "tax_amount": 533.85,
+    "total_amount": 7206.95,
+    "items": [
+      {
+        "description": "Data Warehouse Connector Add-On",
+        "quantity": 7,
+        "unit_price": 580.98,
+        "tax_rate": 0.08,
+        "line_total": 4066.86
+      },
+      {
+        "description": "Dedicated Engineering Support Hours",
+        "quantity": 13,
+        "unit_price": 200.48,
+        "tax_rate": 0.08,
+        "line_total": 2606.24
+      }
+    ],
+    "status": "Open",
+    "is_synthetic": true
+  },
+  {
+    "id": "po_0041",
+    "po_number": "PO-2026-0041",
+    "vendor_id": "vnd_005",
+    "vendor_name": "Lee, Jones and Stanley Services",
+    "customer_id": "cst_025",
+    "customer_name": "Stone-Ramos",
+    "contract_id": "cnt_0041",
+    "issue_date": "2025-08-02",
+    "expected_delivery_date": "2025-08-16",
+    "currency": "USD",
+    "tax_rate": 0.08,
+    "subtotal": 33928.33,
+    "tax_amount": 2714.27,
+    "total_amount": 36642.6,
+    "items": [
+      {
+        "description": "Enterprise Cloud Platform License",
+        "quantity": 11,
+        "unit_price": 1283.55,
+        "tax_rate": 0.08,
+        "line_total": 14119.05
+      },
+      {
+        "description": "Managed Security & Compliance Audit",
+        "quantity": 8,
+        "unit_price": 2476.16,
+        "tax_rate": 0.08,
+        "line_total": 19809.28
+      }
+    ],
+    "status": "Open",
+    "is_synthetic": true
+  },
+  {
+    "id": "po_0042",
+    "po_number": "PO-2026-0042",
+    "vendor_id": "vnd_002",
+    "vendor_name": "Wagner Inc Solutions",
+    "customer_id": "cst_020",
+    "customer_name": "Miller, Allen and Arnold",
+    "contract_id": "cnt_0042",
+    "issue_date": "2026-09-15",
+    "expected_delivery_date": "2026-09-29",
+    "currency": "USD",
+    "tax_rate": 0.08,
+    "subtotal": 6819.33,
+    "tax_amount": 545.55,
+    "total_amount": 7364.88,
+    "items": [
+      {
+        "description": "AI Document Extraction API Tier",
+        "quantity": 7,
+        "unit_price": 974.19,
+        "tax_rate": 0.08,
+        "line_total": 6819.33
+      }
+    ],
+    "status": "Open",
+    "is_synthetic": true
+  },
+  {
+    "id": "po_0043",
+    "po_number": "PO-2026-0043",
+    "vendor_id": "vnd_014",
+    "vendor_name": "Miller Group Tech",
+    "customer_id": "cst_015",
+    "customer_name": "Ward LLC",
+    "contract_id": "cnt_0043",
+    "issue_date": "2025-11-23",
+    "expected_delivery_date": "2025-12-07",
+    "currency": "GBP",
+    "tax_rate": 0.08,
+    "subtotal": 4829.4,
+    "tax_amount": 386.35,
+    "total_amount": 5215.75,
+    "items": [
+      {
+        "description": "AI Document Extraction API Tier",
+        "quantity": 5,
+        "unit_price": 965.88,
+        "tax_rate": 0.08,
+        "line_total": 4829.4
+      }
+    ],
+    "status": "Open",
+    "is_synthetic": true
+  },
+  {
+    "id": "po_0044",
+    "po_number": "PO-2026-0044",
+    "vendor_id": "vnd_011",
+    "vendor_name": "Dyer, Potter and Mack Systems",
+    "customer_id": "cst_010",
+    "customer_name": "Snyder LLC",
+    "contract_id": "cnt_0044",
+    "issue_date": "2026-09-27",
+    "expected_delivery_date": "2026-10-11",
+    "currency": "USD",
+    "tax_rate": 0.08,
+    "subtotal": 46651.12,
+    "tax_amount": 3732.09,
+    "total_amount": 50383.21,
+    "items": [
+      {
+        "description": "Managed Security & Compliance Audit",
+        "quantity": 2,
+        "unit_price": 2164.64,
+        "tax_rate": 0.08,
+        "line_total": 4329.28
+      },
+      {
+        "description": "Annual SLA Priority Support",
+        "quantity": 12,
+        "unit_price": 3526.82,
+        "tax_rate": 0.08,
+        "line_total": 42321.84
+      }
+    ],
+    "status": "Open",
+    "is_synthetic": true
+  },
+  {
+    "id": "po_0045",
+    "po_number": "PO-2026-0045",
+    "vendor_id": "vnd_046",
+    "vendor_name": "Manning Group Services",
+    "customer_id": "cst_007",
+    "customer_name": "Hunter LLC",
+    "contract_id": "cnt_0045",
+    "issue_date": "2026-10-14",
+    "expected_delivery_date": "2026-10-28",
+    "currency": "USD",
+    "tax_rate": 0.08,
+    "subtotal": 15913.81,
+    "tax_amount": 1273.1,
+    "total_amount": 17186.91,
+    "items": [
+      {
+        "description": "Data Warehouse Connector Add-On",
+        "quantity": 9,
+        "unit_price": 623.81,
+        "tax_rate": 0.08,
+        "line_total": 5614.29
+      },
+      {
+        "description": "AI Document Extraction API Tier",
+        "quantity": 11,
+        "unit_price": 936.32,
+        "tax_rate": 0.08,
+        "line_total": 10299.52
+      }
+    ],
+    "status": "Open",
+    "is_synthetic": true
+  },
+  {
+    "id": "po_0046",
+    "po_number": "PO-2026-0046",
+    "vendor_id": "vnd_039",
+    "vendor_name": "Mccullough, Hunter and Estrada Systems",
+    "customer_id": "cst_026",
+    "customer_name": "Morris-Garcia",
+    "contract_id": "cnt_0046",
+    "issue_date": "2026-09-17",
+    "expected_delivery_date": "2026-10-01",
+    "currency": "GBP",
+    "tax_rate": 0.08,
+    "subtotal": 38715.2,
+    "tax_amount": 3097.22,
+    "total_amount": 41812.42,
+    "items": [
+      {
+        "description": "Annual SLA Priority Support",
+        "quantity": 7,
+        "unit_price": 3166.4,
+        "tax_rate": 0.08,
+        "line_total": 22164.8
+      },
+      {
+        "description": "Enterprise Cloud Platform License",
+        "quantity": 15,
+        "unit_price": 1103.36,
+        "tax_rate": 0.08,
+        "line_total": 16550.4
+      }
+    ],
+    "status": "Open",
+    "is_synthetic": true
+  },
+  {
+    "id": "po_0047",
+    "po_number": "PO-2026-0047",
+    "vendor_id": "vnd_005",
+    "vendor_name": "Lee, Jones and Stanley Services",
+    "customer_id": "cst_017",
+    "customer_name": "Everett-Woods",
+    "contract_id": "cnt_0047",
+    "issue_date": "2026-01-06",
+    "expected_delivery_date": "2026-01-20",
+    "currency": "USD",
+    "tax_rate": 0.08,
+    "subtotal": 9262.34,
+    "tax_amount": 740.99,
+    "total_amount": 10003.33,
+    "items": [
+      {
+        "description": "Dedicated Engineering Support Hours",
+        "quantity": 12,
+        "unit_price": 206.71,
+        "tax_rate": 0.08,
+        "line_total": 2480.52
+      },
+      {
+        "description": "Data Warehouse Connector Add-On",
+        "quantity": 5,
+        "unit_price": 557.28,
+        "tax_rate": 0.08,
+        "line_total": 2786.4
+      },
+      {
+        "description": "Annual SLA Priority Support",
+        "quantity": 1,
+        "unit_price": 3995.42,
+        "tax_rate": 0.08,
+        "line_total": 3995.42
+      }
+    ],
+    "status": "Open",
+    "is_synthetic": true
+  },
+  {
+    "id": "po_0048",
+    "po_number": "PO-2026-0048",
+    "vendor_id": "vnd_024",
+    "vendor_name": "Miller, Lopez and Larson Services",
+    "customer_id": "cst_021",
+    "customer_name": "Heath, Jones and Hall",
+    "contract_id": "cnt_0048",
+    "issue_date": "2025-08-24",
+    "expected_delivery_date": "2025-09-07",
+    "currency": "GBP",
+    "tax_rate": 0.08,
+    "subtotal": 19862.66,
+    "tax_amount": 1589.01,
+    "total_amount": 21451.67,
+    "items": [
+      {
+        "description": "Dedicated Engineering Support Hours",
+        "quantity": 7,
+        "unit_price": 216.67,
+        "tax_rate": 0.08,
+        "line_total": 1516.69
+      },
+      {
+        "description": "Managed Security & Compliance Audit",
+        "quantity": 4,
+        "unit_price": 2421.41,
+        "tax_rate": 0.08,
+        "line_total": 9685.64
+      },
+      {
+        "description": "Enterprise Cloud Platform License",
+        "quantity": 7,
+        "unit_price": 1237.19,
+        "tax_rate": 0.08,
+        "line_total": 8660.33
+      }
+    ],
+    "status": "Open",
+    "is_synthetic": true
+  },
+  {
+    "id": "po_0049",
+    "po_number": "PO-2026-0049",
+    "vendor_id": "vnd_035",
+    "vendor_name": "Hoover-Savage Solutions",
+    "customer_id": "cst_025",
+    "customer_name": "Stone-Ramos",
+    "contract_id": "cnt_0049",
+    "issue_date": "2026-04-05",
+    "expected_delivery_date": "2026-04-19",
+    "currency": "EUR",
+    "tax_rate": 0.08,
+    "subtotal": 20383.25,
+    "tax_amount": 1630.66,
+    "total_amount": 22013.91,
+    "items": [
+      {
+        "description": "Annual SLA Priority Support",
+        "quantity": 4,
+        "unit_price": 3441.44,
+        "tax_rate": 0.08,
+        "line_total": 13765.76
+      },
+      {
+        "description": "Managed Security & Compliance Audit",
+        "quantity": 3,
+        "unit_price": 2205.83,
+        "tax_rate": 0.08,
+        "line_total": 6617.49
+      }
+    ],
+    "status": "Open",
+    "is_synthetic": true
+  },
+  {
+    "id": "po_0050",
+    "po_number": "PO-2026-0050",
+    "vendor_id": "vnd_016",
+    "vendor_name": "Lam-Hayes Labs",
+    "customer_id": "cst_027",
+    "customer_name": "Gibson LLC",
+    "contract_id": "cnt_0050",
+    "issue_date": "2025-09-01",
+    "expected_delivery_date": "2025-09-15",
+    "currency": "USD",
+    "tax_rate": 0.08,
+    "subtotal": 5121.81,
+    "tax_amount": 409.74,
+    "total_amount": 5531.55,
+    "items": [
+      {
+        "description": "Data Warehouse Connector Add-On",
+        "quantity": 9,
+        "unit_price": 569.09,
+        "tax_rate": 0.08,
+        "line_total": 5121.81
+      }
+    ],
+    "status": "Open",
+    "is_synthetic": true
+  },
+  {
+    "id": "po_0051",
+    "po_number": "PO-2026-0051",
+    "vendor_id": "vnd_037",
+    "vendor_name": "Carlson LLC Systems",
+    "customer_id": "cst_020",
+    "customer_name": "Miller, Allen and Arnold",
+    "contract_id": "cnt_0051",
+    "issue_date": "2025-12-28",
+    "expected_delivery_date": "2026-01-11",
+    "currency": "GBP",
+    "tax_rate": 0.08,
+    "subtotal": 16994.4,
+    "tax_amount": 1359.55,
+    "total_amount": 18353.95,
+    "items": [
+      {
+        "description": "Annual SLA Priority Support",
+        "quantity": 4,
+        "unit_price": 3239.95,
+        "tax_rate": 0.08,
+        "line_total": 12959.8
+      },
+      {
+        "description": "AI Document Extraction API Tier",
+        "quantity": 5,
+        "unit_price": 806.92,
+        "tax_rate": 0.08,
+        "line_total": 4034.6
+      }
+    ],
+    "status": "Open",
+    "is_synthetic": true
+  },
+  {
+    "id": "po_0052",
+    "po_number": "PO-2026-0052",
+    "vendor_id": "vnd_014",
+    "vendor_name": "Miller Group Tech",
+    "customer_id": "cst_012",
+    "customer_name": "Mcguire-Davis",
+    "contract_id": "cnt_0052",
+    "issue_date": "2025-11-08",
+    "expected_delivery_date": "2025-11-22",
+    "currency": "GBP",
+    "tax_rate": 0.08,
+    "subtotal": 6610.0,
+    "tax_amount": 528.8,
+    "total_amount": 7138.8,
+    "items": [
+      {
+        "description": "Annual SLA Priority Support",
+        "quantity": 2,
+        "unit_price": 3305.0,
+        "tax_rate": 0.08,
+        "line_total": 6610.0
+      }
+    ],
+    "status": "Open",
+    "is_synthetic": true
+  },
+  {
+    "id": "po_0053",
+    "po_number": "PO-2026-0053",
+    "vendor_id": "vnd_034",
+    "vendor_name": "Moore-Haynes Labs",
+    "customer_id": "cst_007",
+    "customer_name": "Hunter LLC",
+    "contract_id": "cnt_0053",
+    "issue_date": "2026-11-10",
+    "expected_delivery_date": "2026-11-24",
+    "currency": "GBP",
+    "tax_rate": 0.08,
+    "subtotal": 10113.57,
+    "tax_amount": 809.09,
+    "total_amount": 10922.66,
+    "items": [
+      {
+        "description": "Dedicated Engineering Support Hours",
+        "quantity": 13,
+        "unit_price": 203.75,
+        "tax_rate": 0.08,
+        "line_total": 2648.75
+      },
+      {
+        "description": "Data Warehouse Connector Add-On",
+        "quantity": 11,
+        "unit_price": 678.62,
+        "tax_rate": 0.08,
+        "line_total": 7464.82
+      }
+    ],
+    "status": "Open",
+    "is_synthetic": true
+  },
+  {
+    "id": "po_0054",
+    "po_number": "PO-2026-0054",
+    "vendor_id": "vnd_042",
+    "vendor_name": "Davis-Crane Services",
+    "customer_id": "cst_023",
+    "customer_name": "Powell, Nelson and Fernandez",
+    "contract_id": "cnt_0054",
+    "issue_date": "2026-04-12",
+    "expected_delivery_date": "2026-04-26",
+    "currency": "EUR",
+    "tax_rate": 0.08,
+    "subtotal": 64252.94,
+    "tax_amount": 5140.24,
+    "total_amount": 69393.18,
+    "items": [
+      {
+        "description": "Annual SLA Priority Support",
+        "quantity": 14,
+        "unit_price": 3999.6,
+        "tax_rate": 0.08,
+        "line_total": 55994.4
+      },
+      {
+        "description": "Data Warehouse Connector Add-On",
+        "quantity": 6,
+        "unit_price": 562.64,
+        "tax_rate": 0.08,
+        "line_total": 3375.84
+      },
+      {
+        "description": "Managed Security & Compliance Audit",
+        "quantity": 2,
+        "unit_price": 2441.35,
+        "tax_rate": 0.08,
+        "line_total": 4882.7
+      }
+    ],
+    "status": "Open",
+    "is_synthetic": true
+  },
+  {
+    "id": "po_0055",
+    "po_number": "PO-2026-0055",
+    "vendor_id": "vnd_016",
+    "vendor_name": "Lam-Hayes Labs",
+    "customer_id": "cst_010",
+    "customer_name": "Snyder LLC",
+    "contract_id": "cnt_0055",
+    "issue_date": "2026-01-18",
+    "expected_delivery_date": "2026-02-01",
+    "currency": "USD",
+    "tax_rate": 0.08,
+    "subtotal": 3544.29,
+    "tax_amount": 283.54,
+    "total_amount": 3827.83,
+    "items": [
+      {
+        "description": "Managed Security & Compliance Audit",
+        "quantity": 1,
+        "unit_price": 2371.17,
+        "tax_rate": 0.08,
+        "line_total": 2371.17
+      },
+      {
+        "description": "Data Warehouse Connector Add-On",
+        "quantity": 2,
+        "unit_price": 586.56,
+        "tax_rate": 0.08,
+        "line_total": 1173.12
+      }
+    ],
+    "status": "Open",
+    "is_synthetic": true
+  },
+  {
+    "id": "po_0056",
+    "po_number": "PO-2026-0056",
+    "vendor_id": "vnd_048",
+    "vendor_name": "Lewis, Perry and Rivera Systems",
+    "customer_id": "cst_018",
+    "customer_name": "Mcknight Inc",
+    "contract_id": "cnt_0056",
+    "issue_date": "2026-06-25",
+    "expected_delivery_date": "2026-07-09",
+    "currency": "EUR",
+    "tax_rate": 0.08,
+    "subtotal": 7977.06,
+    "tax_amount": 638.16,
+    "total_amount": 8615.22,
+    "items": [
+      {
+        "description": "Enterprise Cloud Platform License",
+        "quantity": 6,
+        "unit_price": 1329.51,
+        "tax_rate": 0.08,
+        "line_total": 7977.06
+      }
+    ],
+    "status": "Open",
+    "is_synthetic": true
+  },
+  {
+    "id": "po_0057",
+    "po_number": "PO-2026-0057",
+    "vendor_id": "vnd_047",
+    "vendor_name": "Gonzales-Reeves Systems",
+    "customer_id": "cst_007",
+    "customer_name": "Hunter LLC",
+    "contract_id": "cnt_0057",
+    "issue_date": "2026-06-09",
+    "expected_delivery_date": "2026-06-23",
+    "currency": "GBP",
+    "tax_rate": 0.08,
+    "subtotal": 18691.14,
+    "tax_amount": 1495.29,
+    "total_amount": 20186.43,
+    "items": [
+      {
+        "description": "Enterprise Cloud Platform License",
+        "quantity": 8,
+        "unit_price": 1254.1,
+        "tax_rate": 0.08,
+        "line_total": 10032.8
+      },
+      {
+        "description": "Data Warehouse Connector Add-On",
+        "quantity": 13,
+        "unit_price": 650.84,
+        "tax_rate": 0.08,
+        "line_total": 8460.92
+      },
+      {
+        "description": "Dedicated Engineering Support Hours",
+        "quantity": 1,
+        "unit_price": 197.42,
+        "tax_rate": 0.08,
+        "line_total": 197.42
+      }
+    ],
+    "status": "Open",
+    "is_synthetic": true
+  },
+  {
+    "id": "po_0058",
+    "po_number": "PO-2026-0058",
+    "vendor_id": "vnd_038",
+    "vendor_name": "Graham, Meyer and Drake Solutions",
+    "customer_id": "cst_025",
+    "customer_name": "Stone-Ramos",
+    "contract_id": "cnt_0058",
+    "issue_date": "2026-03-26",
+    "expected_delivery_date": "2026-04-09",
+    "currency": "USD",
+    "tax_rate": 0.08,
+    "subtotal": 12455.14,
+    "tax_amount": 996.41,
+    "total_amount": 13451.55,
+    "items": [
+      {
+        "description": "AI Document Extraction API Tier",
+        "quantity": 9,
+        "unit_price": 797.06,
+        "tax_rate": 0.08,
+        "line_total": 7173.54
+      },
+      {
+        "description": "Managed Security & Compliance Audit",
+        "quantity": 1,
+        "unit_price": 2430.31,
+        "tax_rate": 0.08,
+        "line_total": 2430.31
+      },
+      {
+        "description": "Dedicated Engineering Support Hours",
+        "quantity": 13,
+        "unit_price": 219.33,
+        "tax_rate": 0.08,
+        "line_total": 2851.29
+      }
+    ],
+    "status": "Open",
+    "is_synthetic": true
+  },
+  {
+    "id": "po_0059",
+    "po_number": "PO-2026-0059",
+    "vendor_id": "vnd_024",
+    "vendor_name": "Miller, Lopez and Larson Services",
+    "customer_id": "cst_006",
+    "customer_name": "Vaughn, Burton and Garcia",
+    "contract_id": "cnt_0059",
+    "issue_date": "2026-07-03",
+    "expected_delivery_date": "2026-07-17",
+    "currency": "GBP",
+    "tax_rate": 0.08,
+    "subtotal": 14548.24,
+    "tax_amount": 1163.86,
+    "total_amount": 15712.1,
+    "items": [
+      {
+        "description": "Enterprise Cloud Platform License",
+        "quantity": 1,
+        "unit_price": 1154.32,
+        "tax_rate": 0.08,
+        "line_total": 1154.32
+      },
+      {
+        "description": "Data Warehouse Connector Add-On",
+        "quantity": 8,
+        "unit_price": 688.65,
+        "tax_rate": 0.08,
+        "line_total": 5509.2
+      },
+      {
+        "description": "AI Document Extraction API Tier",
+        "quantity": 9,
+        "unit_price": 876.08,
+        "tax_rate": 0.08,
+        "line_total": 7884.72
+      }
+    ],
+    "status": "Open",
+    "is_synthetic": true
+  },
+  {
+    "id": "po_0060",
+    "po_number": "PO-2026-0060",
+    "vendor_id": "vnd_045",
+    "vendor_name": "Anderson-Marshall Solutions",
+    "customer_id": "cst_005",
+    "customer_name": "Oconnell Inc",
+    "contract_id": "cnt_0060",
+    "issue_date": "2026-01-01",
+    "expected_delivery_date": "2026-01-15",
+    "currency": "USD",
+    "tax_rate": 0.08,
+    "subtotal": 39301.06,
+    "tax_amount": 3144.08,
+    "total_amount": 42445.14,
+    "items": [
+      {
+        "description": "Managed Security & Compliance Audit",
+        "quantity": 7,
+        "unit_price": 2405.26,
+        "tax_rate": 0.08,
+        "line_total": 16836.82
+      },
+      {
+        "description": "Annual SLA Priority Support",
+        "quantity": 6,
+        "unit_price": 3744.04,
+        "tax_rate": 0.08,
+        "line_total": 22464.24
+      }
+    ],
+    "status": "Open",
+    "is_synthetic": true
+  },
+  {
+    "id": "po_0061",
+    "po_number": "PO-2026-0061",
+    "vendor_id": "vnd_029",
+    "vendor_name": "Nelson PLC Tech",
+    "customer_id": "cst_011",
+    "customer_name": "Smith, Vaughan and Miller",
+    "contract_id": "cnt_0061",
+    "issue_date": "2026-08-14",
+    "expected_delivery_date": "2026-08-28",
+    "currency": "GBP",
+    "tax_rate": 0.08,
+    "subtotal": 52193.08,
+    "tax_amount": 4175.45,
+    "total_amount": 56368.53,
+    "items": [
+      {
+        "description": "Annual SLA Priority Support",
+        "quantity": 6,
+        "unit_price": 3232.69,
+        "tax_rate": 0.08,
+        "line_total": 19396.14
+      },
+      {
+        "description": "Managed Security & Compliance Audit",
+        "quantity": 11,
+        "unit_price": 2391.94,
+        "tax_rate": 0.08,
+        "line_total": 26311.34
+      },
+      {
+        "description": "Enterprise Cloud Platform License",
+        "quantity": 5,
+        "unit_price": 1297.12,
+        "tax_rate": 0.08,
+        "line_total": 6485.6
+      }
+    ],
+    "status": "Open",
+    "is_synthetic": true
+  },
+  {
+    "id": "po_0062",
+    "po_number": "PO-2026-0062",
+    "vendor_id": "vnd_005",
+    "vendor_name": "Lee, Jones and Stanley Services",
+    "customer_id": "cst_013",
+    "customer_name": "Pierce, Bell and Chavez",
+    "contract_id": "cnt_0062",
+    "issue_date": "2026-04-18",
+    "expected_delivery_date": "2026-05-02",
+    "currency": "USD",
+    "tax_rate": 0.08,
+    "subtotal": 58793.49,
+    "tax_amount": 4703.48,
+    "total_amount": 63496.97,
+    "items": [
+      {
+        "description": "AI Document Extraction API Tier",
+        "quantity": 10,
+        "unit_price": 906.02,
+        "tax_rate": 0.08,
+        "line_total": 9060.2
+      },
+      {
+        "description": "Managed Security & Compliance Audit",
+        "quantity": 15,
+        "unit_price": 2369.89,
+        "tax_rate": 0.08,
+        "line_total": 35548.35
+      },
+      {
+        "description": "Enterprise Cloud Platform License",
+        "quantity": 11,
+        "unit_price": 1289.54,
+        "tax_rate": 0.08,
+        "line_total": 14184.94
+      }
+    ],
+    "status": "Open",
+    "is_synthetic": true
+  },
+  {
+    "id": "po_0063",
+    "po_number": "PO-2026-0063",
+    "vendor_id": "vnd_016",
+    "vendor_name": "Lam-Hayes Labs",
+    "customer_id": "cst_004",
+    "customer_name": "Hernandez, Martinez and Caldwell",
+    "contract_id": "cnt_0063",
+    "issue_date": "2026-02-26",
+    "expected_delivery_date": "2026-03-12",
+    "currency": "USD",
+    "tax_rate": 0.08,
+    "subtotal": 8168.4,
+    "tax_amount": 653.47,
+    "total_amount": 8821.87,
+    "items": [
+      {
+        "description": "Data Warehouse Connector Add-On",
+        "quantity": 12,
+        "unit_price": 680.7,
+        "tax_rate": 0.08,
+        "line_total": 8168.4
+      }
+    ],
+    "status": "Open",
+    "is_synthetic": true
+  },
+  {
+    "id": "po_0064",
+    "po_number": "PO-2026-0064",
+    "vendor_id": "vnd_029",
+    "vendor_name": "Nelson PLC Tech",
+    "customer_id": "cst_010",
+    "customer_name": "Snyder LLC",
+    "contract_id": "cnt_0064",
+    "issue_date": "2025-09-18",
+    "expected_delivery_date": "2025-10-02",
+    "currency": "GBP",
+    "tax_rate": 0.08,
+    "subtotal": 48559.86,
+    "tax_amount": 3884.79,
+    "total_amount": 52444.65,
+    "items": [
+      {
+        "description": "Dedicated Engineering Support Hours",
+        "quantity": 11,
+        "unit_price": 209.76,
+        "tax_rate": 0.08,
+        "line_total": 2307.36
+      },
+      {
+        "description": "Managed Security & Compliance Audit",
+        "quantity": 12,
+        "unit_price": 2758.3,
+        "tax_rate": 0.08,
+        "line_total": 33099.6
+      },
+      {
+        "description": "AI Document Extraction API Tier",
+        "quantity": 15,
+        "unit_price": 876.86,
+        "tax_rate": 0.08,
+        "line_total": 13152.9
+      }
+    ],
+    "status": "Open",
+    "is_synthetic": true
+  },
+  {
+    "id": "po_0065",
+    "po_number": "PO-2026-0065",
+    "vendor_id": "vnd_048",
+    "vendor_name": "Lewis, Perry and Rivera Systems",
+    "customer_id": "cst_004",
+    "customer_name": "Hernandez, Martinez and Caldwell",
+    "contract_id": "cnt_0065",
+    "issue_date": "2025-08-26",
+    "expected_delivery_date": "2025-09-09",
+    "currency": "EUR",
+    "tax_rate": 0.08,
+    "subtotal": 18612.82,
+    "tax_amount": 1489.03,
+    "total_amount": 20101.85,
+    "items": [
+      {
+        "description": "Dedicated Engineering Support Hours",
+        "quantity": 1,
+        "unit_price": 193.18,
+        "tax_rate": 0.08,
+        "line_total": 193.18
+      },
+      {
+        "description": "Data Warehouse Connector Add-On",
+        "quantity": 3,
+        "unit_price": 682.68,
+        "tax_rate": 0.08,
+        "line_total": 2048.04
+      },
+      {
+        "description": "Managed Security & Compliance Audit",
+        "quantity": 6,
+        "unit_price": 2728.6,
+        "tax_rate": 0.08,
+        "line_total": 16371.6
+      }
+    ],
+    "status": "Open",
+    "is_synthetic": true
+  },
+  {
+    "id": "po_0066",
+    "po_number": "PO-2026-0066",
+    "vendor_id": "vnd_012",
+    "vendor_name": "Gill, Romero and Rodriguez Solutions",
+    "customer_id": "cst_018",
+    "customer_name": "Mcknight Inc",
+    "contract_id": "cnt_0066",
+    "issue_date": "2026-11-06",
+    "expected_delivery_date": "2026-11-20",
+    "currency": "EUR",
+    "tax_rate": 0.08,
+    "subtotal": 2393.79,
+    "tax_amount": 191.5,
+    "total_amount": 2585.29,
+    "items": [
+      {
+        "description": "AI Document Extraction API Tier",
+        "quantity": 3,
+        "unit_price": 797.93,
+        "tax_rate": 0.08,
+        "line_total": 2393.79
+      }
+    ],
+    "status": "Open",
+    "is_synthetic": true
+  },
+  {
+    "id": "po_0067",
+    "po_number": "PO-2026-0067",
+    "vendor_id": "vnd_015",
+    "vendor_name": "Baker PLC Solutions",
+    "customer_id": "cst_010",
+    "customer_name": "Snyder LLC",
+    "contract_id": "cnt_0067",
+    "issue_date": "2025-12-05",
+    "expected_delivery_date": "2025-12-19",
+    "currency": "USD",
+    "tax_rate": 0.08,
+    "subtotal": 8072.61,
+    "tax_amount": 645.81,
+    "total_amount": 8718.42,
+    "items": [
+      {
+        "description": "Data Warehouse Connector Add-On",
+        "quantity": 13,
+        "unit_price": 620.97,
+        "tax_rate": 0.08,
+        "line_total": 8072.61
+      }
+    ],
+    "status": "Open",
+    "is_synthetic": true
+  },
+  {
+    "id": "po_0068",
+    "po_number": "PO-2026-0068",
+    "vendor_id": "vnd_041",
+    "vendor_name": "Pena, Marshall and Ramos Solutions",
+    "customer_id": "cst_019",
+    "customer_name": "Dalton-Branch",
+    "contract_id": "cnt_0068",
+    "issue_date": "2026-01-12",
+    "expected_delivery_date": "2026-01-26",
+    "currency": "EUR",
+    "tax_rate": 0.08,
+    "subtotal": 23501.04,
+    "tax_amount": 1880.08,
+    "total_amount": 25381.12,
+    "items": [
+      {
+        "description": "Annual SLA Priority Support",
+        "quantity": 6,
+        "unit_price": 3916.84,
+        "tax_rate": 0.08,
+        "line_total": 23501.04
+      }
+    ],
+    "status": "Open",
+    "is_synthetic": true
+  },
+  {
+    "id": "po_0069",
+    "po_number": "PO-2026-0069",
+    "vendor_id": "vnd_018",
+    "vendor_name": "Kennedy, Mueller and Aguirre Solutions",
+    "customer_id": "cst_027",
+    "customer_name": "Gibson LLC",
+    "contract_id": "cnt_0069",
+    "issue_date": "2026-10-11",
+    "expected_delivery_date": "2026-10-25",
+    "currency": "EUR",
+    "tax_rate": 0.08,
+    "subtotal": 3941.98,
+    "tax_amount": 315.36,
+    "total_amount": 4257.34,
+    "items": [
+      {
+        "description": "Data Warehouse Connector Add-On",
+        "quantity": 7,
+        "unit_price": 563.14,
+        "tax_rate": 0.08,
+        "line_total": 3941.98
+      }
+    ],
+    "status": "Open",
+    "is_synthetic": true
+  },
+  {
+    "id": "po_0070",
+    "po_number": "PO-2026-0070",
+    "vendor_id": "vnd_037",
+    "vendor_name": "Carlson LLC Systems",
+    "customer_id": "cst_030",
+    "customer_name": "Tran Inc",
+    "contract_id": "cnt_0070",
+    "issue_date": "2026-06-30",
+    "expected_delivery_date": "2026-07-14",
+    "currency": "GBP",
+    "tax_rate": 0.08,
+    "subtotal": 12340.8,
+    "tax_amount": 987.26,
+    "total_amount": 13328.06,
+    "items": [
+      {
+        "description": "Data Warehouse Connector Add-On",
+        "quantity": 1,
+        "unit_price": 601.63,
+        "tax_rate": 0.08,
+        "line_total": 601.63
+      },
+      {
+        "description": "AI Document Extraction API Tier",
+        "quantity": 11,
+        "unit_price": 917.91,
+        "tax_rate": 0.08,
+        "line_total": 10097.01
+      },
+      {
+        "description": "Dedicated Engineering Support Hours",
+        "quantity": 8,
+        "unit_price": 205.27,
+        "tax_rate": 0.08,
+        "line_total": 1642.16
+      }
+    ],
+    "status": "Open",
+    "is_synthetic": true
+  },
+  {
+    "id": "po_0071",
+    "po_number": "PO-2026-0071",
+    "vendor_id": "vnd_018",
+    "vendor_name": "Kennedy, Mueller and Aguirre Solutions",
+    "customer_id": "cst_017",
+    "customer_name": "Everett-Woods",
+    "contract_id": "cnt_0071",
+    "issue_date": "2026-03-10",
+    "expected_delivery_date": "2026-03-24",
+    "currency": "EUR",
+    "tax_rate": 0.08,
+    "subtotal": 2345.68,
+    "tax_amount": 187.65,
+    "total_amount": 2533.33,
+    "items": [
+      {
+        "description": "Data Warehouse Connector Add-On",
+        "quantity": 4,
+        "unit_price": 586.42,
+        "tax_rate": 0.08,
+        "line_total": 2345.68
+      }
+    ],
+    "status": "Open",
+    "is_synthetic": true
+  },
+  {
+    "id": "po_0072",
+    "po_number": "PO-2026-0072",
+    "vendor_id": "vnd_048",
+    "vendor_name": "Lewis, Perry and Rivera Systems",
+    "customer_id": "cst_011",
+    "customer_name": "Smith, Vaughan and Miller",
+    "contract_id": "cnt_0072",
+    "issue_date": "2026-02-07",
+    "expected_delivery_date": "2026-02-21",
+    "currency": "EUR",
+    "tax_rate": 0.08,
+    "subtotal": 30011.08,
+    "tax_amount": 2400.89,
+    "total_amount": 32411.97,
+    "items": [
+      {
+        "description": "Managed Security & Compliance Audit",
+        "quantity": 11,
+        "unit_price": 2728.28,
+        "tax_rate": 0.08,
+        "line_total": 30011.08
+      }
+    ],
+    "status": "Open",
+    "is_synthetic": true
+  },
+  {
+    "id": "po_0073",
+    "po_number": "PO-2026-0073",
+    "vendor_id": "vnd_044",
+    "vendor_name": "Douglas Inc Systems",
+    "customer_id": "cst_027",
+    "customer_name": "Gibson LLC",
+    "contract_id": "cnt_0073",
+    "issue_date": "2026-07-27",
+    "expected_delivery_date": "2026-08-10",
+    "currency": "USD",
+    "tax_rate": 0.08,
+    "subtotal": 22934.28,
+    "tax_amount": 1834.74,
+    "total_amount": 24769.02,
+    "items": [
+      {
+        "description": "Managed Security & Compliance Audit",
+        "quantity": 9,
+        "unit_price": 2476.48,
+        "tax_rate": 0.08,
+        "line_total": 22288.32
+      },
+      {
+        "description": "Dedicated Engineering Support Hours",
+        "quantity": 3,
+        "unit_price": 215.32,
+        "tax_rate": 0.08,
+        "line_total": 645.96
+      }
+    ],
+    "status": "Open",
+    "is_synthetic": true
+  },
+  {
+    "id": "po_0074",
+    "po_number": "PO-2026-0074",
+    "vendor_id": "vnd_042",
+    "vendor_name": "Davis-Crane Services",
+    "customer_id": "cst_015",
+    "customer_name": "Ward LLC",
+    "contract_id": "cnt_0074",
+    "issue_date": "2025-09-08",
+    "expected_delivery_date": "2025-09-22",
+    "currency": "EUR",
+    "tax_rate": 0.08,
+    "subtotal": 2544.71,
+    "tax_amount": 203.58,
+    "total_amount": 2748.29,
+    "items": [
+      {
+        "description": "Managed Security & Compliance Audit",
+        "quantity": 1,
+        "unit_price": 2544.71,
+        "tax_rate": 0.08,
+        "line_total": 2544.71
+      }
+    ],
+    "status": "Open",
+    "is_synthetic": true
+  },
+  {
+    "id": "po_0075",
+    "po_number": "PO-2026-0075",
+    "vendor_id": "vnd_032",
+    "vendor_name": "Nolan and Sons Systems",
+    "customer_id": "cst_003",
+    "customer_name": "Cooke LLC",
+    "contract_id": "cnt_0075",
+    "issue_date": "2026-04-10",
+    "expected_delivery_date": "2026-04-24",
+    "currency": "GBP",
+    "tax_rate": 0.08,
+    "subtotal": 61256.26,
+    "tax_amount": 4900.5,
+    "total_amount": 66156.76,
+    "items": [
+      {
+        "description": "Enterprise Cloud Platform License",
+        "quantity": 5,
+        "unit_price": 1105.16,
+        "tax_rate": 0.08,
+        "line_total": 5525.8
+      },
+      {
+        "description": "Data Warehouse Connector Add-On",
+        "quantity": 3,
+        "unit_price": 580.92,
+        "tax_rate": 0.08,
+        "line_total": 1742.76
+      },
+      {
+        "description": "Annual SLA Priority Support",
+        "quantity": 15,
+        "unit_price": 3599.18,
+        "tax_rate": 0.08,
+        "line_total": 53987.7
+      }
+    ],
+    "status": "Open",
+    "is_synthetic": true
+  },
+  {
+    "id": "po_0076",
+    "po_number": "PO-2026-0076",
+    "vendor_id": "vnd_022",
+    "vendor_name": "Baker-Bowers Services",
+    "customer_id": "cst_014",
+    "customer_name": "Robinson Group",
+    "contract_id": "cnt_0076",
+    "issue_date": "2025-12-20",
+    "expected_delivery_date": "2026-01-03",
+    "currency": "USD",
+    "tax_rate": 0.08,
+    "subtotal": 12052.04,
+    "tax_amount": 964.16,
+    "total_amount": 13016.2,
+    "items": [
+      {
+        "description": "AI Document Extraction API Tier",
+        "quantity": 14,
+        "unit_price": 860.86,
+        "tax_rate": 0.08,
+        "line_total": 12052.04
+      }
+    ],
+    "status": "Open",
+    "is_synthetic": true
+  },
+  {
+    "id": "po_0077",
+    "po_number": "PO-2026-0077",
+    "vendor_id": "vnd_036",
+    "vendor_name": "May-Ross Labs",
+    "customer_id": "cst_002",
+    "customer_name": "Gibson LLC",
+    "contract_id": "cnt_0077",
+    "issue_date": "2026-04-17",
+    "expected_delivery_date": "2026-05-01",
+    "currency": "USD",
+    "tax_rate": 0.08,
+    "subtotal": 194.83,
+    "tax_amount": 15.59,
+    "total_amount": 210.42,
+    "items": [
+      {
+        "description": "Dedicated Engineering Support Hours",
+        "quantity": 1,
+        "unit_price": 194.83,
+        "tax_rate": 0.08,
+        "line_total": 194.83
+      }
+    ],
+    "status": "Open",
+    "is_synthetic": true
+  },
+  {
+    "id": "po_0078",
+    "po_number": "PO-2026-0078",
+    "vendor_id": "vnd_026",
+    "vendor_name": "Stewart-Walton Systems",
+    "customer_id": "cst_028",
+    "customer_name": "Brown-Stone",
+    "contract_id": "cnt_0078",
+    "issue_date": "2026-03-18",
+    "expected_delivery_date": "2026-04-01",
+    "currency": "EUR",
+    "tax_rate": 0.08,
+    "subtotal": 387.56,
+    "tax_amount": 31.0,
+    "total_amount": 418.56,
+    "items": [
+      {
+        "description": "Dedicated Engineering Support Hours",
+        "quantity": 2,
+        "unit_price": 193.78,
+        "tax_rate": 0.08,
+        "line_total": 387.56
+      }
+    ],
+    "status": "Open",
+    "is_synthetic": true
+  },
+  {
+    "id": "po_0079",
+    "po_number": "PO-2026-0079",
+    "vendor_id": "vnd_040",
+    "vendor_name": "Adkins, Thompson and Carroll Solutions",
+    "customer_id": "cst_025",
+    "customer_name": "Stone-Ramos",
+    "contract_id": "cnt_0079",
+    "issue_date": "2026-03-04",
+    "expected_delivery_date": "2026-03-18",
+    "currency": "GBP",
+    "tax_rate": 0.08,
+    "subtotal": 16941.66,
+    "tax_amount": 1355.33,
+    "total_amount": 18296.99,
+    "items": [
+      {
+        "description": "Enterprise Cloud Platform License",
+        "quantity": 13,
+        "unit_price": 1123.81,
+        "tax_rate": 0.08,
+        "line_total": 14609.53
+      },
+      {
+        "description": "Managed Security & Compliance Audit",
+        "quantity": 1,
+        "unit_price": 2332.13,
+        "tax_rate": 0.08,
+        "line_total": 2332.13
+      }
+    ],
+    "status": "Open",
+    "is_synthetic": true
+  },
+  {
+    "id": "po_0080",
+    "po_number": "PO-2026-0080",
+    "vendor_id": "vnd_009",
+    "vendor_name": "Baker, Richards and Hurst Labs",
+    "customer_id": "cst_030",
+    "customer_name": "Tran Inc",
+    "contract_id": "cnt_0080",
+    "issue_date": "2026-07-19",
+    "expected_delivery_date": "2026-08-02",
+    "currency": "GBP",
+    "tax_rate": 0.08,
+    "subtotal": 10675.02,
+    "tax_amount": 854.0,
+    "total_amount": 11529.02,
+    "items": [
+      {
+        "description": "AI Document Extraction API Tier",
+        "quantity": 10,
+        "unit_price": 766.12,
+        "tax_rate": 0.08,
+        "line_total": 7661.2
+      },
+      {
+        "description": "Dedicated Engineering Support Hours",
+        "quantity": 2,
+        "unit_price": 176.43,
+        "tax_rate": 0.08,
+        "line_total": 352.86
+      },
+      {
+        "description": "Data Warehouse Connector Add-On",
+        "quantity": 4,
+        "unit_price": 665.24,
+        "tax_rate": 0.08,
+        "line_total": 2660.96
+      }
+    ],
+    "status": "Open",
+    "is_synthetic": true
+  },
+  {
+    "id": "po_0081",
+    "po_number": "PO-2026-0081",
+    "vendor_id": "vnd_020",
+    "vendor_name": "White-Ford Solutions",
+    "customer_id": "cst_018",
+    "customer_name": "Mcknight Inc",
+    "contract_id": "cnt_0081",
+    "issue_date": "2026-12-11",
+    "expected_delivery_date": "2026-12-25",
+    "currency": "GBP",
+    "tax_rate": 0.08,
+    "subtotal": 15154.02,
+    "tax_amount": 1212.32,
+    "total_amount": 16366.34,
+    "items": [
+      {
+        "description": "Data Warehouse Connector Add-On",
+        "quantity": 2,
+        "unit_price": 656.43,
+        "tax_rate": 0.08,
+        "line_total": 1312.86
+      },
+      {
+        "description": "Annual SLA Priority Support",
+        "quantity": 4,
+        "unit_price": 3413.51,
+        "tax_rate": 0.08,
+        "line_total": 13654.04
+      },
+      {
+        "description": "Dedicated Engineering Support Hours",
+        "quantity": 1,
+        "unit_price": 187.12,
+        "tax_rate": 0.08,
+        "line_total": 187.12
+      }
+    ],
+    "status": "Open",
+    "is_synthetic": true
+  },
+  {
+    "id": "po_0082",
+    "po_number": "PO-2026-0082",
+    "vendor_id": "vnd_008",
+    "vendor_name": "Adams-Clark Tech",
+    "customer_id": "cst_021",
+    "customer_name": "Heath, Jones and Hall",
+    "contract_id": "cnt_0082",
+    "issue_date": "2025-10-23",
+    "expected_delivery_date": "2025-11-06",
+    "currency": "EUR",
+    "tax_rate": 0.08,
+    "subtotal": 22273.43,
+    "tax_amount": 1781.87,
+    "total_amount": 24055.3,
+    "items": [
+      {
+        "description": "Dedicated Engineering Support Hours",
+        "quantity": 14,
+        "unit_price": 219.63,
+        "tax_rate": 0.08,
+        "line_total": 3074.82
+      },
+      {
+        "description": "Enterprise Cloud Platform License",
+        "quantity": 10,
+        "unit_price": 1240.82,
+        "tax_rate": 0.08,
+        "line_total": 12408.2
+      },
+      {
+        "description": "Data Warehouse Connector Add-On",
+        "quantity": 11,
+        "unit_price": 617.31,
+        "tax_rate": 0.08,
+        "line_total": 6790.41
+      }
+    ],
+    "status": "Open",
+    "is_synthetic": true
+  },
+  {
+    "id": "po_0083",
+    "po_number": "PO-2026-0083",
+    "vendor_id": "vnd_018",
+    "vendor_name": "Kennedy, Mueller and Aguirre Solutions",
+    "customer_id": "cst_014",
+    "customer_name": "Robinson Group",
+    "contract_id": "cnt_0083",
+    "issue_date": "2025-09-27",
+    "expected_delivery_date": "2025-10-11",
+    "currency": "EUR",
+    "tax_rate": 0.08,
+    "subtotal": 11528.92,
+    "tax_amount": 922.31,
+    "total_amount": 12451.23,
+    "items": [
+      {
+        "description": "AI Document Extraction API Tier",
+        "quantity": 1,
+        "unit_price": 895.65,
+        "tax_rate": 0.08,
+        "line_total": 895.65
+      },
+      {
+        "description": "Managed Security & Compliance Audit",
+        "quantity": 4,
+        "unit_price": 2502.4,
+        "tax_rate": 0.08,
+        "line_total": 10009.6
+      },
+      {
+        "description": "Dedicated Engineering Support Hours",
+        "quantity": 3,
+        "unit_price": 207.89,
+        "tax_rate": 0.08,
+        "line_total": 623.67
+      }
+    ],
+    "status": "Open",
+    "is_synthetic": true
+  },
+  {
+    "id": "po_0084",
+    "po_number": "PO-2026-0084",
+    "vendor_id": "vnd_039",
+    "vendor_name": "Mccullough, Hunter and Estrada Systems",
+    "customer_id": "cst_017",
+    "customer_name": "Everett-Woods",
+    "contract_id": "cnt_0084",
+    "issue_date": "2025-11-01",
+    "expected_delivery_date": "2025-11-15",
+    "currency": "GBP",
+    "tax_rate": 0.08,
+    "subtotal": 23527.0,
+    "tax_amount": 1882.16,
+    "total_amount": 25409.16,
+    "items": [
+      {
+        "description": "Managed Security & Compliance Audit",
+        "quantity": 7,
+        "unit_price": 2684.0,
+        "tax_rate": 0.08,
+        "line_total": 18788.0
+      },
+      {
+        "description": "Enterprise Cloud Platform License",
+        "quantity": 1,
+        "unit_price": 1270.7,
+        "tax_rate": 0.08,
+        "line_total": 1270.7
+      },
+      {
+        "description": "Data Warehouse Connector Add-On",
+        "quantity": 6,
+        "unit_price": 578.05,
+        "tax_rate": 0.08,
+        "line_total": 3468.3
+      }
+    ],
+    "status": "Open",
+    "is_synthetic": true
+  },
+  {
+    "id": "po_0085",
+    "po_number": "PO-2026-0085",
+    "vendor_id": "vnd_033",
+    "vendor_name": "Hancock and Sons Solutions",
+    "customer_id": "cst_009",
+    "customer_name": "Christian-Rivas",
+    "contract_id": "cnt_0085",
+    "issue_date": "2025-09-20",
+    "expected_delivery_date": "2025-10-04",
+    "currency": "USD",
+    "tax_rate": 0.08,
+    "subtotal": 29643.72,
+    "tax_amount": 2371.5,
+    "total_amount": 32015.22,
+    "items": [
+      {
+        "description": "Enterprise Cloud Platform License",
+        "quantity": 4,
+        "unit_price": 1299.88,
+        "tax_rate": 0.08,
+        "line_total": 5199.52
+      },
+      {
+        "description": "Managed Security & Compliance Audit",
+        "quantity": 11,
+        "unit_price": 2222.2,
+        "tax_rate": 0.08,
+        "line_total": 24444.2
+      }
+    ],
+    "status": "Open",
+    "is_synthetic": true
+  },
+  {
+    "id": "po_0086",
+    "po_number": "PO-2026-0086",
+    "vendor_id": "vnd_029",
+    "vendor_name": "Nelson PLC Tech",
+    "customer_id": "cst_018",
+    "customer_name": "Mcknight Inc",
+    "contract_id": "cnt_0086",
+    "issue_date": "2026-04-17",
+    "expected_delivery_date": "2026-05-01",
+    "currency": "GBP",
+    "tax_rate": 0.08,
+    "subtotal": 45940.28,
+    "tax_amount": 3675.22,
+    "total_amount": 49615.5,
+    "items": [
+      {
+        "description": "Managed Security & Compliance Audit",
+        "quantity": 6,
+        "unit_price": 2487.61,
+        "tax_rate": 0.08,
+        "line_total": 14925.66
+      },
+      {
+        "description": "AI Document Extraction API Tier",
+        "quantity": 14,
+        "unit_price": 901.59,
+        "tax_rate": 0.08,
+        "line_total": 12622.26
+      },
+      {
+        "description": "Enterprise Cloud Platform License",
+        "quantity": 14,
+        "unit_price": 1313.74,
+        "tax_rate": 0.08,
+        "line_total": 18392.36
+      }
+    ],
+    "status": "Open",
+    "is_synthetic": true
+  },
+  {
+    "id": "po_0087",
+    "po_number": "PO-2026-0087",
+    "vendor_id": "vnd_021",
+    "vendor_name": "House and Sons Services",
+    "customer_id": "cst_028",
+    "customer_name": "Brown-Stone",
+    "contract_id": "cnt_0087",
+    "issue_date": "2026-09-07",
+    "expected_delivery_date": "2026-09-21",
+    "currency": "GBP",
+    "tax_rate": 0.08,
+    "subtotal": 8789.98,
+    "tax_amount": 703.2,
+    "total_amount": 9493.18,
+    "items": [
+      {
+        "description": "Dedicated Engineering Support Hours",
+        "quantity": 2,
+        "unit_price": 210.41,
+        "tax_rate": 0.08,
+        "line_total": 420.82
+      },
+      {
+        "description": "AI Document Extraction API Tier",
+        "quantity": 8,
+        "unit_price": 772.86,
+        "tax_rate": 0.08,
+        "line_total": 6182.88
+      },
+      {
+        "description": "Data Warehouse Connector Add-On",
+        "quantity": 4,
+        "unit_price": 546.57,
+        "tax_rate": 0.08,
+        "line_total": 2186.28
+      }
+    ],
+    "status": "Open",
+    "is_synthetic": true
+  },
+  {
+    "id": "po_0088",
+    "po_number": "PO-2026-0088",
+    "vendor_id": "vnd_027",
+    "vendor_name": "Mahoney Inc Systems",
+    "customer_id": "cst_002",
+    "customer_name": "Gibson LLC",
+    "contract_id": "cnt_0088",
+    "issue_date": "2026-06-16",
+    "expected_delivery_date": "2026-06-30",
+    "currency": "GBP",
+    "tax_rate": 0.08,
+    "subtotal": 35190.75,
+    "tax_amount": 2815.26,
+    "total_amount": 38006.01,
+    "items": [
+      {
+        "description": "Managed Security & Compliance Audit",
+        "quantity": 15,
+        "unit_price": 2346.05,
+        "tax_rate": 0.08,
+        "line_total": 35190.75
+      }
+    ],
+    "status": "Open",
+    "is_synthetic": true
+  },
+  {
+    "id": "po_0089",
+    "po_number": "PO-2026-0089",
+    "vendor_id": "vnd_003",
+    "vendor_name": "Wolfe LLC Systems",
+    "customer_id": "cst_005",
+    "customer_name": "Oconnell Inc",
+    "contract_id": "cnt_0089",
+    "issue_date": "2026-03-26",
+    "expected_delivery_date": "2026-04-09",
+    "currency": "GBP",
+    "tax_rate": 0.08,
+    "subtotal": 28788.84,
+    "tax_amount": 2303.11,
+    "total_amount": 31091.95,
+    "items": [
+      {
+        "description": "Dedicated Engineering Support Hours",
+        "quantity": 13,
+        "unit_price": 207.04,
+        "tax_rate": 0.08,
+        "line_total": 2691.52
+      },
+      {
+        "description": "Managed Security & Compliance Audit",
+        "quantity": 5,
+        "unit_price": 2374.18,
+        "tax_rate": 0.08,
+        "line_total": 11870.9
+      },
+      {
+        "description": "Enterprise Cloud Platform License",
+        "quantity": 13,
+        "unit_price": 1094.34,
+        "tax_rate": 0.08,
+        "line_total": 14226.42
+      }
+    ],
+    "status": "Open",
+    "is_synthetic": true
+  },
+  {
+    "id": "po_0090",
+    "po_number": "PO-2026-0090",
+    "vendor_id": "vnd_030",
+    "vendor_name": "Walters LLC Tech",
+    "customer_id": "cst_001",
+    "customer_name": "Ferguson, Meadows and Vargas",
+    "contract_id": "cnt_0090",
+    "issue_date": "2025-12-20",
+    "expected_delivery_date": "2026-01-03",
+    "currency": "USD",
+    "tax_rate": 0.08,
+    "subtotal": 48950.68,
+    "tax_amount": 3916.05,
+    "total_amount": 52866.73,
+    "items": [
+      {
+        "description": "Managed Security & Compliance Audit",
+        "quantity": 13,
+        "unit_price": 2380.81,
+        "tax_rate": 0.08,
+        "line_total": 30950.53
+      },
+      {
+        "description": "Enterprise Cloud Platform License",
+        "quantity": 15,
+        "unit_price": 1200.01,
+        "tax_rate": 0.08,
+        "line_total": 18000.15
+      }
+    ],
+    "status": "Open",
+    "is_synthetic": true
+  },
+  {
+    "id": "po_0091",
+    "po_number": "PO-2026-0091",
+    "vendor_id": "vnd_017",
+    "vendor_name": "Jones Inc Systems",
+    "customer_id": "cst_011",
+    "customer_name": "Smith, Vaughan and Miller",
+    "contract_id": "cnt_0091",
+    "issue_date": "2026-01-26",
+    "expected_delivery_date": "2026-02-09",
+    "currency": "USD",
+    "tax_rate": 0.08,
+    "subtotal": 26370.44,
+    "tax_amount": 2109.64,
+    "total_amount": 28480.08,
+    "items": [
+      {
+        "description": "Managed Security & Compliance Audit",
+        "quantity": 8,
+        "unit_price": 2575.24,
+        "tax_rate": 0.08,
+        "line_total": 20601.92
+      },
+      {
+        "description": "AI Document Extraction API Tier",
+        "quantity": 6,
+        "unit_price": 961.42,
+        "tax_rate": 0.08,
+        "line_total": 5768.52
+      }
+    ],
+    "status": "Open",
+    "is_synthetic": true
+  },
+  {
+    "id": "po_0092",
+    "po_number": "PO-2026-0092",
+    "vendor_id": "vnd_035",
+    "vendor_name": "Hoover-Savage Solutions",
+    "customer_id": "cst_013",
+    "customer_name": "Pierce, Bell and Chavez",
+    "contract_id": "cnt_0092",
+    "issue_date": "2025-08-15",
+    "expected_delivery_date": "2025-08-29",
+    "currency": "EUR",
+    "tax_rate": 0.08,
+    "subtotal": 4998.56,
+    "tax_amount": 399.88,
+    "total_amount": 5398.44,
+    "items": [
+      {
+        "description": "Enterprise Cloud Platform License",
+        "quantity": 2,
+        "unit_price": 1209.18,
+        "tax_rate": 0.08,
+        "line_total": 2418.36
+      },
+      {
+        "description": "Dedicated Engineering Support Hours",
+        "quantity": 14,
+        "unit_price": 184.3,
+        "tax_rate": 0.08,
+        "line_total": 2580.2
+      }
+    ],
+    "status": "Open",
+    "is_synthetic": true
+  },
+  {
+    "id": "po_0093",
+    "po_number": "PO-2026-0093",
+    "vendor_id": "vnd_016",
+    "vendor_name": "Lam-Hayes Labs",
+    "customer_id": "cst_021",
+    "customer_name": "Heath, Jones and Hall",
+    "contract_id": "cnt_0093",
+    "issue_date": "2025-12-16",
+    "expected_delivery_date": "2025-12-30",
+    "currency": "USD",
+    "tax_rate": 0.08,
+    "subtotal": 25370.58,
+    "tax_amount": 2029.65,
+    "total_amount": 27400.23,
+    "items": [
+      {
+        "description": "Enterprise Cloud Platform License",
+        "quantity": 6,
+        "unit_price": 1278.28,
+        "tax_rate": 0.08,
+        "line_total": 7669.68
+      },
+      {
+        "description": "Annual SLA Priority Support",
+        "quantity": 5,
+        "unit_price": 3540.18,
+        "tax_rate": 0.08,
+        "line_total": 17700.9
+      }
+    ],
+    "status": "Open",
+    "is_synthetic": true
+  },
+  {
+    "id": "po_0094",
+    "po_number": "PO-2026-0094",
+    "vendor_id": "vnd_049",
+    "vendor_name": "James, Smith and Bell Services",
+    "customer_id": "cst_021",
+    "customer_name": "Heath, Jones and Hall",
+    "contract_id": "cnt_0094",
+    "issue_date": "2025-12-15",
+    "expected_delivery_date": "2025-12-29",
+    "currency": "USD",
+    "tax_rate": 0.08,
+    "subtotal": 27660.8,
+    "tax_amount": 2212.86,
+    "total_amount": 29873.66,
+    "items": [
+      {
+        "description": "Annual SLA Priority Support",
+        "quantity": 8,
+        "unit_price": 3457.6,
+        "tax_rate": 0.08,
+        "line_total": 27660.8
+      }
+    ],
+    "status": "Open",
+    "is_synthetic": true
+  },
+  {
+    "id": "po_0095",
+    "po_number": "PO-2026-0095",
+    "vendor_id": "vnd_003",
+    "vendor_name": "Wolfe LLC Systems",
+    "customer_id": "cst_011",
+    "customer_name": "Smith, Vaughan and Miller",
+    "contract_id": "cnt_0095",
+    "issue_date": "2025-10-04",
+    "expected_delivery_date": "2025-10-18",
+    "currency": "GBP",
+    "tax_rate": 0.08,
+    "subtotal": 22003.31,
+    "tax_amount": 1760.26,
+    "total_amount": 23763.57,
+    "items": [
+      {
+        "description": "Managed Security & Compliance Audit",
+        "quantity": 5,
+        "unit_price": 2543.68,
+        "tax_rate": 0.08,
+        "line_total": 12718.4
+      },
+      {
+        "description": "Data Warehouse Connector Add-On",
+        "quantity": 13,
+        "unit_price": 682.19,
+        "tax_rate": 0.08,
+        "line_total": 8868.47
+      },
+      {
+        "description": "Dedicated Engineering Support Hours",
+        "quantity": 2,
+        "unit_price": 208.22,
+        "tax_rate": 0.08,
+        "line_total": 416.44
+      }
+    ],
+    "status": "Open",
+    "is_synthetic": true
+  },
+  {
+    "id": "po_0096",
+    "po_number": "PO-2026-0096",
+    "vendor_id": "vnd_034",
+    "vendor_name": "Moore-Haynes Labs",
+    "customer_id": "cst_014",
+    "customer_name": "Robinson Group",
+    "contract_id": "cnt_0096",
+    "issue_date": "2026-02-22",
+    "expected_delivery_date": "2026-03-08",
+    "currency": "GBP",
+    "tax_rate": 0.08,
+    "subtotal": 9652.32,
+    "tax_amount": 772.19,
+    "total_amount": 10424.51,
+    "items": [
+      {
+        "description": "Data Warehouse Connector Add-On",
+        "quantity": 1,
+        "unit_price": 561.42,
+        "tax_rate": 0.08,
+        "line_total": 561.42
+      },
+      {
+        "description": "AI Document Extraction API Tier",
+        "quantity": 10,
+        "unit_price": 909.09,
+        "tax_rate": 0.08,
+        "line_total": 9090.9
+      }
+    ],
+    "status": "Open",
+    "is_synthetic": true
+  },
+  {
+    "id": "po_0097",
+    "po_number": "PO-2026-0097",
+    "vendor_id": "vnd_025",
+    "vendor_name": "Silva, Mills and Donovan Systems",
+    "customer_id": "cst_020",
+    "customer_name": "Miller, Allen and Arnold",
+    "contract_id": "cnt_0097",
+    "issue_date": "2025-12-27",
+    "expected_delivery_date": "2026-01-10",
+    "currency": "USD",
+    "tax_rate": 0.08,
+    "subtotal": 1630.3,
+    "tax_amount": 130.42,
+    "total_amount": 1760.72,
+    "items": [
+      {
+        "description": "AI Document Extraction API Tier",
+        "quantity": 2,
+        "unit_price": 815.15,
+        "tax_rate": 0.08,
+        "line_total": 1630.3
+      }
+    ],
+    "status": "Open",
+    "is_synthetic": true
+  },
+  {
+    "id": "po_0098",
+    "po_number": "PO-2026-0098",
+    "vendor_id": "vnd_041",
+    "vendor_name": "Pena, Marshall and Ramos Solutions",
+    "customer_id": "cst_009",
+    "customer_name": "Christian-Rivas",
+    "contract_id": "cnt_0098",
+    "issue_date": "2026-05-03",
+    "expected_delivery_date": "2026-05-17",
+    "currency": "EUR",
+    "tax_rate": 0.08,
+    "subtotal": 22420.1,
+    "tax_amount": 1793.61,
+    "total_amount": 24213.71,
+    "items": [
+      {
+        "description": "Managed Security & Compliance Audit",
+        "quantity": 10,
+        "unit_price": 2179.43,
+        "tax_rate": 0.08,
+        "line_total": 21794.3
+      },
+      {
+        "description": "Dedicated Engineering Support Hours",
+        "quantity": 3,
+        "unit_price": 208.6,
+        "tax_rate": 0.08,
+        "line_total": 625.8
+      }
+    ],
+    "status": "Open",
+    "is_synthetic": true
+  },
+  {
+    "id": "po_0099",
+    "po_number": "PO-2026-0099",
+    "vendor_id": "vnd_044",
+    "vendor_name": "Douglas Inc Systems",
+    "customer_id": "cst_018",
+    "customer_name": "Mcknight Inc",
+    "contract_id": "cnt_0099",
+    "issue_date": "2026-09-17",
+    "expected_delivery_date": "2026-10-01",
+    "currency": "USD",
+    "tax_rate": 0.08,
+    "subtotal": 9018.56,
+    "tax_amount": 721.48,
+    "total_amount": 9740.04,
+    "items": [
+      {
+        "description": "Dedicated Engineering Support Hours",
+        "quantity": 10,
+        "unit_price": 182.21,
+        "tax_rate": 0.08,
+        "line_total": 1822.1
+      },
+      {
+        "description": "Enterprise Cloud Platform License",
+        "quantity": 6,
+        "unit_price": 1199.41,
+        "tax_rate": 0.08,
+        "line_total": 7196.46
+      }
+    ],
+    "status": "Open",
+    "is_synthetic": true
+  },
+  {
+    "id": "po_0100",
+    "po_number": "PO-2026-0100",
+    "vendor_id": "vnd_028",
+    "vendor_name": "Contreras PLC Systems",
+    "customer_id": "cst_023",
+    "customer_name": "Powell, Nelson and Fernandez",
+    "contract_id": "cnt_0100",
+    "issue_date": "2026-08-18",
+    "expected_delivery_date": "2026-09-01",
+    "currency": "USD",
+    "tax_rate": 0.08,
+    "subtotal": 10803.89,
+    "tax_amount": 864.31,
+    "total_amount": 11668.2,
+    "items": [
+      {
+        "description": "AI Document Extraction API Tier",
+        "quantity": 1,
+        "unit_price": 921.33,
+        "tax_rate": 0.08,
+        "line_total": 921.33
+      },
+      {
+        "description": "Enterprise Cloud Platform License",
+        "quantity": 8,
+        "unit_price": 1235.32,
+        "tax_rate": 0.08,
+        "line_total": 9882.56
+      }
+    ],
+    "status": "Open",
+    "is_synthetic": true
+  },
+  {
+    "id": "po_0101",
+    "po_number": "PO-2026-0101",
+    "vendor_id": "vnd_024",
+    "vendor_name": "Miller, Lopez and Larson Services",
+    "customer_id": "cst_010",
+    "customer_name": "Snyder LLC",
+    "contract_id": "cnt_0001",
+    "issue_date": "2026-09-29",
+    "expected_delivery_date": "2026-10-13",
+    "currency": "GBP",
+    "tax_rate": 0.08,
+    "subtotal": 30110.21,
+    "tax_amount": 2408.82,
+    "total_amount": 32519.03,
+    "items": [
+      {
+        "description": "Managed Security & Compliance Audit",
+        "quantity": 13,
+        "unit_price": 2316.17,
+        "tax_rate": 0.08,
+        "line_total": 30110.21
+      }
+    ],
+    "status": "Open",
+    "is_synthetic": true
+  },
+  {
+    "id": "po_0102",
+    "po_number": "PO-2026-0102",
+    "vendor_id": "vnd_036",
+    "vendor_name": "May-Ross Labs",
+    "customer_id": "cst_010",
+    "customer_name": "Snyder LLC",
+    "contract_id": "cnt_0002",
+    "issue_date": "2025-08-21",
+    "expected_delivery_date": "2025-09-04",
+    "currency": "USD",
+    "tax_rate": 0.08,
+    "subtotal": 3220.5,
+    "tax_amount": 257.64,
+    "total_amount": 3478.14,
+    "items": [
+      {
+        "description": "Data Warehouse Connector Add-On",
+        "quantity": 5,
+        "unit_price": 644.1,
+        "tax_rate": 0.08,
+        "line_total": 3220.5
+      }
+    ],
+    "status": "Open",
+    "is_synthetic": true
+  },
+  {
+    "id": "po_0103",
+    "po_number": "PO-2026-0103",
+    "vendor_id": "vnd_007",
+    "vendor_name": "Mayo-Bowman Tech",
+    "customer_id": "cst_024",
+    "customer_name": "Perez Ltd",
+    "contract_id": "cnt_0003",
+    "issue_date": "2026-03-06",
+    "expected_delivery_date": "2026-03-20",
+    "currency": "USD",
+    "tax_rate": 0.08,
+    "subtotal": 4007.55,
+    "tax_amount": 320.6,
+    "total_amount": 4328.15,
+    "items": [
+      {
+        "description": "Enterprise Cloud Platform License",
+        "quantity": 3,
+        "unit_price": 1335.85,
+        "tax_rate": 0.08,
+        "line_total": 4007.55
+      }
+    ],
+    "status": "Open",
+    "is_synthetic": true
+  },
+  {
+    "id": "po_0104",
+    "po_number": "PO-2026-0104",
+    "vendor_id": "vnd_014",
+    "vendor_name": "Miller Group Tech",
+    "customer_id": "cst_022",
+    "customer_name": "Serrano-Jones",
+    "contract_id": "cnt_0004",
+    "issue_date": "2026-01-21",
+    "expected_delivery_date": "2026-02-04",
+    "currency": "GBP",
+    "tax_rate": 0.08,
+    "subtotal": 32180.8,
+    "tax_amount": 2574.46,
+    "total_amount": 34755.26,
+    "items": [
+      {
+        "description": "Annual SLA Priority Support",
+        "quantity": 8,
+        "unit_price": 4022.6,
+        "tax_rate": 0.08,
+        "line_total": 32180.8
+      }
+    ],
+    "status": "Open",
+    "is_synthetic": true
+  },
+  {
+    "id": "po_0105",
+    "po_number": "PO-2026-0105",
+    "vendor_id": "vnd_028",
+    "vendor_name": "Contreras PLC Systems",
+    "customer_id": "cst_027",
+    "customer_name": "Gibson LLC",
+    "contract_id": "cnt_0005",
+    "issue_date": "2026-08-07",
+    "expected_delivery_date": "2026-08-21",
+    "currency": "USD",
+    "tax_rate": 0.08,
+    "subtotal": 59489.82,
+    "tax_amount": 4759.19,
+    "total_amount": 64249.01,
+    "items": [
+      {
+        "description": "Annual SLA Priority Support",
+        "quantity": 12,
+        "unit_price": 3206.82,
+        "tax_rate": 0.08,
+        "line_total": 38481.84
+      },
+      {
+        "description": "Managed Security & Compliance Audit",
+        "quantity": 9,
+        "unit_price": 2334.22,
+        "tax_rate": 0.08,
+        "line_total": 21007.98
+      }
+    ],
+    "status": "Open",
+    "is_synthetic": true
+  },
+  {
+    "id": "po_0106",
+    "po_number": "PO-2026-0106",
+    "vendor_id": "vnd_017",
+    "vendor_name": "Jones Inc Systems",
+    "customer_id": "cst_006",
+    "customer_name": "Vaughn, Burton and Garcia",
+    "contract_id": "cnt_0006",
+    "issue_date": "2025-11-18",
+    "expected_delivery_date": "2025-12-02",
+    "currency": "USD",
+    "tax_rate": 0.08,
+    "subtotal": 47536.92,
+    "tax_amount": 3802.95,
+    "total_amount": 51339.87,
+    "items": [
+      {
+        "description": "Annual SLA Priority Support",
+        "quantity": 12,
+        "unit_price": 3961.41,
+        "tax_rate": 0.08,
+        "line_total": 47536.92
+      }
+    ],
+    "status": "Open",
+    "is_synthetic": true
+  },
+  {
+    "id": "po_0107",
+    "po_number": "PO-2026-0107",
+    "vendor_id": "vnd_045",
+    "vendor_name": "Anderson-Marshall Solutions",
+    "customer_id": "cst_029",
+    "customer_name": "Kim-Wolfe",
+    "contract_id": "cnt_0007",
+    "issue_date": "2026-10-08",
+    "expected_delivery_date": "2026-10-22",
+    "currency": "USD",
+    "tax_rate": 0.08,
+    "subtotal": 20650.86,
+    "tax_amount": 1652.07,
+    "total_amount": 22302.93,
+    "items": [
+      {
+        "description": "Managed Security & Compliance Audit",
+        "quantity": 9,
+        "unit_price": 2294.54,
+        "tax_rate": 0.08,
+        "line_total": 20650.86
+      }
+    ],
+    "status": "Open",
+    "is_synthetic": true
+  },
+  {
+    "id": "po_0108",
+    "po_number": "PO-2026-0108",
+    "vendor_id": "vnd_003",
+    "vendor_name": "Wolfe LLC Systems",
+    "customer_id": "cst_010",
+    "customer_name": "Snyder LLC",
+    "contract_id": "cnt_0008",
+    "issue_date": "2026-05-23",
+    "expected_delivery_date": "2026-06-06",
+    "currency": "GBP",
+    "tax_rate": 0.08,
+    "subtotal": 11309.74,
+    "tax_amount": 904.78,
+    "total_amount": 12214.52,
+    "items": [
+      {
+        "description": "AI Document Extraction API Tier",
+        "quantity": 13,
+        "unit_price": 869.98,
+        "tax_rate": 0.08,
+        "line_total": 11309.74
+      }
+    ],
+    "status": "Open",
+    "is_synthetic": true
+  },
+  {
+    "id": "po_0109",
+    "po_number": "PO-2026-0109",
+    "vendor_id": "vnd_023",
+    "vendor_name": "Phillips Inc Solutions",
+    "customer_id": "cst_025",
+    "customer_name": "Stone-Ramos",
+    "contract_id": "cnt_0009",
+    "issue_date": "2026-02-23",
+    "expected_delivery_date": "2026-03-09",
+    "currency": "EUR",
+    "tax_rate": 0.08,
+    "subtotal": 16875.78,
+    "tax_amount": 1350.06,
+    "total_amount": 18225.84,
+    "items": [
+      {
+        "description": "Data Warehouse Connector Add-On",
+        "quantity": 13,
+        "unit_price": 687.45,
+        "tax_rate": 0.08,
+        "line_total": 8936.85
+      },
+      {
+        "description": "Managed Security & Compliance Audit",
+        "quantity": 3,
+        "unit_price": 2527.17,
+        "tax_rate": 0.08,
+        "line_total": 7581.51
+      },
+      {
+        "description": "Dedicated Engineering Support Hours",
+        "quantity": 2,
+        "unit_price": 178.71,
+        "tax_rate": 0.08,
+        "line_total": 357.42
+      }
+    ],
+    "status": "Open",
+    "is_synthetic": true
+  },
+  {
+    "id": "po_0110",
+    "po_number": "PO-2026-0110",
+    "vendor_id": "vnd_012",
+    "vendor_name": "Gill, Romero and Rodriguez Solutions",
+    "customer_id": "cst_029",
+    "customer_name": "Kim-Wolfe",
+    "contract_id": "cnt_0010",
+    "issue_date": "2026-05-11",
+    "expected_delivery_date": "2026-05-25",
+    "currency": "EUR",
+    "tax_rate": 0.08,
+    "subtotal": 51216.35,
+    "tax_amount": 4097.31,
+    "total_amount": 55313.66,
+    "items": [
+      {
+        "description": "Annual SLA Priority Support",
+        "quantity": 13,
+        "unit_price": 3508.25,
+        "tax_rate": 0.08,
+        "line_total": 45607.25
+      },
+      {
+        "description": "Dedicated Engineering Support Hours",
+        "quantity": 10,
+        "unit_price": 179.1,
+        "tax_rate": 0.08,
+        "line_total": 1791.0
+      },
+      {
+        "description": "Data Warehouse Connector Add-On",
+        "quantity": 6,
+        "unit_price": 636.35,
+        "tax_rate": 0.08,
+        "line_total": 3818.1
+      }
+    ],
+    "status": "Open",
+    "is_synthetic": true
+  },
+  {
+    "id": "po_0111",
+    "po_number": "PO-2026-0111",
+    "vendor_id": "vnd_027",
+    "vendor_name": "Mahoney Inc Systems",
+    "customer_id": "cst_026",
+    "customer_name": "Morris-Garcia",
+    "contract_id": "cnt_0011",
+    "issue_date": "2026-01-03",
+    "expected_delivery_date": "2026-01-17",
+    "currency": "GBP",
+    "tax_rate": 0.08,
+    "subtotal": 28772.3,
+    "tax_amount": 2301.78,
+    "total_amount": 31074.08,
+    "items": [
+      {
+        "description": "Annual SLA Priority Support",
+        "quantity": 6,
+        "unit_price": 3262.29,
+        "tax_rate": 0.08,
+        "line_total": 19573.74
+      },
+      {
+        "description": "Data Warehouse Connector Add-On",
+        "quantity": 14,
+        "unit_price": 657.04,
+        "tax_rate": 0.08,
+        "line_total": 9198.56
+      }
+    ],
+    "status": "Open",
+    "is_synthetic": true
+  },
+  {
+    "id": "po_0112",
+    "po_number": "PO-2026-0112",
+    "vendor_id": "vnd_003",
+    "vendor_name": "Wolfe LLC Systems",
+    "customer_id": "cst_028",
+    "customer_name": "Brown-Stone",
+    "contract_id": "cnt_0012",
+    "issue_date": "2026-04-27",
+    "expected_delivery_date": "2026-05-11",
+    "currency": "GBP",
+    "tax_rate": 0.08,
+    "subtotal": 14150.88,
+    "tax_amount": 1132.07,
+    "total_amount": 15282.95,
+    "items": [
+      {
+        "description": "AI Document Extraction API Tier",
+        "quantity": 9,
+        "unit_price": 958.53,
+        "tax_rate": 0.08,
+        "line_total": 8626.77
+      },
+      {
+        "description": "Annual SLA Priority Support",
+        "quantity": 1,
+        "unit_price": 3877.47,
+        "tax_rate": 0.08,
+        "line_total": 3877.47
+      },
+      {
+        "description": "Dedicated Engineering Support Hours",
+        "quantity": 9,
+        "unit_price": 182.96,
+        "tax_rate": 0.08,
+        "line_total": 1646.64
+      }
+    ],
+    "status": "Open",
+    "is_synthetic": true
+  },
+  {
+    "id": "po_0113",
+    "po_number": "PO-2026-0113",
+    "vendor_id": "vnd_015",
+    "vendor_name": "Baker PLC Solutions",
+    "customer_id": "cst_008",
+    "customer_name": "Hernandez, Thompson and Boyd",
+    "contract_id": "cnt_0013",
+    "issue_date": "2026-11-11",
+    "expected_delivery_date": "2026-11-25",
+    "currency": "USD",
+    "tax_rate": 0.08,
+    "subtotal": 38784.0,
+    "tax_amount": 3102.72,
+    "total_amount": 41886.72,
+    "items": [
+      {
+        "description": "Managed Security & Compliance Audit",
+        "quantity": 15,
+        "unit_price": 2585.6,
+        "tax_rate": 0.08,
+        "line_total": 38784.0
+      }
+    ],
+    "status": "Open",
+    "is_synthetic": true
+  },
+  {
+    "id": "po_0114",
+    "po_number": "PO-2026-0114",
+    "vendor_id": "vnd_050",
+    "vendor_name": "Robinson-Graham Solutions",
+    "customer_id": "cst_009",
+    "customer_name": "Christian-Rivas",
+    "contract_id": "cnt_0014",
+    "issue_date": "2026-06-09",
+    "expected_delivery_date": "2026-06-23",
+    "currency": "USD",
+    "tax_rate": 0.08,
+    "subtotal": 58189.85,
+    "tax_amount": 4655.19,
+    "total_amount": 62845.04,
+    "items": [
+      {
+        "description": "Managed Security & Compliance Audit",
+        "quantity": 4,
+        "unit_price": 2541.03,
+        "tax_rate": 0.08,
+        "line_total": 10164.12
+      },
+      {
+        "description": "Enterprise Cloud Platform License",
+        "quantity": 9,
+        "unit_price": 1162.34,
+        "tax_rate": 0.08,
+        "line_total": 10461.06
+      },
+      {
+        "description": "Annual SLA Priority Support",
+        "quantity": 11,
+        "unit_price": 3414.97,
+        "tax_rate": 0.08,
+        "line_total": 37564.67
+      }
+    ],
+    "status": "Open",
+    "is_synthetic": true
+  },
+  {
+    "id": "po_0115",
+    "po_number": "PO-2026-0115",
+    "vendor_id": "vnd_008",
+    "vendor_name": "Adams-Clark Tech",
+    "customer_id": "cst_029",
+    "customer_name": "Kim-Wolfe",
+    "contract_id": "cnt_0015",
+    "issue_date": "2025-08-08",
+    "expected_delivery_date": "2025-08-22",
+    "currency": "EUR",
+    "tax_rate": 0.08,
+    "subtotal": 6218.3,
+    "tax_amount": 497.46,
+    "total_amount": 6715.76,
+    "items": [
+      {
+        "description": "Data Warehouse Connector Add-On",
+        "quantity": 11,
+        "unit_price": 565.3,
+        "tax_rate": 0.08,
+        "line_total": 6218.3
+      }
+    ],
+    "status": "Open",
+    "is_synthetic": true
+  },
+  {
+    "id": "po_0116",
+    "po_number": "PO-2026-0116",
+    "vendor_id": "vnd_039",
+    "vendor_name": "Mccullough, Hunter and Estrada Systems",
+    "customer_id": "cst_014",
+    "customer_name": "Robinson Group",
+    "contract_id": "cnt_0016",
+    "issue_date": "2026-06-27",
+    "expected_delivery_date": "2026-07-11",
+    "currency": "GBP",
+    "tax_rate": 0.08,
+    "subtotal": 9874.7,
+    "tax_amount": 789.98,
+    "total_amount": 10664.68,
+    "items": [
+      {
+        "description": "AI Document Extraction API Tier",
+        "quantity": 11,
+        "unit_price": 897.7,
+        "tax_rate": 0.08,
+        "line_total": 9874.7
+      }
+    ],
+    "status": "Open",
+    "is_synthetic": true
+  },
+  {
+    "id": "po_0117",
+    "po_number": "PO-2026-0117",
+    "vendor_id": "vnd_037",
+    "vendor_name": "Carlson LLC Systems",
+    "customer_id": "cst_007",
+    "customer_name": "Hunter LLC",
+    "contract_id": "cnt_0017",
+    "issue_date": "2026-08-13",
+    "expected_delivery_date": "2026-08-27",
+    "currency": "GBP",
+    "tax_rate": 0.08,
+    "subtotal": 11561.26,
+    "tax_amount": 924.9,
+    "total_amount": 12486.16,
+    "items": [
+      {
+        "description": "Data Warehouse Connector Add-On",
+        "quantity": 14,
+        "unit_price": 669.57,
+        "tax_rate": 0.08,
+        "line_total": 9373.98
+      },
+      {
+        "description": "Enterprise Cloud Platform License",
+        "quantity": 2,
+        "unit_price": 1093.64,
+        "tax_rate": 0.08,
+        "line_total": 2187.28
+      }
+    ],
+    "status": "Open",
+    "is_synthetic": true
+  },
+  {
+    "id": "po_0118",
+    "po_number": "PO-2026-0118",
+    "vendor_id": "vnd_005",
+    "vendor_name": "Lee, Jones and Stanley Services",
+    "customer_id": "cst_022",
+    "customer_name": "Serrano-Jones",
+    "contract_id": "cnt_0018",
+    "issue_date": "2025-09-09",
+    "expected_delivery_date": "2025-09-23",
+    "currency": "USD",
+    "tax_rate": 0.08,
+    "subtotal": 34771.76,
+    "tax_amount": 2781.74,
+    "total_amount": 37553.5,
+    "items": [
+      {
+        "description": "Managed Security & Compliance Audit",
+        "quantity": 10,
+        "unit_price": 2543.39,
+        "tax_rate": 0.08,
+        "line_total": 25433.9
+      },
+      {
+        "description": "AI Document Extraction API Tier",
+        "quantity": 8,
+        "unit_price": 953.91,
+        "tax_rate": 0.08,
+        "line_total": 7631.28
+      },
+      {
+        "description": "Dedicated Engineering Support Hours",
+        "quantity": 9,
+        "unit_price": 189.62,
+        "tax_rate": 0.08,
+        "line_total": 1706.58
+      }
+    ],
+    "status": "Open",
+    "is_synthetic": true
+  },
+  {
+    "id": "po_0119",
+    "po_number": "PO-2026-0119",
+    "vendor_id": "vnd_020",
+    "vendor_name": "White-Ford Solutions",
+    "customer_id": "cst_017",
+    "customer_name": "Everett-Woods",
+    "contract_id": "cnt_0019",
+    "issue_date": "2026-06-27",
+    "expected_delivery_date": "2026-07-11",
+    "currency": "GBP",
+    "tax_rate": 0.08,
+    "subtotal": 6447.94,
+    "tax_amount": 515.84,
+    "total_amount": 6963.78,
+    "items": [
+      {
+        "description": "AI Document Extraction API Tier",
+        "quantity": 5,
+        "unit_price": 861.38,
+        "tax_rate": 0.08,
+        "line_total": 4306.9
+      },
+      {
+        "description": "Dedicated Engineering Support Hours",
+        "quantity": 12,
+        "unit_price": 178.42,
+        "tax_rate": 0.08,
+        "line_total": 2141.04
+      }
+    ],
+    "status": "Open",
+    "is_synthetic": true
+  },
+  {
+    "id": "po_0120",
+    "po_number": "PO-2026-0120",
+    "vendor_id": "vnd_013",
+    "vendor_name": "Sellers, George and Burns Tech",
+    "customer_id": "cst_014",
+    "customer_name": "Robinson Group",
+    "contract_id": "cnt_0020",
+    "issue_date": "2026-01-05",
+    "expected_delivery_date": "2026-01-19",
+    "currency": "USD",
+    "tax_rate": 0.08,
+    "subtotal": 11038.85,
+    "tax_amount": 883.11,
+    "total_amount": 11921.96,
+    "items": [
+      {
+        "description": "Dedicated Engineering Support Hours",
+        "quantity": 4,
+        "unit_price": 192.08,
+        "tax_rate": 0.08,
+        "line_total": 768.32
+      },
+      {
+        "description": "Annual SLA Priority Support",
+        "quantity": 3,
+        "unit_price": 3423.51,
+        "tax_rate": 0.08,
+        "line_total": 10270.53
+      }
+    ],
+    "status": "Open",
+    "is_synthetic": true
+  },
+  {
+    "id": "po_0121",
+    "po_number": "PO-2026-0121",
+    "vendor_id": "vnd_001",
+    "vendor_name": "Rodriguez, Figueroa and Sanchez Systems",
+    "customer_id": "cst_010",
+    "customer_name": "Snyder LLC",
+    "contract_id": "cnt_0021",
+    "issue_date": "2026-07-10",
+    "expected_delivery_date": "2026-07-24",
+    "currency": "USD",
+    "tax_rate": 0.08,
+    "subtotal": 36052.8,
+    "tax_amount": 2884.22,
+    "total_amount": 38937.02,
+    "items": [
+      {
+        "description": "Managed Security & Compliance Audit",
+        "quantity": 13,
+        "unit_price": 2382.32,
+        "tax_rate": 0.08,
+        "line_total": 30970.16
+      },
+      {
+        "description": "Dedicated Engineering Support Hours",
+        "quantity": 9,
+        "unit_price": 180.68,
+        "tax_rate": 0.08,
+        "line_total": 1626.12
+      },
+      {
+        "description": "AI Document Extraction API Tier",
+        "quantity": 4,
+        "unit_price": 864.13,
+        "tax_rate": 0.08,
+        "line_total": 3456.52
+      }
+    ],
+    "status": "Open",
+    "is_synthetic": true
+  },
+  {
+    "id": "po_0122",
+    "po_number": "PO-2026-0122",
+    "vendor_id": "vnd_029",
+    "vendor_name": "Nelson PLC Tech",
+    "customer_id": "cst_022",
+    "customer_name": "Serrano-Jones",
+    "contract_id": "cnt_0022",
+    "issue_date": "2026-08-13",
+    "expected_delivery_date": "2026-08-27",
+    "currency": "GBP",
+    "tax_rate": 0.08,
+    "subtotal": 28894.48,
+    "tax_amount": 2311.56,
+    "total_amount": 31206.04,
+    "items": [
+      {
+        "description": "AI Document Extraction API Tier",
+        "quantity": 2,
+        "unit_price": 775.75,
+        "tax_rate": 0.08,
+        "line_total": 1551.5
+      },
+      {
+        "description": "Annual SLA Priority Support",
+        "quantity": 7,
+        "unit_price": 3906.14,
+        "tax_rate": 0.08,
+        "line_total": 27342.98
+      }
+    ],
+    "status": "Open",
+    "is_synthetic": true
+  },
+  {
+    "id": "po_0123",
+    "po_number": "PO-2026-0123",
+    "vendor_id": "vnd_019",
+    "vendor_name": "Valdez, Lucas and Brown Services",
+    "customer_id": "cst_017",
+    "customer_name": "Everett-Woods",
+    "contract_id": "cnt_0023",
+    "issue_date": "2026-01-04",
+    "expected_delivery_date": "2026-01-18",
+    "currency": "USD",
+    "tax_rate": 0.08,
+    "subtotal": 11684.12,
+    "tax_amount": 934.73,
+    "total_amount": 12618.85,
+    "items": [
+      {
+        "description": "AI Document Extraction API Tier",
+        "quantity": 14,
+        "unit_price": 834.58,
+        "tax_rate": 0.08,
+        "line_total": 11684.12
+      }
+    ],
+    "status": "Open",
+    "is_synthetic": true
+  },
+  {
+    "id": "po_0124",
+    "po_number": "PO-2026-0124",
+    "vendor_id": "vnd_015",
+    "vendor_name": "Baker PLC Solutions",
+    "customer_id": "cst_026",
+    "customer_name": "Morris-Garcia",
+    "contract_id": "cnt_0024",
+    "issue_date": "2026-09-09",
+    "expected_delivery_date": "2026-09-23",
+    "currency": "USD",
+    "tax_rate": 0.08,
+    "subtotal": 32101.61,
+    "tax_amount": 2568.13,
+    "total_amount": 34669.74,
+    "items": [
+      {
+        "description": "Managed Security & Compliance Audit",
+        "quantity": 8,
+        "unit_price": 2757.58,
+        "tax_rate": 0.08,
+        "line_total": 22060.64
+      },
+      {
+        "description": "AI Document Extraction API Tier",
+        "quantity": 8,
+        "unit_price": 870.99,
+        "tax_rate": 0.08,
+        "line_total": 6967.92
+      },
+      {
+        "description": "Data Warehouse Connector Add-On",
+        "quantity": 5,
+        "unit_price": 614.61,
+        "tax_rate": 0.08,
+        "line_total": 3073.05
+      }
+    ],
+    "status": "Open",
+    "is_synthetic": true
+  },
+  {
+    "id": "po_0125",
+    "po_number": "PO-2026-0125",
+    "vendor_id": "vnd_050",
+    "vendor_name": "Robinson-Graham Solutions",
+    "customer_id": "cst_003",
+    "customer_name": "Cooke LLC",
+    "contract_id": "cnt_0025",
+    "issue_date": "2026-03-30",
+    "expected_delivery_date": "2026-04-13",
+    "currency": "USD",
+    "tax_rate": 0.08,
+    "subtotal": 3356.3,
+    "tax_amount": 268.5,
+    "total_amount": 3624.8,
+    "items": [
+      {
+        "description": "Data Warehouse Connector Add-On",
+        "quantity": 4,
+        "unit_price": 572.27,
+        "tax_rate": 0.08,
+        "line_total": 2289.08
+      },
+      {
+        "description": "Dedicated Engineering Support Hours",
+        "quantity": 6,
+        "unit_price": 177.87,
+        "tax_rate": 0.08,
+        "line_total": 1067.22
+      }
+    ],
+    "status": "Open",
+    "is_synthetic": true
+  },
+  {
+    "id": "po_0126",
+    "po_number": "PO-2026-0126",
+    "vendor_id": "vnd_016",
+    "vendor_name": "Lam-Hayes Labs",
+    "customer_id": "cst_005",
+    "customer_name": "Oconnell Inc",
+    "contract_id": "cnt_0026",
+    "issue_date": "2025-12-31",
+    "expected_delivery_date": "2026-01-14",
+    "currency": "USD",
+    "tax_rate": 0.08,
+    "subtotal": 5632.86,
+    "tax_amount": 450.63,
+    "total_amount": 6083.49,
+    "items": [
+      {
+        "description": "Data Warehouse Connector Add-On",
+        "quantity": 5,
+        "unit_price": 620.5,
+        "tax_rate": 0.08,
+        "line_total": 3102.5
+      },
+      {
+        "description": "Dedicated Engineering Support Hours",
+        "quantity": 14,
+        "unit_price": 180.74,
+        "tax_rate": 0.08,
+        "line_total": 2530.36
+      }
+    ],
+    "status": "Open",
+    "is_synthetic": true
+  },
+  {
+    "id": "po_0127",
+    "po_number": "PO-2026-0127",
+    "vendor_id": "vnd_045",
+    "vendor_name": "Anderson-Marshall Solutions",
+    "customer_id": "cst_017",
+    "customer_name": "Everett-Woods",
+    "contract_id": "cnt_0027",
+    "issue_date": "2026-03-29",
+    "expected_delivery_date": "2026-04-12",
+    "currency": "USD",
+    "tax_rate": 0.08,
+    "subtotal": 47937.4,
+    "tax_amount": 3834.99,
+    "total_amount": 51772.39,
+    "items": [
+      {
+        "description": "Annual SLA Priority Support",
+        "quantity": 13,
+        "unit_price": 3502.85,
+        "tax_rate": 0.08,
+        "line_total": 45537.05
+      },
+      {
+        "description": "Managed Security & Compliance Audit",
+        "quantity": 1,
+        "unit_price": 2400.35,
+        "tax_rate": 0.08,
+        "line_total": 2400.35
+      }
+    ],
+    "status": "Open",
+    "is_synthetic": true
+  },
+  {
+    "id": "po_0128",
+    "po_number": "PO-2026-0128",
+    "vendor_id": "vnd_030",
+    "vendor_name": "Walters LLC Tech",
+    "customer_id": "cst_022",
+    "customer_name": "Serrano-Jones",
+    "contract_id": "cnt_0028",
+    "issue_date": "2026-03-23",
+    "expected_delivery_date": "2026-04-06",
+    "currency": "USD",
+    "tax_rate": 0.08,
+    "subtotal": 25962.32,
+    "tax_amount": 2076.99,
+    "total_amount": 28039.31,
+    "items": [
+      {
+        "description": "AI Document Extraction API Tier",
+        "quantity": 2,
+        "unit_price": 847.1,
+        "tax_rate": 0.08,
+        "line_total": 1694.2
+      },
+      {
+        "description": "Managed Security & Compliance Audit",
+        "quantity": 8,
+        "unit_price": 2618.64,
+        "tax_rate": 0.08,
+        "line_total": 20949.12
+      },
+      {
+        "description": "Data Warehouse Connector Add-On",
+        "quantity": 5,
+        "unit_price": 663.8,
+        "tax_rate": 0.08,
+        "line_total": 3319.0
+      }
+    ],
+    "status": "Open",
+    "is_synthetic": true
+  },
+  {
+    "id": "po_0129",
+    "po_number": "PO-2026-0129",
+    "vendor_id": "vnd_047",
+    "vendor_name": "Gonzales-Reeves Systems",
+    "customer_id": "cst_029",
+    "customer_name": "Kim-Wolfe",
+    "contract_id": "cnt_0029",
+    "issue_date": "2026-04-08",
+    "expected_delivery_date": "2026-04-22",
+    "currency": "GBP",
+    "tax_rate": 0.08,
+    "subtotal": 27767.47,
+    "tax_amount": 2221.4,
+    "total_amount": 29988.87,
+    "items": [
+      {
+        "description": "Data Warehouse Connector Add-On",
+        "quantity": 2,
+        "unit_price": 599.09,
+        "tax_rate": 0.08,
+        "line_total": 1198.18
+      },
+      {
+        "description": "Enterprise Cloud Platform License",
+        "quantity": 13,
+        "unit_price": 1376.04,
+        "tax_rate": 0.08,
+        "line_total": 17888.52
+      },
+      {
+        "description": "AI Document Extraction API Tier",
+        "quantity": 9,
+        "unit_price": 964.53,
+        "tax_rate": 0.08,
+        "line_total": 8680.77
+      }
+    ],
+    "status": "Open",
+    "is_synthetic": true
+  },
+  {
+    "id": "po_0130",
+    "po_number": "PO-2026-0130",
+    "vendor_id": "vnd_049",
+    "vendor_name": "James, Smith and Bell Services",
+    "customer_id": "cst_008",
+    "customer_name": "Hernandez, Thompson and Boyd",
+    "contract_id": "cnt_0030",
+    "issue_date": "2025-09-18",
+    "expected_delivery_date": "2025-10-02",
+    "currency": "USD",
+    "tax_rate": 0.08,
+    "subtotal": 5401.89,
+    "tax_amount": 432.15,
+    "total_amount": 5834.04,
+    "items": [
+      {
+        "description": "Data Warehouse Connector Add-On",
+        "quantity": 9,
+        "unit_price": 600.21,
+        "tax_rate": 0.08,
+        "line_total": 5401.89
+      }
+    ],
+    "status": "Open",
+    "is_synthetic": true
+  },
+  {
+    "id": "po_0131",
+    "po_number": "PO-2026-0131",
+    "vendor_id": "vnd_018",
+    "vendor_name": "Kennedy, Mueller and Aguirre Solutions",
+    "customer_id": "cst_015",
+    "customer_name": "Ward LLC",
+    "contract_id": "cnt_0031",
+    "issue_date": "2026-10-07",
+    "expected_delivery_date": "2026-10-21",
+    "currency": "EUR",
+    "tax_rate": 0.08,
+    "subtotal": 3882.24,
+    "tax_amount": 310.58,
+    "total_amount": 4192.82,
+    "items": [
+      {
+        "description": "Enterprise Cloud Platform License",
+        "quantity": 3,
+        "unit_price": 1294.08,
+        "tax_rate": 0.08,
+        "line_total": 3882.24
+      }
+    ],
+    "status": "Open",
+    "is_synthetic": true
+  },
+  {
+    "id": "po_0132",
+    "po_number": "PO-2026-0132",
+    "vendor_id": "vnd_006",
+    "vendor_name": "Wood and Sons Services",
+    "customer_id": "cst_005",
+    "customer_name": "Oconnell Inc",
+    "contract_id": "cnt_0032",
+    "issue_date": "2026-09-27",
+    "expected_delivery_date": "2026-10-11",
+    "currency": "USD",
+    "tax_rate": 0.08,
+    "subtotal": 12631.58,
+    "tax_amount": 1010.53,
+    "total_amount": 13642.11,
+    "items": [
+      {
+        "description": "Dedicated Engineering Support Hours",
+        "quantity": 6,
+        "unit_price": 220.9,
+        "tax_rate": 0.08,
+        "line_total": 1325.4
+      },
+      {
+        "description": "AI Document Extraction API Tier",
+        "quantity": 6,
+        "unit_price": 799.53,
+        "tax_rate": 0.08,
+        "line_total": 4797.18
+      },
+      {
+        "description": "Data Warehouse Connector Add-On",
+        "quantity": 10,
+        "unit_price": 650.9,
+        "tax_rate": 0.08,
+        "line_total": 6509.0
+      }
+    ],
+    "status": "Open",
+    "is_synthetic": true
+  },
+  {
+    "id": "po_0133",
+    "po_number": "PO-2026-0133",
+    "vendor_id": "vnd_027",
+    "vendor_name": "Mahoney Inc Systems",
+    "customer_id": "cst_011",
+    "customer_name": "Smith, Vaughan and Miller",
+    "contract_id": "cnt_0033",
+    "issue_date": "2026-02-28",
+    "expected_delivery_date": "2026-03-14",
+    "currency": "GBP",
+    "tax_rate": 0.08,
+    "subtotal": 36421.78,
+    "tax_amount": 2913.74,
+    "total_amount": 39335.52,
+    "items": [
+      {
+        "description": "Managed Security & Compliance Audit",
+        "quantity": 12,
+        "unit_price": 2497.75,
+        "tax_rate": 0.08,
+        "line_total": 29973.0
+      },
+      {
+        "description": "Data Warehouse Connector Add-On",
+        "quantity": 8,
+        "unit_price": 662.36,
+        "tax_rate": 0.08,
+        "line_total": 5298.88
+      },
+      {
+        "description": "Dedicated Engineering Support Hours",
+        "quantity": 6,
+        "unit_price": 191.65,
+        "tax_rate": 0.08,
+        "line_total": 1149.9
+      }
+    ],
+    "status": "Open",
+    "is_synthetic": true
+  },
+  {
+    "id": "po_0134",
+    "po_number": "PO-2026-0134",
+    "vendor_id": "vnd_050",
+    "vendor_name": "Robinson-Graham Solutions",
+    "customer_id": "cst_019",
+    "customer_name": "Dalton-Branch",
+    "contract_id": "cnt_0034",
+    "issue_date": "2025-07-24",
+    "expected_delivery_date": "2025-08-07",
+    "currency": "USD",
+    "tax_rate": 0.08,
+    "subtotal": 44792.28,
+    "tax_amount": 3583.38,
+    "total_amount": 48375.66,
+    "items": [
+      {
+        "description": "Data Warehouse Connector Add-On",
+        "quantity": 13,
+        "unit_price": 674.82,
+        "tax_rate": 0.08,
+        "line_total": 8772.66
+      },
+      {
+        "description": "Managed Security & Compliance Audit",
+        "quantity": 14,
+        "unit_price": 2572.83,
+        "tax_rate": 0.08,
+        "line_total": 36019.62
+      }
+    ],
+    "status": "Open",
+    "is_synthetic": true
+  },
+  {
+    "id": "po_0135",
+    "po_number": "PO-2026-0135",
+    "vendor_id": "vnd_023",
+    "vendor_name": "Phillips Inc Solutions",
+    "customer_id": "cst_010",
+    "customer_name": "Snyder LLC",
+    "contract_id": "cnt_0035",
+    "issue_date": "2025-10-25",
+    "expected_delivery_date": "2025-11-08",
+    "currency": "EUR",
+    "tax_rate": 0.08,
+    "subtotal": 30335.23,
+    "tax_amount": 2426.82,
+    "total_amount": 32762.05,
+    "items": [
+      {
+        "description": "Dedicated Engineering Support Hours",
+        "quantity": 12,
+        "unit_price": 178.0,
+        "tax_rate": 0.08,
+        "line_total": 2136.0
+      },
+      {
+        "description": "Managed Security & Compliance Audit",
+        "quantity": 8,
+        "unit_price": 2262.31,
+        "tax_rate": 0.08,
+        "line_total": 18098.48
+      },
+      {
+        "description": "AI Document Extraction API Tier",
+        "quantity": 11,
+        "unit_price": 918.25,
+        "tax_rate": 0.08,
+        "line_total": 10100.75
+      }
+    ],
+    "status": "Open",
+    "is_synthetic": true
+  },
+  {
+    "id": "po_0136",
+    "po_number": "PO-2026-0136",
+    "vendor_id": "vnd_018",
+    "vendor_name": "Kennedy, Mueller and Aguirre Solutions",
+    "customer_id": "cst_014",
+    "customer_name": "Robinson Group",
+    "contract_id": "cnt_0036",
+    "issue_date": "2026-04-03",
+    "expected_delivery_date": "2026-04-17",
+    "currency": "EUR",
+    "tax_rate": 0.08,
+    "subtotal": 12710.48,
+    "tax_amount": 1016.84,
+    "total_amount": 13727.32,
+    "items": [
+      {
+        "description": "Annual SLA Priority Support",
+        "quantity": 4,
+        "unit_price": 3177.62,
+        "tax_rate": 0.08,
+        "line_total": 12710.48
+      }
+    ],
+    "status": "Open",
+    "is_synthetic": true
+  },
+  {
+    "id": "po_0137",
+    "po_number": "PO-2026-0137",
+    "vendor_id": "vnd_030",
+    "vendor_name": "Walters LLC Tech",
+    "customer_id": "cst_030",
+    "customer_name": "Tran Inc",
+    "contract_id": "cnt_0037",
+    "issue_date": "2026-10-23",
+    "expected_delivery_date": "2026-11-06",
+    "currency": "USD",
+    "tax_rate": 0.08,
+    "subtotal": 858.72,
+    "tax_amount": 68.7,
+    "total_amount": 927.42,
+    "items": [
+      {
+        "description": "AI Document Extraction API Tier",
+        "quantity": 1,
+        "unit_price": 858.72,
+        "tax_rate": 0.08,
+        "line_total": 858.72
+      }
+    ],
+    "status": "Open",
+    "is_synthetic": true
+  },
+  {
+    "id": "po_0138",
+    "po_number": "PO-2026-0138",
+    "vendor_id": "vnd_028",
+    "vendor_name": "Contreras PLC Systems",
+    "customer_id": "cst_005",
+    "customer_name": "Oconnell Inc",
+    "contract_id": "cnt_0038",
+    "issue_date": "2025-09-22",
+    "expected_delivery_date": "2025-10-06",
+    "currency": "USD",
+    "tax_rate": 0.08,
+    "subtotal": 2225.28,
+    "tax_amount": 178.02,
+    "total_amount": 2403.3,
+    "items": [
+      {
+        "description": "Dedicated Engineering Support Hours",
+        "quantity": 12,
+        "unit_price": 185.44,
+        "tax_rate": 0.08,
+        "line_total": 2225.28
+      }
+    ],
+    "status": "Open",
+    "is_synthetic": true
+  },
+  {
+    "id": "po_0139",
+    "po_number": "PO-2026-0139",
+    "vendor_id": "vnd_030",
+    "vendor_name": "Walters LLC Tech",
+    "customer_id": "cst_011",
+    "customer_name": "Smith, Vaughan and Miller",
+    "contract_id": "cnt_0039",
+    "issue_date": "2026-06-26",
+    "expected_delivery_date": "2026-07-10",
+    "currency": "USD",
+    "tax_rate": 0.08,
+    "subtotal": 16960.41,
+    "tax_amount": 1356.83,
+    "total_amount": 18317.24,
+    "items": [
+      {
+        "description": "Dedicated Engineering Support Hours",
+        "quantity": 9,
+        "unit_price": 185.61,
+        "tax_rate": 0.08,
+        "line_total": 1670.49
+      },
+      {
+        "description": "Enterprise Cloud Platform License",
+        "quantity": 6,
+        "unit_price": 1379.44,
+        "tax_rate": 0.08,
+        "line_total": 8276.64
+      },
+      {
+        "description": "AI Document Extraction API Tier",
+        "quantity": 8,
+        "unit_price": 876.66,
+        "tax_rate": 0.08,
+        "line_total": 7013.28
+      }
+    ],
+    "status": "Open",
+    "is_synthetic": true
+  },
+  {
+    "id": "po_0140",
+    "po_number": "PO-2026-0140",
+    "vendor_id": "vnd_006",
+    "vendor_name": "Wood and Sons Services",
+    "customer_id": "cst_016",
+    "customer_name": "Raymond, Little and Mullins",
+    "contract_id": "cnt_0040",
+    "issue_date": "2026-11-24",
+    "expected_delivery_date": "2026-12-08",
+    "currency": "USD",
+    "tax_rate": 0.08,
+    "subtotal": 3022.35,
+    "tax_amount": 241.79,
+    "total_amount": 3264.14,
+    "items": [
+      {
+        "description": "Dedicated Engineering Support Hours",
+        "quantity": 15,
+        "unit_price": 201.49,
+        "tax_rate": 0.08,
+        "line_total": 3022.35
+      }
+    ],
+    "status": "Open",
+    "is_synthetic": true
+  },
+  {
+    "id": "po_0141",
+    "po_number": "PO-2026-0141",
+    "vendor_id": "vnd_005",
+    "vendor_name": "Lee, Jones and Stanley Services",
+    "customer_id": "cst_025",
+    "customer_name": "Stone-Ramos",
+    "contract_id": "cnt_0041",
+    "issue_date": "2025-08-14",
+    "expected_delivery_date": "2025-08-28",
+    "currency": "USD",
+    "tax_rate": 0.08,
+    "subtotal": 45046.2,
+    "tax_amount": 3603.7,
+    "total_amount": 48649.9,
+    "items": [
+      {
+        "description": "Annual SLA Priority Support",
+        "quantity": 10,
+        "unit_price": 3573.66,
+        "tax_rate": 0.08,
+        "line_total": 35736.6
+      },
+      {
+        "description": "Managed Security & Compliance Audit",
+        "quantity": 4,
+        "unit_price": 2327.4,
+        "tax_rate": 0.08,
+        "line_total": 9309.6
+      }
+    ],
+    "status": "Open",
+    "is_synthetic": true
+  },
+  {
+    "id": "po_0142",
+    "po_number": "PO-2026-0142",
+    "vendor_id": "vnd_002",
+    "vendor_name": "Wagner Inc Solutions",
+    "customer_id": "cst_020",
+    "customer_name": "Miller, Allen and Arnold",
+    "contract_id": "cnt_0042",
+    "issue_date": "2026-09-15",
+    "expected_delivery_date": "2026-09-29",
+    "currency": "USD",
+    "tax_rate": 0.08,
+    "subtotal": 30334.2,
+    "tax_amount": 2426.74,
+    "total_amount": 32760.94,
+    "items": [
+      {
+        "description": "Managed Security & Compliance Audit",
+        "quantity": 13,
+        "unit_price": 2333.4,
+        "tax_rate": 0.08,
+        "line_total": 30334.2
+      }
+    ],
+    "status": "Open",
+    "is_synthetic": true
+  },
+  {
+    "id": "po_0143",
+    "po_number": "PO-2026-0143",
+    "vendor_id": "vnd_014",
+    "vendor_name": "Miller Group Tech",
+    "customer_id": "cst_015",
+    "customer_name": "Ward LLC",
+    "contract_id": "cnt_0043",
+    "issue_date": "2025-12-03",
+    "expected_delivery_date": "2025-12-17",
+    "currency": "GBP",
+    "tax_rate": 0.08,
+    "subtotal": 58846.34,
+    "tax_amount": 4707.71,
+    "total_amount": 63554.05,
+    "items": [
+      {
+        "description": "Annual SLA Priority Support",
+        "quantity": 8,
+        "unit_price": 3455.2,
+        "tax_rate": 0.08,
+        "line_total": 27641.6
+      },
+      {
+        "description": "Dedicated Engineering Support Hours",
+        "quantity": 15,
+        "unit_price": 221.06,
+        "tax_rate": 0.08,
+        "line_total": 3315.9
+      },
+      {
+        "description": "Managed Security & Compliance Audit",
+        "quantity": 12,
+        "unit_price": 2324.07,
+        "tax_rate": 0.08,
+        "line_total": 27888.84
+      }
+    ],
+    "status": "Open",
+    "is_synthetic": true
+  },
+  {
+    "id": "po_0144",
+    "po_number": "PO-2026-0144",
+    "vendor_id": "vnd_011",
+    "vendor_name": "Dyer, Potter and Mack Systems",
+    "customer_id": "cst_010",
+    "customer_name": "Snyder LLC",
+    "contract_id": "cnt_0044",
+    "issue_date": "2026-09-26",
+    "expected_delivery_date": "2026-10-10",
+    "currency": "USD",
+    "tax_rate": 0.08,
+    "subtotal": 71190.87,
+    "tax_amount": 5695.27,
+    "total_amount": 76886.14,
+    "items": [
+      {
+        "description": "Annual SLA Priority Support",
+        "quantity": 15,
+        "unit_price": 4007.64,
+        "tax_rate": 0.08,
+        "line_total": 60114.6
+      },
+      {
+        "description": "Data Warehouse Connector Add-On",
+        "quantity": 14,
+        "unit_price": 591.77,
+        "tax_rate": 0.08,
+        "line_total": 8284.78
+      },
+      {
+        "description": "Dedicated Engineering Support Hours",
+        "quantity": 13,
+        "unit_price": 214.73,
+        "tax_rate": 0.08,
+        "line_total": 2791.49
+      }
+    ],
+    "status": "Open",
+    "is_synthetic": true
+  },
+  {
+    "id": "po_0145",
+    "po_number": "PO-2026-0145",
+    "vendor_id": "vnd_046",
+    "vendor_name": "Manning Group Services",
+    "customer_id": "cst_007",
+    "customer_name": "Hunter LLC",
+    "contract_id": "cnt_0045",
+    "issue_date": "2026-10-24",
+    "expected_delivery_date": "2026-11-07",
+    "currency": "USD",
+    "tax_rate": 0.08,
+    "subtotal": 26489.04,
+    "tax_amount": 2119.12,
+    "total_amount": 28608.16,
+    "items": [
+      {
+        "description": "Managed Security & Compliance Audit",
+        "quantity": 12,
+        "unit_price": 2207.42,
+        "tax_rate": 0.08,
+        "line_total": 26489.04
+      }
+    ],
+    "status": "Open",
+    "is_synthetic": true
+  },
+  {
+    "id": "po_0146",
+    "po_number": "PO-2026-0146",
+    "vendor_id": "vnd_039",
+    "vendor_name": "Mccullough, Hunter and Estrada Systems",
+    "customer_id": "cst_026",
+    "customer_name": "Morris-Garcia",
+    "contract_id": "cnt_0046",
+    "issue_date": "2026-10-11",
+    "expected_delivery_date": "2026-10-25",
+    "currency": "GBP",
+    "tax_rate": 0.08,
+    "subtotal": 21604.62,
+    "tax_amount": 1728.37,
+    "total_amount": 23332.99,
+    "items": [
+      {
+        "description": "Managed Security & Compliance Audit",
+        "quantity": 4,
+        "unit_price": 2656.77,
+        "tax_rate": 0.08,
+        "line_total": 10627.08
+      },
+      {
+        "description": "Dedicated Engineering Support Hours",
+        "quantity": 5,
+        "unit_price": 220.98,
+        "tax_rate": 0.08,
+        "line_total": 1104.9
+      },
+      {
+        "description": "AI Document Extraction API Tier",
+        "quantity": 12,
+        "unit_price": 822.72,
+        "tax_rate": 0.08,
+        "line_total": 9872.64
+      }
+    ],
+    "status": "Open",
+    "is_synthetic": true
+  },
+  {
+    "id": "po_0147",
+    "po_number": "PO-2026-0147",
+    "vendor_id": "vnd_005",
+    "vendor_name": "Lee, Jones and Stanley Services",
+    "customer_id": "cst_017",
+    "customer_name": "Everett-Woods",
+    "contract_id": "cnt_0047",
+    "issue_date": "2025-12-23",
+    "expected_delivery_date": "2026-01-06",
+    "currency": "USD",
+    "tax_rate": 0.08,
+    "subtotal": 31031.86,
+    "tax_amount": 2482.55,
+    "total_amount": 33514.41,
+    "items": [
+      {
+        "description": "Annual SLA Priority Support",
+        "quantity": 4,
+        "unit_price": 3194.42,
+        "tax_rate": 0.08,
+        "line_total": 12777.68
+      },
+      {
+        "description": "Data Warehouse Connector Add-On",
+        "quantity": 15,
+        "unit_price": 619.66,
+        "tax_rate": 0.08,
+        "line_total": 9294.9
+      },
+      {
+        "description": "AI Document Extraction API Tier",
+        "quantity": 11,
+        "unit_price": 814.48,
+        "tax_rate": 0.08,
+        "line_total": 8959.28
+      }
+    ],
+    "status": "Open",
+    "is_synthetic": true
+  },
+  {
+    "id": "po_0148",
+    "po_number": "PO-2026-0148",
+    "vendor_id": "vnd_024",
+    "vendor_name": "Miller, Lopez and Larson Services",
+    "customer_id": "cst_021",
+    "customer_name": "Heath, Jones and Hall",
+    "contract_id": "cnt_0048",
+    "issue_date": "2025-08-20",
+    "expected_delivery_date": "2025-09-03",
+    "currency": "GBP",
+    "tax_rate": 0.08,
+    "subtotal": 5664.69,
+    "tax_amount": 453.18,
+    "total_amount": 6117.87,
+    "items": [
+      {
+        "description": "Managed Security & Compliance Audit",
+        "quantity": 2,
+        "unit_price": 2568.72,
+        "tax_rate": 0.08,
+        "line_total": 5137.44
+      },
+      {
+        "description": "Dedicated Engineering Support Hours",
+        "quantity": 3,
+        "unit_price": 175.75,
+        "tax_rate": 0.08,
+        "line_total": 527.25
+      }
+    ],
+    "status": "Open",
+    "is_synthetic": true
+  },
+  {
+    "id": "po_0149",
+    "po_number": "PO-2026-0149",
+    "vendor_id": "vnd_035",
+    "vendor_name": "Hoover-Savage Solutions",
+    "customer_id": "cst_025",
+    "customer_name": "Stone-Ramos",
+    "contract_id": "cnt_0049",
+    "issue_date": "2026-04-15",
+    "expected_delivery_date": "2026-04-29",
+    "currency": "EUR",
+    "tax_rate": 0.08,
+    "subtotal": 2431.88,
+    "tax_amount": 194.55,
+    "total_amount": 2626.43,
+    "items": [
+      {
+        "description": "Dedicated Engineering Support Hours",
+        "quantity": 11,
+        "unit_price": 221.08,
+        "tax_rate": 0.08,
+        "line_total": 2431.88
+      }
+    ],
+    "status": "Open",
+    "is_synthetic": true
+  },
+  {
+    "id": "po_0150",
+    "po_number": "PO-2026-0150",
+    "vendor_id": "vnd_016",
+    "vendor_name": "Lam-Hayes Labs",
+    "customer_id": "cst_027",
+    "customer_name": "Gibson LLC",
+    "contract_id": "cnt_0050",
+    "issue_date": "2025-08-22",
+    "expected_delivery_date": "2025-09-05",
+    "currency": "USD",
+    "tax_rate": 0.08,
+    "subtotal": 56868.36,
+    "tax_amount": 4549.47,
+    "total_amount": 61417.83,
+    "items": [
+      {
+        "description": "Annual SLA Priority Support",
+        "quantity": 13,
+        "unit_price": 3993.42,
+        "tax_rate": 0.08,
+        "line_total": 51914.46
+      },
+      {
+        "description": "AI Document Extraction API Tier",
+        "quantity": 6,
+        "unit_price": 825.65,
+        "tax_rate": 0.08,
+        "line_total": 4953.9
+      }
+    ],
+    "status": "Open",
+    "is_synthetic": true
+  }
+]

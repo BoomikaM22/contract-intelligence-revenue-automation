@@ -1,4 +1,5 @@
 """FastAPI application entrypoint for AI-Powered Contract Intelligence & Revenue Automation Assistant."""
+import os
 from contextlib import asynccontextmanager
 from typing import Any, Dict
 
@@ -58,6 +59,23 @@ app.add_middleware(
 )
 
 
+_serverless_bootstrapped = False
+
+
+@app.middleware("http")
+async def ensure_serverless_bootstrap(request: Request, call_next):
+    global _serverless_bootstrapped
+    if not _serverless_bootstrapped and (os.getenv("VERCEL") or os.getenv("VERCEL_ENV")):
+        init_mongo()
+        init_sql_ledger()
+        try:
+            ensure_demo_workspace_seeded()
+        except Exception as exc:
+            logger.warning("Serverless demo bootstrap partial: %s", exc)
+        _serverless_bootstrapped = True
+    return await call_next(request)
+
+
 @app.exception_handler(Exception)
 async def unhandled_exception_handler(request: Request, exc: Exception):
     logger.exception("Unhandled error on %s %s: %s", request.method, request.url.path, exc)
@@ -78,6 +96,7 @@ def health_check():
         "service": settings.APP_NAME,
         "version": settings.APP_VERSION,
         "mongodb": "connected" if mongo_ok else "disconnected",
+        "database_mode": "mongomock_ephemeral" if settings.USE_MONGOMOCK else "mongodb",
     }
 
 

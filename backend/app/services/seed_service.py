@@ -10,7 +10,12 @@ from app.database.sql_ledger import record_ledger_entry
 from app.utils.audit import create_notification
 
 ROOT = Path(__file__).resolve().parents[3]
-SYNTHETIC_DIR = ROOT / "datasets" / "synthetic"
+BACKEND_ROOT = Path(__file__).resolve().parents[2]
+SYNTHETIC_DIR = (
+    ROOT / "datasets" / "synthetic"
+    if (ROOT / "datasets" / "synthetic" / "contracts.json").exists()
+    else BACKEND_ROOT / "datasets" / "synthetic"
+)
 
 
 def seed_organization_from_synthetic(

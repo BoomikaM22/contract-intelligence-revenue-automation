@@ -83,6 +83,8 @@ def list_contracts(
 def get_cuad_catalog(current_user: Dict[str, Any] = Depends(get_current_user)):
     catalog_path = Path(__file__).resolve().parents[3] / "datasets" / "processed" / "cuad_clauses_catalog.json"
     if not catalog_path.exists():
+        catalog_path = Path(__file__).resolve().parents[2] / "datasets" / "processed" / "cuad_clauses_catalog.json"
+    if not catalog_path.exists():
         return {"total_categories": 0, "categories": [], "positive_contract_counts": {}}
     return json.loads(catalog_path.read_text(encoding="utf-8"))
 
